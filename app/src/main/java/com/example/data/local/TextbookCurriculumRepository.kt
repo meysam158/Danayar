@@ -109,7 +109,8 @@ class TextbookCurriculumRepository(
         val exact = gradeSubjects.filter { s ->
             trackId == AcademicTrack.GENERAL.id || trackId in s.trackIds
         }
-        return if (exact.isNotEmpty()) exact else gradeSubjects.ifEmpty { subjects.take(4) }
+        // Never leak subjects from another academic track when this track has no entries.
+        return exact
     }
 
     fun getSubjectById(subjectId: String): Subject? =
@@ -134,11 +135,11 @@ class TextbookCurriculumRepository(
 
     fun getFlashcardsForSubject(subjectId: String?): List<Flashcard> =
         if (subjectId.isNullOrBlank()) flashcards
-        else flashcards.filter { it.subjectId == subjectId }.ifEmpty { flashcards }
+        else flashcards.filter { it.subjectId == subjectId }
 
     fun getFlashcardsForGrade(grade: Int?): List<Flashcard> =
         if (grade == null) flashcards
-        else flashcards.filter { it.grade == grade }.ifEmpty { flashcards }
+        else flashcards.filter { it.grade == grade }
 
     fun getExams(): List<ExamDefinition> = examDefinitions
 
@@ -283,7 +284,8 @@ class TextbookCurriculumRepository(
 
         val candidates = mutableListOf<Pair<Int, GroundedPassage>>()
         for (subject in subjects) {
-            if (subjectId != null && subject.id != subjectId && subject.grade != grade) continue
+            // Ground answers only in the selected grade and, when provided, exact subject.
+            if (subject.grade != grade || (subjectId != null && subject.id != subjectId)) continue
             for (chapter in subject.chapters) {
                 for (lesson in chapter.lessons) {
                     val fullText = buildString {
