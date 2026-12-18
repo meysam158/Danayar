@@ -150,11 +150,13 @@ service cloud.firestore {
       allow create: if isOwner(userId) &&
                        isValidId(userId) &&
                        incoming().userId == request.auth.uid &&
+                       incoming().role == 'STUDENT' &&
+                       incoming().vipPlan == 'FREE' &&
                        incoming().keys().hasAll([
-                         'userId', 'displayName', 'role', 'grade', 'academicTrack',
+                         'userId', 'displayName', 'grade', 'academicTrack',
                          'selectedSubjects', 'dailyGoalMinutes', 'learningStyle',
                          'xp', 'streakDays', 'diamonds', 'leagueTier', 'weeklyXp',
-                         'vipPlan', 'dailyAiQuestionsUsed', 'dailyRewardedAdsUsed',
+                         'dailyAiQuestionsUsed', 'dailyRewardedAdsUsed',
                          'parentPinEnabled', 'parentDailyLimitMinutes', 'parentSpendingBlocked',
                          'onboardingCompleted', 'createdAt', 'updatedAt'
                        ]) &&
@@ -172,6 +174,8 @@ service cloud.firestore {
                        isValidId(userId) &&
                        isValidStudentProfile(incoming()) &&
                        incoming().userId == existing().userId &&
+                       incoming().role == existing().role &&
+                       incoming().vipPlan == existing().vipPlan &&
                        incoming().createdAt == existing().createdAt &&
                        incoming().diff(existing()).affectedKeys().hasOnly([
                          'displayName', 'role', 'grade', 'academicTrack',
