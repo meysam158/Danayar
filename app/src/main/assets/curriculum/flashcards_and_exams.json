@@ -1,0 +1,2160 @@
+{
+  "flashcards": [
+    {
+      "id": "fc_1",
+      "subjectId": "math_10",
+      "grade": 10,
+      "frontFa": "فرمول جمله عمومی دنباله حسابی چیست؟",
+      "backFa": "هر جمله از جمع جمله اول با حاصل‌ضرب [[math:(n-1)]] در قدر نسبت به دست می‌آید.",
+      "mathBack": "t_n = t_1 + (n - 1)d",
+      "sourceReference": "ریاضی ۱ دهم، صفحه ۱۵",
+      "verificationStatus": "VERIFIED_TEXTBOOK"
+    },
+    {
+      "id": "fc_2",
+      "subjectId": "physics_10",
+      "grade": 10,
+      "frontFa": "رابطه تبدیل چگالی از [[math:g/cm^3]] به یکای SI چیست؟",
+      "backFa": "با ضرب کردن در ۱۰۰۰ به [[math:kg/m^3]] تبدیل می‌شود.",
+      "mathBack": "1 g/cm^3 = 1000 kg/m^3",
+      "sourceReference": "فیزیک ۱ دهم، صفحه ۲۰",
+      "verificationStatus": "VERIFIED_TEXTBOOK"
+    },
+    {
+      "id": "fc_3",
+      "subjectId": "chemistry_10",
+      "grade": 10,
+      "frontFa": "تفاوت ایزوتوپ‌های یک عنصر در چیست؟",
+      "backFa": "عدد اتمی یکسان دارند اما در تعداد نوترون و عدد جرمی متفاوت‌اند.",
+      "mathBack": "A = Z + N",
+      "sourceReference": "شیمی ۱ دهم، صفحه ۱۰",
+      "verificationStatus": "VERIFIED_TEXTBOOK"
+    },
+    {
+      "id": "fc_4",
+      "subjectId": "math_9",
+      "grade": 9,
+      "frontFa": "تعداد زیرمجموعه‌های یک مجموعه [[math:n]] عضوی؟",
+      "backFa": "برابر ۲ به توان تعداد اعضای مجموعه است.",
+      "mathBack": "2^n",
+      "sourceReference": "ریاضی نهم، صفحه ۸",
+      "verificationStatus": "VERIFIED_TEXTBOOK"
+    },
+    {
+      "id": "fc_7_1",
+      "subjectId": "math_7",
+      "grade": 7,
+      "frontFa": "جمع دو عدد صحیح هم‌علامت چگونه انجام می‌شود؟",
+      "backFa": "علامت مشترک را گذاشته و قدر مطلق‌ها را با هم جمع می‌کنیم.",
+      "mathBack": "(-5) + (-3) = -8",
+      "sourceReference": "ریاضی هفتم، فصل ۲",
+      "verificationStatus": "VERIFIED_TEXTBOOK"
+    },
+    {
+      "id": "fc_7_2",
+      "subjectId": "science_7",
+      "grade": 7,
+      "frontFa": "تفاوت اصلی یاخته گیاهی و جانوری چیست؟",
+      "backFa": "یاخته گیاهی دارای دیواره سلولی و کلروپلاست است اما یاخته جانوری فاقد آن‌هاست.",
+      "sourceReference": "علوم تجربی هفتم، فصل ۱۱",
+      "verificationStatus": "VERIFIED_TEXTBOOK"
+    },
+    {
+      "id": "fc_7_3",
+      "subjectId": "arabic_7",
+      "grade": 7,
+      "frontFa": "علامت اسم مثنی در حالت رفع و نصب در عربی چیست؟",
+      "backFa": "به ترتیب با «انِ» و «یْنِ» ساخته می‌شود.",
+      "sourceReference": "عربی هفتم، درس ۴",
+      "verificationStatus": "VERIFIED_TEXTBOOK"
+    },
+    {
+      "id": "fc_8_1",
+      "subjectId": "math_8",
+      "grade": 8,
+      "frontFa": "فرمول قضیه فیثاغورس در مثلث قائم‌الزاویه چیست؟",
+      "backFa": "مربع طول وتر برابر مجموع مربعات دو ضلع زاویه قائمه است.",
+      "mathBack": "c^2 = a^2 + b^2",
+      "sourceReference": "ریاضی هشتم، فصل ۶",
+      "verificationStatus": "VERIFIED_TEXTBOOK"
+    },
+    {
+      "id": "fc_8_2",
+      "subjectId": "science_8",
+      "grade": 8,
+      "frontFa": "تفاوت مخلوط همگن (محلول) و ناهمگن چیست؟",
+      "backFa": "در محلول اجزا به‌طور یکنواخت پخش شده‌اند و خواص در تمام نقاط یکسان است.",
+      "sourceReference": "علوم تجربی هشتم، فصل ۱",
+      "verificationStatus": "VERIFIED_TEXTBOOK"
+    },
+    {
+      "id": "fc_8_3",
+      "subjectId": "english_8",
+      "grade": 8,
+      "frontFa": "قیدهای تکرار (always, usually, sometimes, never) کجای جمله می‌آیند؟",
+      "backFa": "پیش از فعل اصلی و پس از افعال to be قرار می‌گیرند.",
+      "sourceReference": "انگلیسی هشتم (Prospect 2)، درس ۱",
+      "verificationStatus": "VERIFIED_TEXTBOOK"
+    },
+    {
+      "id": "fc_9_1",
+      "subjectId": "math_9",
+      "grade": 9,
+      "frontFa": "اتحاد مزدوج و اتحاد مربع دو جمله‌ای چگونه است؟",
+      "backFa": "اتحاد مزدوج برابر تفاضل مربعات دو جمله است.",
+      "mathBack": "(a-b)(a+b) = a^2 - b^2",
+      "sourceReference": "ریاضی نهم، فصل ۵",
+      "verificationStatus": "VERIFIED_TEXTBOOK"
+    },
+    {
+      "id": "fc_9_2",
+      "subjectId": "science_9",
+      "grade": 9,
+      "frontFa": "فرمول فشار جامدات و یکای آن در SI چیست؟",
+      "backFa": "نسبت نیرو به مساحت سطح؛ یکای آن پاسکال ([[math:N/m^2]]) است.",
+      "mathBack": "P = F / A",
+      "sourceReference": "علوم تجربی نهم، فصل ۶",
+      "verificationStatus": "VERIFIED_TEXTBOOK"
+    },
+    {
+      "id": "fc_10_bio",
+      "subjectId": "biology_10",
+      "grade": 10,
+      "frontFa": "ساختار اصلی غشای یاخته چیست؟",
+      "backFa": "دولایه فسفولیپیدی به همراه پروتئین‌ها و کلسترول (مدل موزاییک سیال).",
+      "sourceReference": "زیست‌شناسی ۱ دهم، فصل ۱",
+      "verificationStatus": "VERIFIED_TEXTBOOK"
+    },
+    {
+      "id": "fc_10_log",
+      "subjectId": "logic_10",
+      "grade": 10,
+      "frontFa": "تفاوت تصور و تصدیق در منطق چیست؟",
+      "backFa": "تصور ادراک بدون حکم است اما تصدیق همراه با حکم و نسبت خبری است.",
+      "sourceReference": "منطق دهم انسانی، درس ۱",
+      "verificationStatus": "VERIFIED_TEXTBOOK"
+    },
+    {
+      "id": "fc_11_1",
+      "subjectId": "math_11",
+      "grade": 11,
+      "frontFa": "فرمول مبین (دلتا) و ریشه‌های معادله درجه دوم چیست؟",
+      "backFa": "مبین علامت و تعداد ریشه‌های حقیقی معادله درجه دوم را معین می‌کند.",
+      "mathBack": "Δ = b^2 - 4ac",
+      "sourceReference": "حسابان ۱ یازدهم، فصل ۱",
+      "verificationStatus": "VERIFIED_TEXTBOOK"
+    },
+    {
+      "id": "fc_11_2",
+      "subjectId": "physics_11",
+      "grade": 11,
+      "frontFa": "قانون کولن و قانون اهم کدام‌اند؟",
+      "backFa": "کولن نیروی الکتریکی بین دو بار و اهم رابطه اختلاف پتانسیل و جریان را بیان می‌کند.",
+      "mathBack": "V = I·R",
+      "sourceReference": "فیزیک ۲ یازدهم، فصل ۱ و ۲",
+      "verificationStatus": "VERIFIED_TEXTBOOK"
+    },
+    {
+      "id": "fc_11_3",
+      "subjectId": "chemistry_11",
+      "grade": 11,
+      "frontFa": "فرمول عمومی آلکان‌ها چیست؟",
+      "backFa": "هیدروکربن‌های سیرشده با پیوندهای یگانه کربن-کربن.",
+      "mathBack": "C_nH_{2n+2}",
+      "sourceReference": "شیمی ۲ یازدهم، فصل ۱",
+      "verificationStatus": "VERIFIED_TEXTBOOK"
+    },
+    {
+      "id": "fc_11_4",
+      "subjectId": "biology_11",
+      "grade": 11,
+      "frontFa": "پتانسیل آرامش نورون چه مقداری دارد؟",
+      "backFa": "حدود [[math:-70 mV]] که با فعالیت پمپ سدیم-پتاسیم حفظ می‌شود.",
+      "sourceReference": "زیست‌شناسی ۲ یازدهم، فصل ۱",
+      "verificationStatus": "VERIFIED_TEXTBOOK"
+    },
+    {
+      "id": "fc_11_5",
+      "subjectId": "philosophy_11",
+      "grade": 11,
+      "frontFa": "اصول سه‌گانه حکمت متعالیه ملاصدرا کدام‌اند؟",
+      "backFa": "اصالت وجود، تشکیک در وجود و حرکت جوهری.",
+      "sourceReference": "فلسفه ۱ یازدهم، فصل ۲",
+      "verificationStatus": "VERIFIED_TEXTBOOK"
+    },
+    {
+      "id": "fc_12_1",
+      "subjectId": "calculus_12",
+      "grade": 12,
+      "frontFa": "تعریف هندسی مشتق تابع در نقطه [[math:x = a]] چیست؟",
+      "backFa": "شیب خط مماس بر نمودار تابع در نقطه [[math:(a, f(a))]].",
+      "mathBack": "(x^n)' = n·x^{n-1}",
+      "sourceReference": "حسابان ۲ دوازدهم، فصل ۴",
+      "verificationStatus": "VERIFIED_TEXTBOOK"
+    },
+    {
+      "id": "fc_12_2",
+      "subjectId": "physics_12",
+      "grade": 12,
+      "frontFa": "معادله سرعت-زمان و مکان-زمان در حرکت با شتاب ثابت چیست؟",
+      "backFa": "سرعت به‌طور خطی با زمان و مکان به‌صورت درجه دوم تغییر می‌کند.",
+      "mathBack": "v = v_0 + at",
+      "sourceReference": "فیزیک ۳ دوازدهم، فصل ۱",
+      "verificationStatus": "VERIFIED_TEXTBOOK"
+    },
+    {
+      "id": "fc_12_3",
+      "subjectId": "chemistry_12",
+      "grade": 12,
+      "frontFa": "رابطه محاسبه pH محلول آبی چیست؟",
+      "backFa": "منفی لگاریتم در پایه ۱۰ غلظت مولی یون هیدرونیوم.",
+      "mathBack": "pH = -log[H^+]",
+      "sourceReference": "شیمی ۳ دوازدهم، فصل ۱",
+      "verificationStatus": "VERIFIED_TEXTBOOK"
+    },
+    {
+      "id": "fc_12_4",
+      "subjectId": "biology_12",
+      "grade": 12,
+      "frontFa": "قانون چارگف در ساختار DNA دو رشته‌ای چیست؟",
+      "backFa": "تعداد بازهای آدنین برابر تیمین ([[math:A=T]]) و گوانین برابر سیتوزین ([[math:G=C]]) است.",
+      "sourceReference": "زیست‌شناسی ۳ دوازدهم، فصل ۱",
+      "verificationStatus": "VERIFIED_TEXTBOOK"
+    },
+    {
+      "id": "fc_12_5",
+      "subjectId": "english_12",
+      "grade": 12,
+      "frontFa": "ساختار زمان حال کامل و جملات مجهول در انگلیسی چیست؟",
+      "backFa": "مجهول با [[math:be + Past Participle]] ساخته می‌شود.",
+      "sourceReference": "انگلیسی ۳ دوازدهم (Vision 3)، درس ۱",
+      "verificationStatus": "VERIFIED_TEXTBOOK"
+    }
+  ],
+  "exams": [
+    {
+      "id": "exam_diag_general",
+      "titleFa": "آزمون تعیین سطح ریاضی ۱ (پایه دهم)",
+      "examType": "DIAGNOSTIC",
+      "subjectId": "math_10",
+      "grade": 10,
+      "durationMinutes": 10,
+      "descriptionFa": "ارزیابی سطح تسلط بر مفاهیم کلیدی ریاضی ۱ پایه دهم (مجموعه‌ها، الگو و دنباله، مثلثات و تابع).",
+      "sourceNote": "سؤالات منتخب از بخش‌های تأییدشده کتب درسی و تمرین‌های تألیفی هم‌تراز",
+      "questionIds": [
+        "ex_m10_1",
+        "ex_math_10_ch2_l1_1",
+        "ex_math_10_ch3_l1_1",
+        "ex_math_10_ch4_l1_1",
+        "ex_math_10_ch5_l1_1",
+        "ex_math_10_ch6_l1_1"
+      ]
+    },
+    {
+      "id": "exam_ch1_math10",
+      "titleFa": "آزمون فصل اول ریاضی دهم",
+      "examType": "CHAPTER",
+      "subjectId": "math_10",
+      "grade": 10,
+      "durationMinutes": 15,
+      "descriptionFa": "سنجش کامل مبحث مجموعه‌ها، بازه‌ها و دنباله‌های حسابی.",
+      "sourceNote": "ریاضی ۱ دهم — چاپ ۱۴۰۳ (فصل ۱)",
+      "questionIds": [
+        "ex_m10_1",
+        "ex_m10_2",
+        "ex_m10_3",
+        "ex_m10_4",
+        "ex_m10_5",
+        "ex_m10_6"
+      ]
+    },
+    {
+      "id": "exam_midterm_stem",
+      "titleFa": "آزمون میان‌ترم ریاضی و فیزیک دهم",
+      "examType": "MIDTERM",
+      "subjectId": "physics_10",
+      "grade": 10,
+      "durationMinutes": 20,
+      "descriptionFa": "ترکیب مفاهیم فیزیک اندازه‌گیری، چگالی و دنباله‌های ریاضی.",
+      "sourceNote": "برگرفته از سرفصل‌های تأییدشده فصل ۱ ریاضی و فیزیک دهم",
+      "questionIds": [
+        "ex_m10_1",
+        "ex_m10_2",
+        "ex_m10_3",
+        "ex_m10_4",
+        "ex_p10_1",
+        "ex_p10_2"
+      ]
+    },
+    {
+      "id": "exam_final_sim",
+      "titleFa": "شبیه‌ساز امتحان نهایی (تمرینی)",
+      "examType": "FINAL",
+      "subjectId": "math_10",
+      "grade": 10,
+      "durationMinutes": 25,
+      "descriptionFa": "شبیه‌سازی زمان‌دار با تحلیل نقاط ضعف؛ بدون ادعای اعتبار رسمی.",
+      "sourceNote": "شبیه‌ساز آموزشی بر پایه منابع کتاب درسی (فاقد اعتبار رسمی آموزش‌وپرورش)",
+      "questionIds": [
+        "ex_m10_1",
+        "ex_m10_2",
+        "ex_m10_3",
+        "ex_m10_4",
+        "ex_m10_5",
+        "ex_m10_6"
+      ]
+    },
+    {
+      "id": "exam_midterm_g7",
+      "titleFa": "آزمون میان‌ترم ریاضی و علوم هفتم",
+      "examType": "MIDTERM",
+      "subjectId": "math_7",
+      "grade": 7,
+      "durationMinutes": 20,
+      "descriptionFa": "مرور میان‌ترم مباحث اصلی دروس پایه 7 با کارنامه و تحلیل نقاط ضعف.",
+      "sourceNote": "برگرفته از منابع رسمی پایه 7 (chap.sch.ir)",
+      "questionIds": [
+        "ex_math_7_ch1_l1_1",
+        "ex_math_7_ch1_l1_2",
+        "ex_math_7_ch1_l1_3",
+        "ex_math_7_ch1_l1_4",
+        "ex_m7_1",
+        "ex_m7_2"
+      ]
+    },
+    {
+      "id": "exam_final_g7",
+      "titleFa": "شبیه‌ساز امتحان پایانی پایه هفتم",
+      "examType": "FINAL",
+      "subjectId": "math_7",
+      "grade": 7,
+      "durationMinutes": 30,
+      "descriptionFa": "آزمون شبیه‌ساز پایان سال پایه 7 شامل پرسش‌های متنوع از فصل‌های کتاب.",
+      "sourceNote": "شبیه‌ساز آموزشی پایه 7 — فاقد اعتبار رسمی امتحان نهایی",
+      "questionIds": [
+        "ex_math_7_ch1_l1_4",
+        "ex_m7_1",
+        "ex_m7_2",
+        "ex_math7_ch2_l1_3",
+        "ex_math7_ch2_l2_1",
+        "ex_math7_ch2_l2_2",
+        "ex_math_7_ch3_l1_1",
+        "ex_math_7_ch3_l1_2"
+      ]
+    },
+    {
+      "id": "exam_midterm_g8",
+      "titleFa": "آزمون میان‌ترم ریاضی و علوم هشتم",
+      "examType": "MIDTERM",
+      "subjectId": "math_8",
+      "grade": 8,
+      "durationMinutes": 20,
+      "descriptionFa": "مرور میان‌ترم مباحث اصلی دروس پایه 8 با کارنامه و تحلیل نقاط ضعف.",
+      "sourceNote": "برگرفته از منابع رسمی پایه 8 (chap.sch.ir)",
+      "questionIds": [
+        "ex_math_8_ch1_l1_1",
+        "ex_math_8_ch1_l1_2",
+        "ex_math_8_ch2_l1_1",
+        "ex_math_8_ch2_l1_2",
+        "ex_math_8_ch3_l1_1",
+        "ex_math_8_ch3_l1_2"
+      ]
+    },
+    {
+      "id": "exam_final_g8",
+      "titleFa": "شبیه‌ساز امتحان پایانی پایه هشتم",
+      "examType": "FINAL",
+      "subjectId": "math_8",
+      "grade": 8,
+      "durationMinutes": 30,
+      "descriptionFa": "آزمون شبیه‌ساز پایان سال پایه 8 شامل پرسش‌های متنوع از فصل‌های کتاب.",
+      "sourceNote": "شبیه‌ساز آموزشی پایه 8 — فاقد اعتبار رسمی امتحان نهایی",
+      "questionIds": [
+        "ex_math_8_ch2_l1_2",
+        "ex_math_8_ch3_l1_1",
+        "ex_math_8_ch3_l1_2",
+        "ex_math_8_ch4_l1_1",
+        "ex_math_8_ch4_l1_2",
+        "ex_math_8_ch5_l1_1",
+        "ex_m8_1",
+        "ex_math8_ch6_l1_2"
+      ]
+    },
+    {
+      "id": "exam_midterm_g9",
+      "titleFa": "آزمون میان‌ترم جامع پایه نهم",
+      "examType": "MIDTERM",
+      "subjectId": "math_9",
+      "grade": 9,
+      "durationMinutes": 20,
+      "descriptionFa": "مرور میان‌ترم مباحث اصلی دروس پایه 9 با کارنامه و تحلیل نقاط ضعف.",
+      "sourceNote": "برگرفته از منابع رسمی پایه 9 (chap.sch.ir)",
+      "questionIds": [
+        "ex_m9_1",
+        "ex_math9_ch1_l1_2",
+        "ex_math_9_ch2_l1_1",
+        "ex_math_9_ch2_l1_2",
+        "ex_math_9_ch3_l1_1",
+        "ex_math_9_ch4_l1_1"
+      ]
+    },
+    {
+      "id": "exam_final_g9",
+      "titleFa": "شبیه‌ساز آمادگی ورود به متوسطه دوم (نهم)",
+      "examType": "FINAL",
+      "subjectId": "math_9",
+      "grade": 9,
+      "durationMinutes": 30,
+      "descriptionFa": "آزمون شبیه‌ساز پایان سال پایه 9 شامل پرسش‌های متنوع از فصل‌های کتاب.",
+      "sourceNote": "شبیه‌ساز آموزشی پایه 9 — فاقد اعتبار رسمی امتحان نهایی",
+      "questionIds": [
+        "ex_math_9_ch2_l1_2",
+        "ex_math_9_ch3_l1_1",
+        "ex_math_9_ch4_l1_1",
+        "ex_math_9_ch5_l1_1",
+        "ex_math_9_ch5_l1_2",
+        "ex_math_9_ch6_l1_1",
+        "ex_math_9_ch6_l1_2",
+        "ex_math_9_ch7_l1_1"
+      ]
+    },
+    {
+      "id": "exam_midterm_g11",
+      "titleFa": "آزمون میان‌ترم حسابان و فیزیک یازدهم",
+      "examType": "MIDTERM",
+      "subjectId": "math_11",
+      "grade": 11,
+      "durationMinutes": 20,
+      "descriptionFa": "مرور میان‌ترم مباحث اصلی دروس پایه 11 با کارنامه و تحلیل نقاط ضعف.",
+      "sourceNote": "برگرفته از منابع رسمی پایه 11 (chap.sch.ir)",
+      "questionIds": [
+        "ex_m11_1",
+        "ex_m11_2",
+        "ex_math11_ch1_l2_1",
+        "ex_math_11_ch2_l1_1",
+        "ex_math_11_ch3_l1_1",
+        "ex_math_11_ch4_l1_1"
+      ]
+    },
+    {
+      "id": "exam_final_g11",
+      "titleFa": "شبیه‌ساز امتحان پایانی پایه یازدهم",
+      "examType": "FINAL",
+      "subjectId": "math_11",
+      "grade": 11,
+      "durationMinutes": 30,
+      "descriptionFa": "آزمون شبیه‌ساز پایان سال پایه 11 شامل پرسش‌های متنوع از فصل‌های کتاب.",
+      "sourceNote": "شبیه‌ساز آموزشی پایه 11 — فاقد اعتبار رسمی امتحان نهایی",
+      "questionIds": [
+        "ex_math_11_ch2_l1_1",
+        "ex_math_11_ch3_l1_1",
+        "ex_math_11_ch4_l1_1",
+        "ex_math_11_ch5_l1_1",
+        "ex_math_exp_11_ch1_l1_1",
+        "ex_math_exp_11_ch2_l1_1",
+        "ex_math_exp_11_ch3_l1_1",
+        "ex_math_exp_11_ch4_l1_1"
+      ]
+    },
+    {
+      "id": "exam_midterm_g12",
+      "titleFa": "آزمون میان‌ترم اختصاصی دوازدهم",
+      "examType": "MIDTERM",
+      "subjectId": "physics_12",
+      "grade": 12,
+      "durationMinutes": 20,
+      "descriptionFa": "مرور میان‌ترم مباحث اصلی دروس پایه 12 با کارنامه و تحلیل نقاط ضعف.",
+      "sourceNote": "برگرفته از منابع رسمی پایه 12 (chap.sch.ir)",
+      "questionIds": [
+        "ex_calculus_12_ch1_l1_1",
+        "ex_calculus_12_ch2_l1_1",
+        "ex_calculus_12_ch3_l1_1",
+        "ex_calculus_12_ch4_l1_1",
+        "ex_calculus_12_ch4_l1_2",
+        "ex_calculus_12_ch5_l1_1"
+      ]
+    },
+    {
+      "id": "exam_final_g12",
+      "titleFa": "شبیه‌ساز امتحان نهایی پایه دوازدهم (تمرینی)",
+      "examType": "FINAL",
+      "subjectId": "physics_12",
+      "grade": 12,
+      "durationMinutes": 30,
+      "descriptionFa": "آزمون شبیه‌ساز پایان سال پایه 12 شامل پرسش‌های متنوع از فصل‌های کتاب.",
+      "sourceNote": "شبیه‌ساز آموزشی پایه 12 — فاقد اعتبار رسمی امتحان نهایی",
+      "questionIds": [
+        "ex_calculus_12_ch4_l1_1",
+        "ex_calculus_12_ch4_l1_2",
+        "ex_calculus_12_ch5_l1_1",
+        "ex_geometry_12_ch1_l1_1",
+        "ex_geometry_12_ch2_l1_1",
+        "ex_geometry_12_ch3_l1_1",
+        "ex_discrete_12_ch1_l1_1",
+        "ex_discrete_12_ch2_l1_1"
+      ]
+    },
+    {
+      "id": "exam_cumulative_7_9",
+      "titleFa": "آزمون جامع دوره اول متوسطه (هفتم تا نهم)",
+      "examType": "CUMULATIVE",
+      "subjectId": "math_9",
+      "grade": 9,
+      "durationMinutes": 35,
+      "descriptionFa": "جمع‌بندی مباحث ریاضی، علوم و ادبیات پایه‌های هفتم، هشتم و نهم.",
+      "sourceNote": "تجمیع تمرین‌های استاندارد پایه‌های ۷ تا ۹",
+      "questionIds": [
+        "ex_math_7_ch1_l1_1",
+        "ex_math_7_ch1_l1_2",
+        "ex_math_7_ch1_l1_3",
+        "ex_math_7_ch1_l1_4",
+        "ex_math_8_ch1_l1_1",
+        "ex_math_8_ch1_l1_2",
+        "ex_math_8_ch2_l1_1",
+        "ex_math_8_ch2_l1_2",
+        "ex_m9_1",
+        "ex_math9_ch1_l1_2",
+        "ex_math_9_ch2_l1_1",
+        "ex_math_9_ch2_l1_2"
+      ]
+    },
+    {
+      "id": "exam_cumulative_10_12",
+      "titleFa": "آزمون جامع متوسطه دوم (دهم تا دوازدهم)",
+      "examType": "CUMULATIVE",
+      "subjectId": "calculus_12",
+      "grade": 12,
+      "durationMinutes": 40,
+      "descriptionFa": "سنجش جامع مباحث پایه دهم، یازدهم و دوازدهم برای آمادگی کنکور و امتحانات نهایی.",
+      "sourceNote": "تجمیع تمرین‌های تأییدشده و تألیفی پایه‌های ۱۰ تا ۱۲",
+      "questionIds": [
+        "ex_m10_1",
+        "ex_m10_2",
+        "ex_m10_3",
+        "ex_m10_4",
+        "ex_m11_1",
+        "ex_m11_2",
+        "ex_math11_ch1_l2_1",
+        "ex_math_11_ch2_l1_1",
+        "ex_calculus_12_ch1_l1_1",
+        "ex_calculus_12_ch2_l1_1",
+        "ex_calculus_12_ch3_l1_1",
+        "ex_calculus_12_ch4_l1_1"
+      ]
+    },
+    {
+      "id": "exam_math_7_ch1",
+      "titleFa": "آزمون فصل 1 ریاضی هفتم: راهبردهای حل مسئله",
+      "examType": "CHAPTER",
+      "subjectId": "math_7",
+      "grade": 7,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (راهبردهای حل مسئله) از کتاب ریاضی هفتم.",
+      "sourceNote": "ریاضی هفتم — فصل 1 (۱ تا ۱۴)",
+      "questionIds": [
+        "ex_math_7_ch1_l1_1",
+        "ex_math_7_ch1_l1_2",
+        "ex_math_7_ch1_l1_3",
+        "ex_math_7_ch1_l1_4"
+      ]
+    },
+    {
+      "id": "exam_math7_ch2",
+      "titleFa": "آزمون فصل 2 ریاضی هفتم: عددهای صحیح",
+      "examType": "CHAPTER",
+      "subjectId": "math_7",
+      "grade": 7,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 2 (عددهای صحیح) از کتاب ریاضی هفتم.",
+      "sourceNote": "ریاضی هفتم — فصل 2 (۱۵ تا ۲۸)",
+      "questionIds": [
+        "ex_m7_1",
+        "ex_m7_2",
+        "ex_math7_ch2_l1_3",
+        "ex_math7_ch2_l2_1",
+        "ex_math7_ch2_l2_2"
+      ]
+    },
+    {
+      "id": "exam_math_7_ch3",
+      "titleFa": "آزمون فصل 3 ریاضی هفتم: جبر و معادله",
+      "examType": "CHAPTER",
+      "subjectId": "math_7",
+      "grade": 7,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 3 (جبر و معادله) از کتاب ریاضی هفتم.",
+      "sourceNote": "ریاضی هفتم — فصل 3 (۲۹ تا ۴۴)",
+      "questionIds": [
+        "ex_math_7_ch3_l1_1",
+        "ex_math_7_ch3_l1_2",
+        "ex_math_7_ch3_l1_3"
+      ]
+    },
+    {
+      "id": "exam_math_7_ch4",
+      "titleFa": "آزمون فصل 4 ریاضی هفتم: هندسه و استدلال",
+      "examType": "CHAPTER",
+      "subjectId": "math_7",
+      "grade": 7,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 4 (هندسه و استدلال) از کتاب ریاضی هفتم.",
+      "sourceNote": "ریاضی هفتم — فصل 4 (۴۵ تا ۶۲)",
+      "questionIds": [
+        "ex_math_7_ch4_l1_1",
+        "ex_math_7_ch4_l1_2"
+      ]
+    },
+    {
+      "id": "exam_math_7_ch5",
+      "titleFa": "آزمون فصل 5 ریاضی هفتم: شمارنده‌ها و اعداد اول",
+      "examType": "CHAPTER",
+      "subjectId": "math_7",
+      "grade": 7,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 5 (شمارنده‌ها و اعداد اول) از کتاب ریاضی هفتم.",
+      "sourceNote": "ریاضی هفتم — فصل 5 (۶۳ تا ۷۶)",
+      "questionIds": [
+        "ex_math_7_ch5_l1_1",
+        "ex_math_7_ch5_l1_2",
+        "ex_math_7_ch5_l1_3"
+      ]
+    },
+    {
+      "id": "exam_math_7_ch6",
+      "titleFa": "آزمون فصل 6 ریاضی هفتم: سطح و حجم",
+      "examType": "CHAPTER",
+      "subjectId": "math_7",
+      "grade": 7,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 6 (سطح و حجم) از کتاب ریاضی هفتم.",
+      "sourceNote": "ریاضی هفتم — فصل 6 (۷۷ تا ۹۲)",
+      "questionIds": [
+        "ex_math_7_ch6_l1_1",
+        "ex_math_7_ch6_l1_2"
+      ]
+    },
+    {
+      "id": "exam_math_7_ch7",
+      "titleFa": "آزمون فصل 7 ریاضی هفتم: توان و جذر",
+      "examType": "CHAPTER",
+      "subjectId": "math_7",
+      "grade": 7,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 7 (توان و جذر) از کتاب ریاضی هفتم.",
+      "sourceNote": "ریاضی هفتم — فصل 7 (۹۳ تا ۱۰۸)",
+      "questionIds": [
+        "ex_math_7_ch7_l1_1",
+        "ex_math_7_ch7_l1_2",
+        "ex_math_7_ch7_l1_3"
+      ]
+    },
+    {
+      "id": "exam_math_7_ch8",
+      "titleFa": "آزمون فصل 8 ریاضی هفتم: بردار و مختصات",
+      "examType": "CHAPTER",
+      "subjectId": "math_7",
+      "grade": 7,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 8 (بردار و مختصات) از کتاب ریاضی هفتم.",
+      "sourceNote": "ریاضی هفتم — فصل 8 (۱۰۹ تا ۱۲۴)",
+      "questionIds": [
+        "ex_math_7_ch8_l1_1",
+        "ex_math_7_ch8_l1_2"
+      ]
+    },
+    {
+      "id": "exam_math_7_ch9",
+      "titleFa": "آزمون فصل 9 ریاضی هفتم: آمار و احتمال",
+      "examType": "CHAPTER",
+      "subjectId": "math_7",
+      "grade": 7,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 9 (آمار و احتمال) از کتاب ریاضی هفتم.",
+      "sourceNote": "ریاضی هفتم — فصل 9 (۱۲۵ تا ۱۴۸)",
+      "questionIds": [
+        "ex_math_7_ch9_l1_1",
+        "ex_math_7_ch9_l1_2"
+      ]
+    },
+    {
+      "id": "exam_science_7_ch1",
+      "titleFa": "آزمون فصل 1 علوم تجربی هفتم: تجربه و تفکر",
+      "examType": "CHAPTER",
+      "subjectId": "science_7",
+      "grade": 7,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (تجربه و تفکر) از کتاب علوم تجربی هفتم.",
+      "sourceNote": "علوم تجربی هفتم — فصل 1 (۱ تا ۸)",
+      "questionIds": [
+        "ex_science_7_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_science_7_ch2",
+      "titleFa": "آزمون فصل 2 علوم تجربی هفتم: اندازه‌گیری در علوم و ابزارهای آن",
+      "examType": "CHAPTER",
+      "subjectId": "science_7",
+      "grade": 7,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 2 (اندازه‌گیری در علوم و ابزارهای آن) از کتاب علوم تجربی هفتم.",
+      "sourceNote": "علوم تجربی هفتم — فصل 2 (۹ تا ۲۰)",
+      "questionIds": [
+        "ex_science_7_ch2_l1_1",
+        "ex_science_7_ch2_l1_2"
+      ]
+    },
+    {
+      "id": "exam_social_7_ch1",
+      "titleFa": "آزمون فصل 1 مطالعات اجتماعی هفتم: حقوق و مسئولیت‌های ما",
+      "examType": "CHAPTER",
+      "subjectId": "social_7",
+      "grade": 7,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (حقوق و مسئولیت‌های ما) از کتاب مطالعات اجتماعی هفتم.",
+      "sourceNote": "مطالعات اجتماعی هفتم — فصل 1 (۱ تا ۱۰)",
+      "questionIds": [
+        "ex_social_7_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_persian_7_ch1",
+      "titleFa": "آزمون فصل 1 فارسی هفتم: زیبایی آفرینش",
+      "examType": "CHAPTER",
+      "subjectId": "persian_7",
+      "grade": 7,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (زیبایی آفرینش) از کتاب فارسی هفتم.",
+      "sourceNote": "فارسی هفتم — فصل 1 (۷ تا ۲۶)",
+      "questionIds": [
+        "ex_persian_7_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_writing_7_ch1",
+      "titleFa": "آزمون فصل 1 نگارش هفتم: خوب دیدن و دقیق نوشتن",
+      "examType": "CHAPTER",
+      "subjectId": "writing_7",
+      "grade": 7,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (خوب دیدن و دقیق نوشتن) از کتاب نگارش هفتم.",
+      "sourceNote": "نگارش هفتم — فصل 1 (۵ تا ۲۲)",
+      "questionIds": [
+        "ex_writing_7_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_arabic_7_ch1",
+      "titleFa": "آزمون فصل 1 عربی، زبان قرآن هفتم: درس ۱ تا ۳: آشنایی، ضمایر و اسماء اشاره",
+      "examType": "CHAPTER",
+      "subjectId": "arabic_7",
+      "grade": 7,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (درس ۱ تا ۳: آشنایی، ضمایر و اسماء اشاره) از کتاب عربی، زبان قرآن هفتم.",
+      "sourceNote": "عربی، زبان قرآن هفتم — فصل 1 (۱ تا ۳۶)",
+      "questionIds": [
+        "ex_arabic_7_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_english_7_ch1",
+      "titleFa": "آزمون فصل 1 انگلیسی هفتم (Prospect 1): Lessons 1-2: My Name & My Age",
+      "examType": "CHAPTER",
+      "subjectId": "english_7",
+      "grade": 7,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (Lessons 1-2: My Name & My Age) از کتاب انگلیسی هفتم (Prospect 1).",
+      "sourceNote": "انگلیسی هفتم (Prospect 1) — فصل 1 (1 to 26)",
+      "questionIds": [
+        "ex_english_7_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_payam_7_ch1",
+      "titleFa": "آزمون فصل 1 پیام‌های آسمان هفتم: خداشناسی و معاد (درس ۱ تا ۵)",
+      "examType": "CHAPTER",
+      "subjectId": "payam_7",
+      "grade": 7,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (خداشناسی و معاد (درس ۱ تا ۵)) از کتاب پیام‌های آسمان هفتم.",
+      "sourceNote": "پیام‌های آسمان هفتم — فصل 1 (۴ تا ۴۸)",
+      "questionIds": [
+        "ex_payam_7_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_quran_7_ch1",
+      "titleFa": "آزمون فصل 1 آموزش قرآن هفتم: درس ۱ تا ۶: روان‌خوانی و قواعد وقف و تنوین",
+      "examType": "CHAPTER",
+      "subjectId": "quran_7",
+      "grade": 7,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (درس ۱ تا ۶: روان‌خوانی و قواعد وقف و تنوین) از کتاب آموزش قرآن هفتم.",
+      "sourceNote": "آموزش قرآن هفتم — فصل 1 (۱ تا ۵۶)",
+      "questionIds": [
+        "ex_quran_7_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_worktech_7_ch1",
+      "titleFa": "آزمون فصل 1 کار و فناوری هفتم: پودمان ۱ تا ۴: نوآوری، فناوری اطلاعات و مستندسازی",
+      "examType": "CHAPTER",
+      "subjectId": "worktech_7",
+      "grade": 7,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (پودمان ۱ تا ۴: نوآوری، فناوری اطلاعات و مستندسازی) از کتاب کار و فناوری هفتم.",
+      "sourceNote": "کار و فناوری هفتم — فصل 1 (۱ تا ۵۲)",
+      "questionIds": [
+        "ex_worktech_7_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_thinking_7_ch1",
+      "titleFa": "آزمون فصل 1 تفکر و سبک زندگی هفتم: تفکر، تصمیم‌گیری و مهارت‌های ارتباطی",
+      "examType": "CHAPTER",
+      "subjectId": "thinking_7",
+      "grade": 7,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (تفکر، تصمیم‌گیری و مهارت‌های ارتباطی) از کتاب تفکر و سبک زندگی هفتم.",
+      "sourceNote": "تفکر و سبک زندگی هفتم — فصل 1 (۱ تا ۱۰۲)",
+      "questionIds": [
+        "ex_thinking_7_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_art_7_ch1",
+      "titleFa": "آزمون فصل 1 فرهنگ و هنر هفتم: مبانی هنرهای تجسمی، خط، موسیقی و نمایش",
+      "examType": "CHAPTER",
+      "subjectId": "art_7",
+      "grade": 7,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (مبانی هنرهای تجسمی، خط، موسیقی و نمایش) از کتاب فرهنگ و هنر هفتم.",
+      "sourceNote": "فرهنگ و هنر هفتم — فصل 1 (۱ تا ۹۴)",
+      "questionIds": [
+        "ex_art_7_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_math_8_ch1",
+      "titleFa": "آزمون فصل 1 ریاضی هشتم: یادآوری و عددهای گویا",
+      "examType": "CHAPTER",
+      "subjectId": "math_8",
+      "grade": 8,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (یادآوری و عددهای گویا) از کتاب ریاضی هشتم.",
+      "sourceNote": "ریاضی هشتم — فصل 1 (۱ تا ۱۸)",
+      "questionIds": [
+        "ex_math_8_ch1_l1_1",
+        "ex_math_8_ch1_l1_2"
+      ]
+    },
+    {
+      "id": "exam_math_8_ch2",
+      "titleFa": "آزمون فصل 2 ریاضی هشتم: عددهای اول",
+      "examType": "CHAPTER",
+      "subjectId": "math_8",
+      "grade": 8,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 2 (عددهای اول) از کتاب ریاضی هشتم.",
+      "sourceNote": "ریاضی هشتم — فصل 2 (۱۹ تا ۳۰)",
+      "questionIds": [
+        "ex_math_8_ch2_l1_1",
+        "ex_math_8_ch2_l1_2"
+      ]
+    },
+    {
+      "id": "exam_math_8_ch3",
+      "titleFa": "آزمون فصل 3 ریاضی هشتم: چندضلعی‌ها",
+      "examType": "CHAPTER",
+      "subjectId": "math_8",
+      "grade": 8,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 3 (چندضلعی‌ها) از کتاب ریاضی هشتم.",
+      "sourceNote": "ریاضی هشتم — فصل 3 (۳۱ تا ۵۰)",
+      "questionIds": [
+        "ex_math_8_ch3_l1_1",
+        "ex_math_8_ch3_l1_2"
+      ]
+    },
+    {
+      "id": "exam_math_8_ch4",
+      "titleFa": "آزمون فصل 4 ریاضی هشتم: جبر و معادله",
+      "examType": "CHAPTER",
+      "subjectId": "math_8",
+      "grade": 8,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 4 (جبر و معادله) از کتاب ریاضی هشتم.",
+      "sourceNote": "ریاضی هشتم — فصل 4 (۵۱ تا ۶۸)",
+      "questionIds": [
+        "ex_math_8_ch4_l1_1",
+        "ex_math_8_ch4_l1_2"
+      ]
+    },
+    {
+      "id": "exam_math8_ch6",
+      "titleFa": "آزمون فصل 6 ریاضی هشتم: مثلث قائم‌الزاویه و قضیه فیثاغورس",
+      "examType": "CHAPTER",
+      "subjectId": "math_8",
+      "grade": 8,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 6 (مثلث قائم‌الزاویه و قضیه فیثاغورس) از کتاب ریاضی هشتم.",
+      "sourceNote": "ریاضی هشتم — فصل 6 (۸۳ تا ۹۶)",
+      "questionIds": [
+        "ex_m8_1",
+        "ex_math8_ch6_l1_2"
+      ]
+    },
+    {
+      "id": "exam_math_8_ch7",
+      "titleFa": "آزمون فصل 7 ریاضی هشتم: توان و جذر",
+      "examType": "CHAPTER",
+      "subjectId": "math_8",
+      "grade": 8,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 7 (توان و جذر) از کتاب ریاضی هشتم.",
+      "sourceNote": "ریاضی هشتم — فصل 7 (۹۷ تا ۱۱۴)",
+      "questionIds": [
+        "ex_math_8_ch7_l1_1",
+        "ex_math_8_ch7_l1_2"
+      ]
+    },
+    {
+      "id": "exam_sci8_ch1",
+      "titleFa": "آزمون فصل 1 علوم تجربی هشتم: مخلوط و جداسازی مواد",
+      "examType": "CHAPTER",
+      "subjectId": "science_8",
+      "grade": 8,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (مخلوط و جداسازی مواد) از کتاب علوم تجربی هشتم.",
+      "sourceNote": "علوم تجربی هشتم — فصل 1 (۱ تا ۱۲)",
+      "questionIds": [
+        "ex_s8_1",
+        "ex_sci8_ch1_l1_2"
+      ]
+    },
+    {
+      "id": "exam_social_8_ch1",
+      "titleFa": "آزمون فصل 1 مطالعات اجتماعی هشتم: تعاون و نقش دولت",
+      "examType": "CHAPTER",
+      "subjectId": "social_8",
+      "grade": 8,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (تعاون و نقش دولت) از کتاب مطالعات اجتماعی هشتم.",
+      "sourceNote": "مطالعات اجتماعی هشتم — فصل 1 (۱ تا ۴۴)",
+      "questionIds": [
+        "ex_social_8_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_persian_8_ch1",
+      "titleFa": "آزمون فصل 1 فارسی هشتم: ادبیات تعلیمی",
+      "examType": "CHAPTER",
+      "subjectId": "persian_8",
+      "grade": 8,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (ادبیات تعلیمی) از کتاب فارسی هشتم.",
+      "sourceNote": "فارسی هشتم — فصل 1 (۸ تا ۳۸)",
+      "questionIds": [
+        "ex_persian_8_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_writing_8_ch1",
+      "titleFa": "آزمون فصل 1 نگارش هشتم: نوشتن درباره موضوع و سفرنامه‌نویسی",
+      "examType": "CHAPTER",
+      "subjectId": "writing_8",
+      "grade": 8,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (نوشتن درباره موضوع و سفرنامه‌نویسی) از کتاب نگارش هشتم.",
+      "sourceNote": "نگارش هشتم — فصل 1 (۱ تا ۵۲)",
+      "questionIds": [
+        "ex_writing_8_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_arabic_8_ch1",
+      "titleFa": "آزمون فصل 1 عربی، زبان قرآن هشتم: درس ۱ تا ۵: اعداد، فعل امر و نهی",
+      "examType": "CHAPTER",
+      "subjectId": "arabic_8",
+      "grade": 8,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (درس ۱ تا ۵: اعداد، فعل امر و نهی) از کتاب عربی، زبان قرآن هشتم.",
+      "sourceNote": "عربی، زبان قرآن هشتم — فصل 1 (۱ تا ۶۴)",
+      "questionIds": [
+        "ex_arabic_8_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_english_8_ch1",
+      "titleFa": "آزمون فصل 1 انگلیسی هشتم (Prospect 2): Lessons 1-3: Nationality, My Week & Abilities",
+      "examType": "CHAPTER",
+      "subjectId": "english_8",
+      "grade": 8,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (Lessons 1-3: Nationality, My Week & Abilities) از کتاب انگلیسی هشتم (Prospect 2).",
+      "sourceNote": "انگلیسی هشتم (Prospect 2) — فصل 1 (1 to 46)",
+      "questionIds": [
+        "ex_english_8_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_payam_8_ch1",
+      "titleFa": "آزمون فصل 1 پیام‌های آسمان هشتم: آیین دوستی با خدا، توکل و نماز جماعت",
+      "examType": "CHAPTER",
+      "subjectId": "payam_8",
+      "grade": 8,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (آیین دوستی با خدا، توکل و نماز جماعت) از کتاب پیام‌های آسمان هشتم.",
+      "sourceNote": "پیام‌های آسمان هشتم — فصل 1 (۱ تا ۱۴۸)",
+      "questionIds": [
+        "ex_payam_8_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_quran_8_ch1",
+      "titleFa": "آزمون فصل 1 آموزش قرآن هشتم: تجوید مقدماتی، مد، قلقله و فهم آیات",
+      "examType": "CHAPTER",
+      "subjectId": "quran_8",
+      "grade": 8,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (تجوید مقدماتی، مد، قلقله و فهم آیات) از کتاب آموزش قرآن هشتم.",
+      "sourceNote": "آموزش قرآن هشتم — فصل 1 (۱ تا ۱۰۸)",
+      "questionIds": [
+        "ex_quran_8_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_worktech_8_ch1",
+      "titleFa": "آزمون فصل 1 کار و فناوری هشتم: شهروند الکترونیک و برنامه‌نویسی پایتون",
+      "examType": "CHAPTER",
+      "subjectId": "worktech_8",
+      "grade": 8,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (شهروند الکترونیک و برنامه‌نویسی پایتون) از کتاب کار و فناوری هشتم.",
+      "sourceNote": "کار و فناوری هشتم — فصل 1 (۱ تا ۶۴)",
+      "questionIds": [
+        "ex_worktech_8_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_thinking_8_ch1",
+      "titleFa": "آزمون فصل 1 تفکر و سبک زندگی هشتم: تفکر خلاق، هدف‌گذاری و مدیریت تعارض",
+      "examType": "CHAPTER",
+      "subjectId": "thinking_8",
+      "grade": 8,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (تفکر خلاق، هدف‌گذاری و مدیریت تعارض) از کتاب تفکر و سبک زندگی هشتم.",
+      "sourceNote": "تفکر و سبک زندگی هشتم — فصل 1 (۱ تا ۱۰۲)",
+      "questionIds": [
+        "ex_thinking_8_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_art_8_ch1",
+      "titleFa": "آزمون فصل 1 فرهنگ و هنر هشتم: طراحی، سفال‌گری، خط نستعلیق و نمایش",
+      "examType": "CHAPTER",
+      "subjectId": "art_8",
+      "grade": 8,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (طراحی، سفال‌گری، خط نستعلیق و نمایش) از کتاب فرهنگ و هنر هشتم.",
+      "sourceNote": "فرهنگ و هنر هشتم — فصل 1 (۱ تا ۹۴)",
+      "questionIds": [
+        "ex_art_8_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_math9_ch1",
+      "titleFa": "آزمون فصل 1 ریاضی نهم: مجموعه‌ها",
+      "examType": "CHAPTER",
+      "subjectId": "math_9",
+      "grade": 9,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (مجموعه‌ها) از کتاب ریاضی نهم.",
+      "sourceNote": "ریاضی نهم — فصل 1 (۱ تا ۱۸)",
+      "questionIds": [
+        "ex_m9_1",
+        "ex_math9_ch1_l1_2"
+      ]
+    },
+    {
+      "id": "exam_math_9_ch2",
+      "titleFa": "آزمون فصل 2 ریاضی نهم: عددهای حقیقی",
+      "examType": "CHAPTER",
+      "subjectId": "math_9",
+      "grade": 9,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 2 (عددهای حقیقی) از کتاب ریاضی نهم.",
+      "sourceNote": "ریاضی نهم — فصل 2 (۱۹ تا ۳۶)",
+      "questionIds": [
+        "ex_math_9_ch2_l1_1",
+        "ex_math_9_ch2_l1_2"
+      ]
+    },
+    {
+      "id": "exam_math_9_ch5",
+      "titleFa": "آزمون فصل 5 ریاضی نهم: عبارت‌های جبری",
+      "examType": "CHAPTER",
+      "subjectId": "math_9",
+      "grade": 9,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 5 (عبارت‌های جبری) از کتاب ریاضی نهم.",
+      "sourceNote": "ریاضی نهم — فصل 5 (۷۷ تا ۹۶)",
+      "questionIds": [
+        "ex_math_9_ch5_l1_1",
+        "ex_math_9_ch5_l1_2"
+      ]
+    },
+    {
+      "id": "exam_math_9_ch6",
+      "titleFa": "آزمون فصل 6 ریاضی نهم: خط و معادله‌های خطی",
+      "examType": "CHAPTER",
+      "subjectId": "math_9",
+      "grade": 9,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 6 (خط و معادله‌های خطی) از کتاب ریاضی نهم.",
+      "sourceNote": "ریاضی نهم — فصل 6 (۹۷ تا ۱۱۶)",
+      "questionIds": [
+        "ex_math_9_ch6_l1_1",
+        "ex_math_9_ch6_l1_2"
+      ]
+    },
+    {
+      "id": "exam_science_9_ch1",
+      "titleFa": "آزمون فصل 1 علوم تجربی نهم: مواد و نقش آن‌ها در زندگی",
+      "examType": "CHAPTER",
+      "subjectId": "science_9",
+      "grade": 9,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (مواد و نقش آن‌ها در زندگی) از کتاب علوم تجربی نهم.",
+      "sourceNote": "علوم تجربی نهم — فصل 1 (۱ تا ۱۰)",
+      "questionIds": [
+        "ex_science_9_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_social_9_ch1",
+      "titleFa": "آزمون فصل 1 مطالعات اجتماعی نهم: فرهنگ، هویت، خانواده و قانون",
+      "examType": "CHAPTER",
+      "subjectId": "social_9",
+      "grade": 9,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (فرهنگ، هویت، خانواده و قانون) از کتاب مطالعات اجتماعی نهم.",
+      "sourceNote": "مطالعات اجتماعی نهم — فصل 1 (۱ تا ۴۴)",
+      "questionIds": [
+        "ex_social_9_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_persian_9_ch1",
+      "titleFa": "آزمون فصل 1 فارسی نهم: ادبیات تعلیمی و دنیای قلم",
+      "examType": "CHAPTER",
+      "subjectId": "persian_9",
+      "grade": 9,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (ادبیات تعلیمی و دنیای قلم) از کتاب فارسی نهم.",
+      "sourceNote": "فارسی نهم — فصل 1 (۷ تا ۶۰)",
+      "questionIds": [
+        "ex_persian_9_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_writing_9_ch1",
+      "titleFa": "آزمون فصل 1 نگارش نهم: تحلیل متن، نامه‌نگاری و داستان‌نویسی",
+      "examType": "CHAPTER",
+      "subjectId": "writing_9",
+      "grade": 9,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (تحلیل متن، نامه‌نگاری و داستان‌نویسی) از کتاب نگارش نهم.",
+      "sourceNote": "نگارش نهم — فصل 1 (۱ تا ۹۴)",
+      "questionIds": [
+        "ex_writing_9_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_arabic_9_ch1",
+      "titleFa": "آزمون فصل 1 عربی، زبان قرآن نهم: درس ۱ تا ۵: اسم فاعل، اسم مفعول و فعل ماضی استمراری",
+      "examType": "CHAPTER",
+      "subjectId": "arabic_9",
+      "grade": 9,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (درس ۱ تا ۵: اسم فاعل، اسم مفعول و فعل ماضی استمراری) از کتاب عربی، زبان قرآن نهم.",
+      "sourceNote": "عربی، زبان قرآن نهم — فصل 1 (۱ تا ۶۶)",
+      "questionIds": [
+        "ex_arabic_9_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_english_9_ch1",
+      "titleFa": "آزمون فصل 1 انگلیسی نهم (Prospect 3): Lessons 1-3: Personality, Travel & Festivals",
+      "examType": "CHAPTER",
+      "subjectId": "english_9",
+      "grade": 9,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (Lessons 1-3: Personality, Travel & Festivals) از کتاب انگلیسی نهم (Prospect 3).",
+      "sourceNote": "انگلیسی نهم (Prospect 3) — فصل 1 (1 to 52)",
+      "questionIds": [
+        "ex_english_9_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_payam_9_ch1",
+      "titleFa": "آزمون فصل 1 پیام‌های آسمان نهم: نبوت، امامت، تولی و تبری و احکام معاملات",
+      "examType": "CHAPTER",
+      "subjectId": "payam_9",
+      "grade": 9,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (نبوت، امامت، تولی و تبری و احکام معاملات) از کتاب پیام‌های آسمان نهم.",
+      "sourceNote": "پیام‌های آسمان نهم — فصل 1 (۱ تا ۱۴۶)",
+      "questionIds": [
+        "ex_payam_9_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_quran_9_ch1",
+      "titleFa": "آزمون فصل 1 آموزش قرآن نهم: تلفظ حروف استعلا، احکام میم و نون ساکنه و تدبر",
+      "examType": "CHAPTER",
+      "subjectId": "quran_9",
+      "grade": 9,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (تلفظ حروف استعلا، احکام میم و نون ساکنه و تدبر) از کتاب آموزش قرآن نهم.",
+      "sourceNote": "آموزش قرآن نهم — فصل 1 (۱ تا ۱۰۸)",
+      "questionIds": [
+        "ex_quran_9_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_worktech_9_ch1",
+      "titleFa": "آزمون فصل 1 کار و فناوری نهم: سازوکارهای حرکتی، پایش الکترونیکی و الگوریتم پیشرفته",
+      "examType": "CHAPTER",
+      "subjectId": "worktech_9",
+      "grade": 9,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (سازوکارهای حرکتی، پایش الکترونیکی و الگوریتم پیشرفته) از کتاب کار و فناوری نهم.",
+      "sourceNote": "کار و فناوری نهم — فصل 1 (۱ تا ۱۳۲)",
+      "questionIds": [
+        "ex_worktech_9_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_thinking_9_ch1",
+      "titleFa": "آزمون فصل 1 تفکر و سبک زندگی نهم: انتخاب آگاهانه، مسئولیت‌پذیری و هدایت تحصیلی",
+      "examType": "CHAPTER",
+      "subjectId": "thinking_9",
+      "grade": 9,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (انتخاب آگاهانه، مسئولیت‌پذیری و هدایت تحصیلی) از کتاب تفکر و سبک زندگی نهم.",
+      "sourceNote": "تفکر و سبک زندگی نهم — فصل 1 (۱ تا ۱۰۲)",
+      "questionIds": [
+        "ex_thinking_9_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_art_9_ch1",
+      "titleFa": "آزمون فصل 1 فرهنگ و هنر نهم: تناسب در هنر، تئاتر، سینما و هنرهای سنتی",
+      "examType": "CHAPTER",
+      "subjectId": "art_9",
+      "grade": 9,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (تناسب در هنر، تئاتر، سینما و هنرهای سنتی) از کتاب فرهنگ و هنر نهم.",
+      "sourceNote": "فرهنگ و هنر نهم — فصل 1 (۱ تا ۹۴)",
+      "questionIds": [
+        "ex_art_9_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_defense_9_ch1",
+      "titleFa": "آزمون فصل 1 آمادگی دفاعی نهم: پدافند غیرعامل، دفاع ملی و کمک‌های اولیه",
+      "examType": "CHAPTER",
+      "subjectId": "defense_9",
+      "grade": 9,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (پدافند غیرعامل، دفاع ملی و کمک‌های اولیه) از کتاب آمادگی دفاعی نهم.",
+      "sourceNote": "آمادگی دفاعی نهم — فصل 1 (۱ تا ۹۰)",
+      "questionIds": [
+        "ex_defense_9_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_math_10_ch2",
+      "titleFa": "آزمون فصل 2 ریاضی ۱ (پایه دهم): مثلثات",
+      "examType": "CHAPTER",
+      "subjectId": "math_10",
+      "grade": 10,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 2 (مثلثات) از کتاب ریاضی ۱ (پایه دهم).",
+      "sourceNote": "ریاضی ۱ (پایه دهم) — فصل 2 (۲۹ تا ۵۲)",
+      "questionIds": [
+        "ex_math_10_ch2_l1_1",
+        "ex_math_10_ch2_l1_2"
+      ]
+    },
+    {
+      "id": "exam_math_10_ch4",
+      "titleFa": "آزمون فصل 4 ریاضی ۱ (پایه دهم): معادله‌ها و نامعادله‌ها",
+      "examType": "CHAPTER",
+      "subjectId": "math_10",
+      "grade": 10,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 4 (معادله‌ها و نامعادله‌ها) از کتاب ریاضی ۱ (پایه دهم).",
+      "sourceNote": "ریاضی ۱ (پایه دهم) — فصل 4 (۷۷ تا ۱۰۴)",
+      "questionIds": [
+        "ex_math_10_ch4_l1_1",
+        "ex_math_10_ch4_l1_2"
+      ]
+    },
+    {
+      "id": "exam_math_10_ch5",
+      "titleFa": "آزمون فصل 5 ریاضی ۱ (پایه دهم): تابع",
+      "examType": "CHAPTER",
+      "subjectId": "math_10",
+      "grade": 10,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 5 (تابع) از کتاب ریاضی ۱ (پایه دهم).",
+      "sourceNote": "ریاضی ۱ (پایه دهم) — فصل 5 (۱۰۵ تا ۱۲۸)",
+      "questionIds": [
+        "ex_math_10_ch5_l1_1",
+        "ex_math_10_ch5_l1_2"
+      ]
+    },
+    {
+      "id": "exam_geometry_10_ch1",
+      "titleFa": "آزمون فصل 1 هندسه ۱ (دهم ریاضی): ترسیم‌های هندسی و استدلال",
+      "examType": "CHAPTER",
+      "subjectId": "geometry_10",
+      "grade": 10,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (ترسیم‌های هندسی و استدلال) از کتاب هندسه ۱ (دهم ریاضی).",
+      "sourceNote": "هندسه ۱ (دهم ریاضی) — فصل 1 (۱ تا ۲۸)",
+      "questionIds": [
+        "ex_geometry_10_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_phy10_ch1",
+      "titleFa": "آزمون فصل 1 فیزیک ۱ (پایه دهم): فیزیک و اندازه‌گیری",
+      "examType": "CHAPTER",
+      "subjectId": "physics_10",
+      "grade": 10,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (فیزیک و اندازه‌گیری) از کتاب فیزیک ۱ (پایه دهم).",
+      "sourceNote": "فیزیک ۱ (پایه دهم) — فصل 1 (۱ تا ۲۶)",
+      "questionIds": [
+        "ex_p10_1",
+        "ex_p10_2"
+      ]
+    },
+    {
+      "id": "exam_chem10_ch1",
+      "titleFa": "آزمون فصل 1 شیمی ۱ (پایه دهم): کیهان زادگاه الفبای هستی",
+      "examType": "CHAPTER",
+      "subjectId": "chemistry_10",
+      "grade": 10,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (کیهان زادگاه الفبای هستی) از کتاب شیمی ۱ (پایه دهم).",
+      "sourceNote": "شیمی ۱ (پایه دهم) — فصل 1 (۱ تا ۴۴)",
+      "questionIds": [
+        "ex_c10_1",
+        "ex_chem10_ch1_l1_2"
+      ]
+    },
+    {
+      "id": "exam_bio10_ch1",
+      "titleFa": "آزمون فصل 1 زیست‌شناسی ۱ (دهم تجربی): دنیای زنده",
+      "examType": "CHAPTER",
+      "subjectId": "biology_10",
+      "grade": 10,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (دنیای زنده) از کتاب زیست‌شناسی ۱ (دهم تجربی).",
+      "sourceNote": "زیست‌شناسی ۱ (دهم تجربی) — فصل 1 (۱ تا ۱۴)",
+      "questionIds": [
+        "ex_b10_1"
+      ]
+    },
+    {
+      "id": "exam_log10_ch1",
+      "titleFa": "آزمون فصل 1 منطق (دهم علوم انسانی): ترازوی اندیشه و روابط ذهن و زبان",
+      "examType": "CHAPTER",
+      "subjectId": "logic_10",
+      "grade": 10,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (ترازوی اندیشه و روابط ذهن و زبان) از کتاب منطق (دهم علوم انسانی).",
+      "sourceNote": "منطق (دهم علوم انسانی) — فصل 1 (۱ تا ۳۸)",
+      "questionIds": [
+        "ex_log10_1",
+        "ex_log10_ch1_l1_2"
+      ]
+    },
+    {
+      "id": "exam_voc10_ch1",
+      "titleFa": "آزمون فصل 1 ریاضی ۱ (فنی‌وحرفه‌ای): نسبت و تناسب",
+      "examType": "CHAPTER",
+      "subjectId": "voc_math_10",
+      "grade": 10,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (نسبت و تناسب) از کتاب ریاضی ۱ (فنی‌وحرفه‌ای).",
+      "sourceNote": "ریاضی ۱ (فنی‌وحرفه‌ای) — فصل 1 (۱ تا ۲۴)",
+      "questionIds": [
+        "ex_voc10_1"
+      ]
+    },
+    {
+      "id": "exam_fa10_ch1",
+      "titleFa": "آزمون فصل 1 فارسی ۱ (پایه دهم): ستایش و ادبیات پایداری",
+      "examType": "CHAPTER",
+      "subjectId": "persian_10",
+      "grade": 10,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (ستایش و ادبیات پایداری) از کتاب فارسی ۱ (پایه دهم).",
+      "sourceNote": "فارسی ۱ (پایه دهم) — فصل 1 (۷ تا ۳۴)",
+      "questionIds": [
+        "ex_fa10_1"
+      ]
+    },
+    {
+      "id": "exam_humanities_math_10_ch1",
+      "titleFa": "آزمون فصل 1 ریاضی و آمار ۱ (دهم انسانی): عبارت‌های جبری",
+      "examType": "CHAPTER",
+      "subjectId": "humanities_math_10",
+      "grade": 10,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (عبارت‌های جبری) از کتاب ریاضی و آمار ۱ (دهم انسانی).",
+      "sourceNote": "ریاضی و آمار ۱ (دهم انسانی) — فصل 1 (۱ تا ۲۶)",
+      "questionIds": [
+        "ex_humanities_math_10_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_economy_10_ch1",
+      "titleFa": "آزمون فصل 1 اقتصاد (دهم انسانی): اصول انتخاب در کسب‌وکار",
+      "examType": "CHAPTER",
+      "subjectId": "economy_10",
+      "grade": 10,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (اصول انتخاب در کسب‌وکار) از کتاب اقتصاد (دهم انسانی).",
+      "sourceNote": "اقتصاد (دهم انسانی) — فصل 1 (۱ تا ۳۸)",
+      "questionIds": [
+        "ex_economy_10_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_history_10_ch1",
+      "titleFa": "آزمون فصل 1 تاریخ ۱: ایران و جهان باستان: تاریخ‌نگاری و نخستین تمدن‌های بشری",
+      "examType": "CHAPTER",
+      "subjectId": "history_10",
+      "grade": 10,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (تاریخ‌نگاری و نخستین تمدن‌های بشری) از کتاب تاریخ ۱: ایران و جهان باستان.",
+      "sourceNote": "تاریخ ۱: ایران و جهان باستان — فصل 1 (۱ تا ۴۴)",
+      "questionIds": [
+        "ex_history_10_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_sociology_10_ch1",
+      "titleFa": "آزمون فصل 1 جامعه‌شناسی ۱ (دهم انسانی): زندگی اجتماعی و جهان اجتماعی",
+      "examType": "CHAPTER",
+      "subjectId": "sociology_10",
+      "grade": 10,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (زندگی اجتماعی و جهان اجتماعی) از کتاب جامعه‌شناسی ۱ (دهم انسانی).",
+      "sourceNote": "جامعه‌شناسی ۱ (دهم انسانی) — فصل 1 (۱ تا ۶۸)",
+      "questionIds": [
+        "ex_sociology_10_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_literature_10_ch1",
+      "titleFa": "آزمون فصل 1 علوم و فنون ادبی ۱ (دهم انسانی): واج‌آرایی، سجع، جناس و سبک خراسانی",
+      "examType": "CHAPTER",
+      "subjectId": "literature_10",
+      "grade": 10,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (واج‌آرایی، سجع، جناس و سبک خراسانی) از کتاب علوم و فنون ادبی ۱ (دهم انسانی).",
+      "sourceNote": "علوم و فنون ادبی ۱ (دهم انسانی) — فصل 1 (۱ تا ۱۲۶)",
+      "questionIds": [
+        "ex_literature_10_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_arabic_10_ch1",
+      "titleFa": "آزمون فصل 1 عربی، زبان قرآن ۱ (دهم): درس ۱ تا ۴: مروری بر ماضی، مضارع، امر و باب‌های ثلاثی مزید",
+      "examType": "CHAPTER",
+      "subjectId": "arabic_10",
+      "grade": 10,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (درس ۱ تا ۴: مروری بر ماضی، مضارع، امر و باب‌های ثلاثی مزید) از کتاب عربی، زبان قرآن ۱ (دهم).",
+      "sourceNote": "عربی، زبان قرآن ۱ (دهم) — فصل 1 (۱ تا ۱۱۰)",
+      "questionIds": [
+        "ex_arabic_10_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_english_10_ch1",
+      "titleFa": "آزمون فصل 1 انگلیسی ۱ (Vision 1 - دهم): Lessons 1-2: Saving Nature & Wonders of Creation",
+      "examType": "CHAPTER",
+      "subjectId": "english_10",
+      "grade": 10,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (Lessons 1-2: Saving Nature & Wonders of Creation) از کتاب انگلیسی ۱ (Vision 1 - دهم).",
+      "sourceNote": "انگلیسی ۱ (Vision 1 - دهم) — فصل 1 (1 to 62)",
+      "questionIds": [
+        "ex_english_10_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_religion_10_ch1",
+      "titleFa": "آزمون فصل 1 دین و زندگی ۱ (دهم): درس ۱ تا ۱۲: هدف آفرینش، توحید، معاد و سنت‌های الهی",
+      "examType": "CHAPTER",
+      "subjectId": "religion_10",
+      "grade": 10,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (درس ۱ تا ۱۲: هدف آفرینش، توحید، معاد و سنت‌های الهی) از کتاب دین و زندگی ۱ (دهم).",
+      "sourceNote": "دین و زندگی ۱ (دهم) — فصل 1 (۱ تا ۱۵۸)",
+      "questionIds": [
+        "ex_religion_10_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_writing_10_ch1",
+      "titleFa": "آزمون فصل 1 نگارش ۱ (دهم مشترک): زبان معیار، بندنویسی، تشبیه و توصیف ادبی",
+      "examType": "CHAPTER",
+      "subjectId": "writing_10",
+      "grade": 10,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (زبان معیار، بندنویسی، تشبیه و توصیف ادبی) از کتاب نگارش ۱ (دهم مشترک).",
+      "sourceNote": "نگارش ۱ (دهم مشترک) — فصل 1 (۱ تا ۹۴)",
+      "questionIds": [
+        "ex_writing_10_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_geography_10_ch1",
+      "titleFa": "آزمون فصل 1 جغرافیای ایران (دهم مشترک): موقعیت جغرافیایی، ناهمواری‌ها، آب‌وهوا و منابع ایران",
+      "examType": "CHAPTER",
+      "subjectId": "geography_10",
+      "grade": 10,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (موقعیت جغرافیایی، ناهمواری‌ها، آب‌وهوا و منابع ایران) از کتاب جغرافیای ایران (دهم مشترک).",
+      "sourceNote": "جغرافیای ایران (دهم مشترک) — فصل 1 (۱ تا ۱۱۸)",
+      "questionIds": [
+        "ex_geography_10_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_defense_10_ch1",
+      "titleFa": "آزمون فصل 1 آمادگی دفاعی (دهم مشترک): امنیت ملی، دفاع مقدس، پدافند غیرعامل و امداد",
+      "examType": "CHAPTER",
+      "subjectId": "defense_10",
+      "grade": 10,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (امنیت ملی، دفاع مقدس، پدافند غیرعامل و امداد) از کتاب آمادگی دفاعی (دهم مشترک).",
+      "sourceNote": "آمادگی دفاعی (دهم مشترک) — فصل 1 (۱ تا ۱۰۲)",
+      "questionIds": [
+        "ex_defense_10_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_media_10_ch1",
+      "titleFa": "آزمون فصل 1 تفکر و سواد رسانه‌ای (دهم مشترک): رژیم مصرف رسانه‌ای و تحلیل پیام‌های تبلیغاتی",
+      "examType": "CHAPTER",
+      "subjectId": "media_10",
+      "grade": 10,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (رژیم مصرف رسانه‌ای و تحلیل پیام‌های تبلیغاتی) از کتاب تفکر و سواد رسانه‌ای (دهم مشترک).",
+      "sourceNote": "تفکر و سواد رسانه‌ای (دهم مشترک) — فصل 1 (۱ تا ۱۲۲)",
+      "questionIds": [
+        "ex_media_10_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_lab_10_ch1",
+      "titleFa": "آزمون فصل 1 آزمایشگاه علوم تجربی ۱ (دهم): ایمنی آزمایشگاه و طراحی آزمایش‌های فیزیک، شیمی و زیست",
+      "examType": "CHAPTER",
+      "subjectId": "lab_10",
+      "grade": 10,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (ایمنی آزمایشگاه و طراحی آزمایش‌های فیزیک، شیمی و زیست) از کتاب آزمایشگاه علوم تجربی ۱ (دهم).",
+      "sourceNote": "آزمایشگاه علوم تجربی ۱ (دهم) — فصل 1 (۱ تا ۱۱۰)",
+      "questionIds": [
+        "ex_lab_10_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_voc_physics_10_ch1",
+      "titleFa": "آزمون فصل 1 فیزیک (فنی‌وحرفه‌ای و کاردانش): اندازه‌گیری، نیرو، فشار، دما و الکتریسیته صنعتی",
+      "examType": "CHAPTER",
+      "subjectId": "voc_physics_10",
+      "grade": 10,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (اندازه‌گیری، نیرو، فشار، دما و الکتریسیته صنعتی) از کتاب فیزیک (فنی‌وحرفه‌ای و کاردانش).",
+      "sourceNote": "فیزیک (فنی‌وحرفه‌ای و کاردانش) — فصل 1 (۱ تا ۱۱۸)",
+      "questionIds": [
+        "ex_voc_physics_10_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_math11_ch1",
+      "titleFa": "آزمون فصل 1 حسابان ۱ (پایه یازدهم): جبر و معادله",
+      "examType": "CHAPTER",
+      "subjectId": "math_11",
+      "grade": 11,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (جبر و معادله) از کتاب حسابان ۱ (پایه یازدهم).",
+      "sourceNote": "حسابان ۱ (پایه یازدهم) — فصل 1 (۱ تا ۳۰)",
+      "questionIds": [
+        "ex_m11_1",
+        "ex_m11_2",
+        "ex_math11_ch1_l2_1"
+      ]
+    },
+    {
+      "id": "exam_math_exp_11_ch1",
+      "titleFa": "آزمون فصل 1 ریاضی ۲ (یازدهم علوم تجربی): هندسه تحلیلی و جبر",
+      "examType": "CHAPTER",
+      "subjectId": "math_exp_11",
+      "grade": 11,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (هندسه تحلیلی و جبر) از کتاب ریاضی ۲ (یازدهم علوم تجربی).",
+      "sourceNote": "ریاضی ۲ (یازدهم علوم تجربی) — فصل 1 (۱ تا ۲۵)",
+      "questionIds": [
+        "ex_math_exp_11_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_geometry_11_ch1",
+      "titleFa": "آزمون فصل 1 هندسه ۲ (یازدهم ریاضی و فیزیک): دایره",
+      "examType": "CHAPTER",
+      "subjectId": "geometry_11",
+      "grade": 11,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (دایره) از کتاب هندسه ۲ (یازدهم ریاضی و فیزیک).",
+      "sourceNote": "هندسه ۲ (یازدهم ریاضی و فیزیک) — فصل 1 (۱ تا ۴۴)",
+      "questionIds": [
+        "ex_geometry_11_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_stats_11_ch1",
+      "titleFa": "آزمون فصل 1 آمار و احتمال (یازدهم ریاضی): آشنایی با منطق و استدلال ریاضی",
+      "examType": "CHAPTER",
+      "subjectId": "stats_11",
+      "grade": 11,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (آشنایی با منطق و استدلال ریاضی) از کتاب آمار و احتمال (یازدهم ریاضی).",
+      "sourceNote": "آمار و احتمال (یازدهم ریاضی) — فصل 1 (۱ تا ۳۰)",
+      "questionIds": [
+        "ex_stats_11_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_physics_11_ch1",
+      "titleFa": "آزمون فصل 1 فیزیک ۲ (پایه یازدهم): الکتریسیته ساکن",
+      "examType": "CHAPTER",
+      "subjectId": "physics_11",
+      "grade": 11,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (الکتریسیته ساکن) از کتاب فیزیک ۲ (پایه یازدهم).",
+      "sourceNote": "فیزیک ۲ (پایه یازدهم) — فصل 1 (۱ تا ۵۲)",
+      "questionIds": [
+        "ex_physics_11_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_chemistry_11_ch1",
+      "titleFa": "آزمون فصل 1 شیمی ۲ (پایه یازدهم): قدر هدایای زمینی را بدانیم",
+      "examType": "CHAPTER",
+      "subjectId": "chemistry_11",
+      "grade": 11,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (قدر هدایای زمینی را بدانیم) از کتاب شیمی ۲ (پایه یازدهم).",
+      "sourceNote": "شیمی ۲ (پایه یازدهم) — فصل 1 (۱ تا ۴۶)",
+      "questionIds": [
+        "ex_chemistry_11_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_biology_11_ch1",
+      "titleFa": "آزمون فصل 1 زیست‌شناسی ۲ (یازدهم علوم تجربی): تنظیم عصبی",
+      "examType": "CHAPTER",
+      "subjectId": "biology_11",
+      "grade": 11,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (تنظیم عصبی) از کتاب زیست‌شناسی ۲ (یازدهم علوم تجربی).",
+      "sourceNote": "زیست‌شناسی ۲ (یازدهم علوم تجربی) — فصل 1 (۱ تا ۲۰)",
+      "questionIds": [
+        "ex_biology_11_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_geology_11_ch1",
+      "titleFa": "آزمون فصل 1 زمین‌شناسی (پایه یازدهم): زمین‌شناسی و منابع معدنی",
+      "examType": "CHAPTER",
+      "subjectId": "geology_11",
+      "grade": 11,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (زمین‌شناسی و منابع معدنی) از کتاب زمین‌شناسی (پایه یازدهم).",
+      "sourceNote": "زمین‌شناسی (پایه یازدهم) — فصل 1 (۱ تا ۲۴)",
+      "questionIds": [
+        "ex_geology_11_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_persian_11_ch1",
+      "titleFa": "آزمون فصل 1 فارسی ۲ (پایه یازدهم): ادبیات تعلیمی",
+      "examType": "CHAPTER",
+      "subjectId": "persian_11",
+      "grade": 11,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (ادبیات تعلیمی) از کتاب فارسی ۲ (پایه یازدهم).",
+      "sourceNote": "فارسی ۲ (پایه یازدهم) — فصل 1 (۱۰ تا ۳۲)",
+      "questionIds": [
+        "ex_persian_11_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_writing_11_ch1",
+      "titleFa": "آزمون فصل 1 نگارش ۲ (پایه یازدهم): انواع نوشته و ذهن‌آگاهی",
+      "examType": "CHAPTER",
+      "subjectId": "writing_11",
+      "grade": 11,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (انواع نوشته و ذهن‌آگاهی) از کتاب نگارش ۲ (پایه یازدهم).",
+      "sourceNote": "نگارش ۲ (پایه یازدهم) — فصل 1 (۱ تا ۲۶)",
+      "questionIds": [
+        "ex_writing_11_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_arabic_11_ch1",
+      "titleFa": "آزمون فصل 1 عربی، زبان قرآن ۲ (پایه یازدهم): اسلوب الشرط و الجزم",
+      "examType": "CHAPTER",
+      "subjectId": "arabic_11",
+      "grade": 11,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (اسلوب الشرط و الجزم) از کتاب عربی، زبان قرآن ۲ (پایه یازدهم).",
+      "sourceNote": "عربی، زبان قرآن ۲ (پایه یازدهم) — فصل 1 (۱ تا ۳۶)",
+      "questionIds": [
+        "ex_arabic_11_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_english_11_ch1",
+      "titleFa": "آزمون فصل 1 انگلیسی ۲ — Vision 2 (پایه یازدهم): Lesson 1: Understanding People",
+      "examType": "CHAPTER",
+      "subjectId": "english_11",
+      "grade": 11,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (Lesson 1: Understanding People) از کتاب انگلیسی ۲ — Vision 2 (پایه یازدهم).",
+      "sourceNote": "انگلیسی ۲ — Vision 2 (پایه یازدهم) — فصل 1 (۱۶ تا ۳۸)",
+      "questionIds": [
+        "ex_english_11_ch1_l1_1",
+        "ex_english_11_ch1_l1_2"
+      ]
+    },
+    {
+      "id": "exam_religion_11_ch1",
+      "titleFa": "آزمون فصل 1 دین و زندگی ۲ (پایه یازدهم): هدایت، نبوت و اعجاز قرآن",
+      "examType": "CHAPTER",
+      "subjectId": "religion_11",
+      "grade": 11,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (هدایت، نبوت و اعجاز قرآن) از کتاب دین و زندگی ۲ (پایه یازدهم).",
+      "sourceNote": "دین و زندگی ۲ (پایه یازدهم) — فصل 1 (۱ تا ۵۰)",
+      "questionIds": [
+        "ex_religion_11_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_environment_11_ch1",
+      "titleFa": "آزمون فصل 1 انسان و محیط زیست (پایه یازدهم): چالش‌های زیست‌محیطی و گرمایش جهانی",
+      "examType": "CHAPTER",
+      "subjectId": "environment_11",
+      "grade": 11,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (چالش‌های زیست‌محیطی و گرمایش جهانی) از کتاب انسان و محیط زیست (پایه یازدهم).",
+      "sourceNote": "انسان و محیط زیست (پایه یازدهم) — فصل 1 (۱ تا ۳۶)",
+      "questionIds": [
+        "ex_environment_11_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_philosophy_11_ch1",
+      "titleFa": "آزمون فصل 1 فلسفه ۱ (یازدهم علوم انسانی): چیستی فلسفه و سیر تاریخی آن",
+      "examType": "CHAPTER",
+      "subjectId": "philosophy_11",
+      "grade": 11,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (چیستی فلسفه و سیر تاریخی آن) از کتاب فلسفه ۱ (یازدهم علوم انسانی).",
+      "sourceNote": "فلسفه ۱ (یازدهم علوم انسانی) — فصل 1 (۱ تا ۴۲)",
+      "questionIds": [
+        "ex_philosophy_11_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_sociology_11_ch1",
+      "titleFa": "آزمون فصل 1 جامعه‌شناسی ۲ (یازدهم علوم انسانی): هویت و فرهنگ",
+      "examType": "CHAPTER",
+      "subjectId": "sociology_11",
+      "grade": 11,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (هویت و فرهنگ) از کتاب جامعه‌شناسی ۲ (یازدهم علوم انسانی).",
+      "sourceNote": "جامعه‌شناسی ۲ (یازدهم علوم انسانی) — فصل 1 (۱ تا ۳۶)",
+      "questionIds": [
+        "ex_sociology_11_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_psychology_11_ch1",
+      "titleFa": "آزمون فصل 1 روان‌شناسی (یازدهم علوم انسانی): علم روان‌شناسی، رشد و شناخت",
+      "examType": "CHAPTER",
+      "subjectId": "psychology_11",
+      "grade": 11,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (علم روان‌شناسی، رشد و شناخت) از کتاب روان‌شناسی (یازدهم علوم انسانی).",
+      "sourceNote": "روان‌شناسی (یازدهم علوم انسانی) — فصل 1 (۱ تا ۷۶)",
+      "questionIds": [
+        "ex_psychology_11_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_history_11_ch1",
+      "titleFa": "آزمون فصل 1 تاریخ ۲ (یازدهم علوم انسانی): تمدن اسلامی و حکومت‌های ایرانی",
+      "examType": "CHAPTER",
+      "subjectId": "history_11",
+      "grade": 11,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (تمدن اسلامی و حکومت‌های ایرانی) از کتاب تاریخ ۲ (یازدهم علوم انسانی).",
+      "sourceNote": "تاریخ ۲ (یازدهم علوم انسانی) — فصل 1 (۱ تا ۷۶)",
+      "questionIds": [
+        "ex_history_11_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_literature_11_ch1",
+      "titleFa": "آزمون فصل 1 علوم و فنون ادبی ۲ (یازدهم انسانی): سبک‌شناسی و موسیقی شعر",
+      "examType": "CHAPTER",
+      "subjectId": "literature_11",
+      "grade": 11,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (سبک‌شناسی و موسیقی شعر) از کتاب علوم و فنون ادبی ۲ (یازدهم انسانی).",
+      "sourceNote": "علوم و فنون ادبی ۲ (یازدهم انسانی) — فصل 1 (۱ تا ۶۴)",
+      "questionIds": [
+        "ex_literature_11_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_humanities_math_11_ch1",
+      "titleFa": "آزمون فصل 1 ریاضی و آمار ۲ (یازدهم علوم انسانی): آشنایی با منطق و استدلال",
+      "examType": "CHAPTER",
+      "subjectId": "humanities_math_11",
+      "grade": 11,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (آشنایی با منطق و استدلال) از کتاب ریاضی و آمار ۲ (یازدهم علوم انسانی).",
+      "sourceNote": "ریاضی و آمار ۲ (یازدهم علوم انسانی) — فصل 1 (۱ تا ۳۶)",
+      "questionIds": [
+        "ex_humanities_math_11_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_voc_math_11_ch1",
+      "titleFa": "آزمون فصل 1 ریاضی ۲ (یازدهم فنی‌وحرفه‌ای): پودمان ۱: توان و ریشه در محاسبات فنی",
+      "examType": "CHAPTER",
+      "subjectId": "voc_math_11",
+      "grade": 11,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (پودمان ۱: توان و ریشه در محاسبات فنی) از کتاب ریاضی ۲ (یازدهم فنی‌وحرفه‌ای).",
+      "sourceNote": "ریاضی ۲ (یازدهم فنی‌وحرفه‌ای) — فصل 1 (۱ تا ۲۶)",
+      "questionIds": [
+        "ex_voc_math_11_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_calculus_12_ch1",
+      "titleFa": "آزمون فصل 1 حسابان ۲ (دوازدهم ریاضی و فیزیک): تابع",
+      "examType": "CHAPTER",
+      "subjectId": "calculus_12",
+      "grade": 12,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (تابع) از کتاب حسابان ۲ (دوازدهم ریاضی و فیزیک).",
+      "sourceNote": "حسابان ۲ (دوازدهم ریاضی و فیزیک) — فصل 1 (۱ تا ۳۲)",
+      "questionIds": [
+        "ex_calculus_12_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_calculus_12_ch4",
+      "titleFa": "آزمون فصل 4 حسابان ۲ (دوازدهم ریاضی و فیزیک): مشتق",
+      "examType": "CHAPTER",
+      "subjectId": "calculus_12",
+      "grade": 12,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 4 (مشتق) از کتاب حسابان ۲ (دوازدهم ریاضی و فیزیک).",
+      "sourceNote": "حسابان ۲ (دوازدهم ریاضی و فیزیک) — فصل 4 (۹۵ تا ۱۳۰)",
+      "questionIds": [
+        "ex_calculus_12_ch4_l1_1",
+        "ex_calculus_12_ch4_l1_2"
+      ]
+    },
+    {
+      "id": "exam_geometry_12_ch1",
+      "titleFa": "آزمون فصل 1 هندسه ۳ (دوازدهم ریاضی و فیزیک): ماتریس و کاربردها",
+      "examType": "CHAPTER",
+      "subjectId": "geometry_12",
+      "grade": 12,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (ماتریس و کاربردها) از کتاب هندسه ۳ (دوازدهم ریاضی و فیزیک).",
+      "sourceNote": "هندسه ۳ (دوازدهم ریاضی و فیزیک) — فصل 1 (۱ تا ۴۴)",
+      "questionIds": [
+        "ex_geometry_12_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_discrete_12_ch1",
+      "titleFa": "آزمون فصل 1 ریاضیات گسسته (دوازدهم ریاضی): آشنایی با نظریه اعداد",
+      "examType": "CHAPTER",
+      "subjectId": "discrete_12",
+      "grade": 12,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (آشنایی با نظریه اعداد) از کتاب ریاضیات گسسته (دوازدهم ریاضی).",
+      "sourceNote": "ریاضیات گسسته (دوازدهم ریاضی) — فصل 1 (۱ تا ۳۸)",
+      "questionIds": [
+        "ex_discrete_12_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_math_12_ch1",
+      "titleFa": "آزمون فصل 1 ریاضی ۳ (دوازدهم علوم تجربی): تابع",
+      "examType": "CHAPTER",
+      "subjectId": "math_12",
+      "grade": 12,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (تابع) از کتاب ریاضی ۳ (دوازدهم علوم تجربی).",
+      "sourceNote": "ریاضی ۳ (دوازدهم علوم تجربی) — فصل 1 (۱ تا ۲۶)",
+      "questionIds": [
+        "ex_math_12_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_phy12_ch1",
+      "titleFa": "آزمون فصل 1 فیزیک ۳ (پایه دوازدهم): حرکت بر خط راست",
+      "examType": "CHAPTER",
+      "subjectId": "physics_12",
+      "grade": 12,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (حرکت بر خط راست) از کتاب فیزیک ۳ (پایه دوازدهم).",
+      "sourceNote": "فیزیک ۳ (پایه دوازدهم) — فصل 1 (۱ تا ۳۲)",
+      "questionIds": [
+        "ex_p12_1",
+        "ex_p12_2"
+      ]
+    },
+    {
+      "id": "exam_chemistry_12_ch1",
+      "titleFa": "آزمون فصل 1 شیمی ۳ (پایه دوازدهم): مولکول‌ها در خدمت تندرستی",
+      "examType": "CHAPTER",
+      "subjectId": "chemistry_12",
+      "grade": 12,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (مولکول‌ها در خدمت تندرستی) از کتاب شیمی ۳ (پایه دوازدهم).",
+      "sourceNote": "شیمی ۳ (پایه دوازدهم) — فصل 1 (۱ تا ۳۶)",
+      "questionIds": [
+        "ex_chemistry_12_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_biology_12_ch1",
+      "titleFa": "آزمون فصل 1 زیست‌شناسی ۳ (دوازدهم علوم تجربی): مولکول‌های اطلاعاتی",
+      "examType": "CHAPTER",
+      "subjectId": "biology_12",
+      "grade": 12,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (مولکول‌های اطلاعاتی) از کتاب زیست‌شناسی ۳ (دوازدهم علوم تجربی).",
+      "sourceNote": "زیست‌شناسی ۳ (دوازدهم علوم تجربی) — فصل 1 (۱ تا ۱۸)",
+      "questionIds": [
+        "ex_biology_12_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_persian_12_ch1",
+      "titleFa": "آزمون فصل 1 فارسی ۳ (پایه دوازدهم): ستایش و ادبیات تعلیمی",
+      "examType": "CHAPTER",
+      "subjectId": "persian_12",
+      "grade": 12,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (ستایش و ادبیات تعلیمی) از کتاب فارسی ۳ (پایه دوازدهم).",
+      "sourceNote": "فارسی ۳ (پایه دوازدهم) — فصل 1 (۱۰ تا ۳۸)",
+      "questionIds": [
+        "ex_persian_12_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_writing_12_ch1",
+      "titleFa": "آزمون فصل 1 نگارش ۳ (پایه دوازدهم): مقاله‌نویسی و پژوهش",
+      "examType": "CHAPTER",
+      "subjectId": "writing_12",
+      "grade": 12,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (مقاله‌نویسی و پژوهش) از کتاب نگارش ۳ (پایه دوازدهم).",
+      "sourceNote": "نگارش ۳ (پایه دوازدهم) — فصل 1 (۱ تا ۹۶)",
+      "questionIds": [
+        "ex_writing_12_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_arabic_12_ch1",
+      "titleFa": "آزمون فصل 1 عربی، زبان قرآن ۳ (پایه دوازدهم): قواعد جمعبندی و تحلیل صرفی و نحوی",
+      "examType": "CHAPTER",
+      "subjectId": "arabic_12",
+      "grade": 12,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (قواعد جمعبندی و تحلیل صرفی و نحوی) از کتاب عربی، زبان قرآن ۳ (پایه دوازدهم).",
+      "sourceNote": "عربی، زبان قرآن ۳ (پایه دوازدهم) — فصل 1 (۱ تا ۵۲)",
+      "questionIds": [
+        "ex_arabic_12_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_english_12_ch1",
+      "titleFa": "آزمون فصل 1 انگلیسی ۳ — Vision 3 (پایه دوازدهم): Lesson 1: Sense of Appreciation",
+      "examType": "CHAPTER",
+      "subjectId": "english_12",
+      "grade": 12,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (Lesson 1: Sense of Appreciation) از کتاب انگلیسی ۳ — Vision 3 (پایه دوازدهم).",
+      "sourceNote": "انگلیسی ۳ — Vision 3 (پایه دوازدهم) — فصل 1 (۱۶ تا ۴۲)",
+      "questionIds": [
+        "ex_english_12_ch1_l1_1",
+        "ex_english_12_ch1_l1_2"
+      ]
+    },
+    {
+      "id": "exam_religion_12_ch1",
+      "titleFa": "آزمون فصل 1 دین و زندگی ۳ (پایه دوازدهم): توحید و عبودیت و مسئولیت انسان",
+      "examType": "CHAPTER",
+      "subjectId": "religion_12",
+      "grade": 12,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (توحید و عبودیت و مسئولیت انسان) از کتاب دین و زندگی ۳ (پایه دوازدهم).",
+      "sourceNote": "دین و زندگی ۳ (پایه دوازدهم) — فصل 1 (۱ تا ۶۶)",
+      "questionIds": [
+        "ex_religion_12_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_health_12_ch1",
+      "titleFa": "آزمون فصل 1 سلامت و بهداشت (پایه دوازدهم): تغذیه سالم، فعالیت بدنی و پیشگیری از بیماری‌ها",
+      "examType": "CHAPTER",
+      "subjectId": "health_12",
+      "grade": 12,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (تغذیه سالم، فعالیت بدنی و پیشگیری از بیماری‌ها) از کتاب سلامت و بهداشت (پایه دوازدهم).",
+      "sourceNote": "سلامت و بهداشت (پایه دوازدهم) — فصل 1 (۱ تا ۱۲۰)",
+      "questionIds": [
+        "ex_health_12_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_family_12_ch1",
+      "titleFa": "آزمون فصل 1 مدیریت خانواده و سبک زندگی (دوازدهم): مهارت‌های ارتباطی، اقتصادی و تربیتی در خانواده",
+      "examType": "CHAPTER",
+      "subjectId": "family_12",
+      "grade": 12,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (مهارت‌های ارتباطی، اقتصادی و تربیتی در خانواده) از کتاب مدیریت خانواده و سبک زندگی (دوازدهم).",
+      "sourceNote": "مدیریت خانواده و سبک زندگی (دوازدهم) — فصل 1 (۱ تا ۱۰۸)",
+      "questionIds": [
+        "ex_family_12_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_philosophy_12_ch1",
+      "titleFa": "آزمون فصل 1 فلسفه ۲ (دوازدهم علوم انسانی): معرفت‌شناسی",
+      "examType": "CHAPTER",
+      "subjectId": "philosophy_12",
+      "grade": 12,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (معرفت‌شناسی) از کتاب فلسفه ۲ (دوازدهم علوم انسانی).",
+      "sourceNote": "فلسفه ۲ (دوازدهم علوم انسانی) — فصل 1 (۱ تا ۴۴)",
+      "questionIds": [
+        "ex_philosophy_12_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_history_12_ch1",
+      "titleFa": "آزمون فصل 1 تاریخ ۳ (ایران و جهان معاصر — دوازدهم انسانی): نهضت مشروطه تا جنگ‌های جهانی",
+      "examType": "CHAPTER",
+      "subjectId": "history_12",
+      "grade": 12,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (نهضت مشروطه تا جنگ‌های جهانی) از کتاب تاریخ ۳ (ایران و جهان معاصر — دوازدهم انسانی).",
+      "sourceNote": "تاریخ ۳ (ایران و جهان معاصر — دوازدهم انسانی) — فصل 1 (۱ تا ۸۰)",
+      "questionIds": [
+        "ex_history_12_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_sociology_12_ch1",
+      "titleFa": "آزمون فصل 1 جامعه‌شناسی ۳ (دوازدهم علوم انسانی): کنش اجتماعی، جهان اجتماعی و تحولات معاصر",
+      "examType": "CHAPTER",
+      "subjectId": "sociology_12",
+      "grade": 12,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (کنش اجتماعی، جهان اجتماعی و تحولات معاصر) از کتاب جامعه‌شناسی ۳ (دوازدهم علوم انسانی).",
+      "sourceNote": "جامعه‌شناسی ۳ (دوازدهم علوم انسانی) — فصل 1 (۱ تا ۶۴)",
+      "questionIds": [
+        "ex_sociology_12_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_geography_12_ch1",
+      "titleFa": "آزمون فصل 1 جغرافیا ۳ کاربردی (دوازدهم انسانی): آمایش سرزمین، شهرنشینی و مدیریت بحران",
+      "examType": "CHAPTER",
+      "subjectId": "geography_12",
+      "grade": 12,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (آمایش سرزمین، شهرنشینی و مدیریت بحران) از کتاب جغرافیا ۳ کاربردی (دوازدهم انسانی).",
+      "sourceNote": "جغرافیا ۳ کاربردی (دوازدهم انسانی) — فصل 1 (۱ تا ۱۱۲)",
+      "questionIds": [
+        "ex_geography_12_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_literature_12_ch1",
+      "titleFa": "آزمون فصل 1 علوم و فنون ادبی ۳ (دوازدهم انسانی): سبک‌شناسی معاصر و اختیارات شاعری",
+      "examType": "CHAPTER",
+      "subjectId": "literature_12",
+      "grade": 12,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (سبک‌شناسی معاصر و اختیارات شاعری) از کتاب علوم و فنون ادبی ۳ (دوازدهم انسانی).",
+      "sourceNote": "علوم و فنون ادبی ۳ (دوازدهم انسانی) — فصل 1 (۱ تا ۷۰)",
+      "questionIds": [
+        "ex_literature_12_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_humanities_math_12_ch1",
+      "titleFa": "آزمون فصل 1 ریاضی و آمار ۳ (دوازدهم علوم انسانی): آمار و احتمال",
+      "examType": "CHAPTER",
+      "subjectId": "humanities_math_12",
+      "grade": 12,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (آمار و احتمال) از کتاب ریاضی و آمار ۳ (دوازدهم علوم انسانی).",
+      "sourceNote": "ریاضی و آمار ۳ (دوازدهم علوم انسانی) — فصل 1 (۱ تا ۳۶)",
+      "questionIds": [
+        "ex_humanities_math_12_ch1_l1_1"
+      ]
+    },
+    {
+      "id": "exam_voc_math_12_ch1",
+      "titleFa": "آزمون فصل 1 ریاضی ۳ (دوازدهم فنی‌وحرفه‌ای): پودمان ۱: مقاطع مخروطی در طراحی صنعتی",
+      "examType": "CHAPTER",
+      "subjectId": "voc_math_12",
+      "grade": 12,
+      "durationMinutes": 10,
+      "descriptionFa": "سنجش مفاهیم فصل 1 (پودمان ۱: مقاطع مخروطی در طراحی صنعتی) از کتاب ریاضی ۳ (دوازدهم فنی‌وحرفه‌ای).",
+      "sourceNote": "ریاضی ۳ (دوازدهم فنی‌وحرفه‌ای) — فصل 1 (۱ تا ۲۶)",
+      "questionIds": [
+        "ex_voc_math_12_ch1_l1_1"
+      ]
+    }
+  ]
+}

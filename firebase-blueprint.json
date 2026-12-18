@@ -1,0 +1,169 @@
+{
+  "entities": {
+    "StudentProfile": {
+      "title": "StudentProfile",
+      "description": "Authenticated user profile, learning plan preferences, gamification stats, and parent controls.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Firebase Auth UID of the owner." },
+        "displayName": { "type": "string", "description": "Student display name." },
+        "role": { "type": "string", "enum": ["STUDENT", "PARENT", "TEACHER"] },
+        "grade": { "type": "integer", "description": "School grade 7 to 12." },
+        "academicTrack": {
+          "type": "string",
+          "enum": ["GENERAL", "MATH_PHYSICS", "EXPERIMENTAL", "HUMANITIES", "VOCATIONAL"]
+        },
+        "selectedSubjects": { "type": "array", "description": "Selected subject IDs (max 20)." },
+        "dailyGoalMinutes": { "type": "integer", "description": "Daily study goal in minutes." },
+        "learningStyle": {
+          "type": "string",
+          "enum": ["VISUAL", "STEP_BY_STEP", "PRACTICE_FIRST", "BALANCED"]
+        },
+        "xp": { "type": "integer" },
+        "streakDays": { "type": "integer" },
+        "diamonds": { "type": "integer" },
+        "leagueTier": {
+          "type": "string",
+          "enum": ["BRONZE", "SILVER", "GOLD", "SAPPHIRE", "DIAMOND"]
+        },
+        "weeklyXp": { "type": "integer" },
+        "vipPlan": {
+          "type": "string",
+          "enum": ["FREE", "VIP_MONTHLY", "VIP_QUARTERLY", "VIP_SEMIANNUAL", "VIP_ANNUAL", "FAMILY_VIP"]
+        },
+        "dailyAiQuestionsUsed": { "type": "integer" },
+        "dailyRewardedAdsUsed": { "type": "integer" },
+        "parentPinEnabled": { "type": "boolean" },
+        "parentDailyLimitMinutes": { "type": "integer" },
+        "parentSpendingBlocked": { "type": "boolean" },
+        "onboardingCompleted": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "userId", "displayName", "role", "grade", "academicTrack",
+        "selectedSubjects", "dailyGoalMinutes", "learningStyle",
+        "xp", "streakDays", "diamonds", "leagueTier", "weeklyXp",
+        "vipPlan", "dailyAiQuestionsUsed", "dailyRewardedAdsUsed",
+        "parentPinEnabled", "parentDailyLimitMinutes", "parentSpendingBlocked",
+        "onboardingCompleted", "createdAt", "updatedAt"
+      ]
+    },
+    "LessonProgress": {
+      "title": "LessonProgress",
+      "description": "Per-lesson learning progress and mastery status for a student.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "lessonId": { "type": "string" },
+        "subjectId": { "type": "string" },
+        "chapterId": { "type": "string" },
+        "status": {
+          "type": "string",
+          "enum": ["AVAILABLE", "IN_PROGRESS", "COMPLETED", "PERFECT", "REVIEW_REQUIRED"]
+        },
+        "bestScorePercent": { "type": "integer" },
+        "xpEarned": { "type": "integer" },
+        "mistakesCount": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "userId", "lessonId", "subjectId", "chapterId", "status",
+        "bestScorePercent", "xpEarned", "mistakesCount", "createdAt", "updatedAt"
+      ]
+    },
+    "ExamAttempt": {
+      "title": "ExamAttempt",
+      "description": "Completed exam record with score breakdown and weak topics.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "examId": { "type": "string" },
+        "examTitle": { "type": "string" },
+        "examType": {
+          "type": "string",
+          "enum": ["DIAGNOSTIC", "CHAPTER", "MIDTERM", "FINAL", "PRACTICE"]
+        },
+        "subjectId": { "type": "string" },
+        "grade": { "type": "integer" },
+        "scorePercent": { "type": "integer" },
+        "correctCount": { "type": "integer" },
+        "totalQuestions": { "type": "integer" },
+        "durationSeconds": { "type": "integer" },
+        "weakTopics": { "type": "array" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "userId", "examId", "examTitle", "examType", "subjectId",
+        "grade", "scorePercent", "correctCount", "totalQuestions",
+        "durationSeconds", "weakTopics", "createdAt", "updatedAt"
+      ]
+    },
+    "AiTutorSession": {
+      "title": "AiTutorSession",
+      "description": "Saved AI tutor question and textbook-grounded explanation history.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "subjectId": { "type": "string" },
+        "grade": { "type": "integer" },
+        "questionText": { "type": "string" },
+        "answerSummary": { "type": "string" },
+        "sourceVerified": { "type": "boolean" },
+        "sourceReference": { "type": "string" },
+        "inputMode": { "type": "string", "enum": ["TEXT", "CAMERA", "VOICE"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "userId", "subjectId", "grade", "questionText", "answerSummary",
+        "sourceVerified", "sourceReference", "inputMode", "createdAt", "updatedAt"
+      ]
+    },
+    "Classroom": {
+      "title": "Classroom",
+      "description": "Teacher-managed classroom with invite code and bounded student list.",
+      "type": "object",
+      "properties": {
+        "teacherUid": { "type": "string" },
+        "teacherName": { "type": "string" },
+        "title": { "type": "string" },
+        "grade": { "type": "integer" },
+        "subjectId": { "type": "string" },
+        "inviteCode": { "type": "string" },
+        "memberUids": { "type": "array" },
+        "assignmentCount": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "teacherUid", "teacherName", "title", "grade", "subjectId",
+        "inviteCode", "memberUids", "assignmentCount", "createdAt", "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/StudentProfile" },
+      "description": "Student profile and progress summary isolated by userId."
+    },
+    "/users/{userId}/lessonProgress/{lessonId}": {
+      "schema": { "$ref": "#/entities/LessonProgress" },
+      "description": "Per-lesson completion and mastery status under user."
+    },
+    "/users/{userId}/examAttempts/{attemptId}": {
+      "schema": { "$ref": "#/entities/ExamAttempt" },
+      "description": "Exam attempt history and diagnostics under user."
+    },
+    "/users/{userId}/aiTutorSessions/{sessionId}": {
+      "schema": { "$ref": "#/entities/AiTutorSession" },
+      "description": "Saved AI tutor explanations under user."
+    },
+    "/classrooms/{classroomId}": {
+      "schema": { "$ref": "#/entities/Classroom" },
+      "description": "Teacher classrooms accessible to owner teacher and enrolled members."
+    }
+  }
+}

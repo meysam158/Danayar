@@ -1,0 +1,6 @@
+{
+  "name": "دانایار",
+  "description": "پلتفرم هوشمند آموزش و یادگیری مبتنی بر کتب درسی رسمی برای دانش‌آموزان پایه‌های هفتم تا دوازدهم",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
