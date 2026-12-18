@@ -90,6 +90,20 @@ test("Student can create, read, and partially update own profile; cross-user den
     })
   );
 
+  // Client must not be able to grant itself VIP or privileged roles.
+  await assertFails(
+    aliceDb.collection("users").doc(ALICE_UID).update({
+      vipPlan: "VIP_ANNUAL",
+      updatedAt: new Date(Date.now() - 500),
+    })
+  );
+  await assertFails(
+    aliceDb.collection("users").doc(ALICE_UID).update({
+      role: "TEACHER",
+      updatedAt: new Date(Date.now() - 500),
+    })
+  );
+
   // Reject ghost field / shadow update
   await assertFails(
     aliceDb.collection("users").doc(ALICE_UID).update({
