@@ -153,7 +153,7 @@ service cloud.firestore {
                        incoming().role == 'STUDENT' &&
                        incoming().vipPlan == 'FREE' &&
                        incoming().keys().hasAll([
-                         'userId', 'displayName', 'grade', 'academicTrack',
+                         'userId', 'displayName', 'role', 'grade', 'academicTrack',
                          'selectedSubjects', 'dailyGoalMinutes', 'learningStyle',
                          'xp', 'streakDays', 'diamonds', 'leagueTier', 'weeklyXp',
                          'dailyAiQuestionsUsed', 'dailyRewardedAdsUsed',
@@ -178,10 +178,10 @@ service cloud.firestore {
                        incoming().vipPlan == existing().vipPlan &&
                        incoming().createdAt == existing().createdAt &&
                        incoming().diff(existing()).affectedKeys().hasOnly([
-                         'displayName', 'role', 'grade', 'academicTrack',
+                         'displayName', 'grade', 'academicTrack',
                          'selectedSubjects', 'dailyGoalMinutes', 'learningStyle',
                          'xp', 'streakDays', 'diamonds', 'leagueTier', 'weeklyXp',
-                         'vipPlan', 'dailyAiQuestionsUsed', 'dailyRewardedAdsUsed',
+                         'dailyAiQuestionsUsed', 'dailyRewardedAdsUsed',
                          'parentPinEnabled', 'parentDailyLimitMinutes', 'parentSpendingBlocked',
                          'onboardingCompleted', 'updatedAt'
                        ]);
