@@ -75,6 +75,7 @@ import com.example.domain.model.Exercise
 import com.example.domain.model.ExerciseType
 import com.example.domain.model.Lesson
 import com.example.domain.model.Subject
+import com.example.ui.components.AnswerFeedbackEffect
 import com.example.ui.components.DanaMascot
 import com.example.ui.components.DanaMood
 import com.example.ui.components.DanayarLayeredCard
@@ -844,6 +845,7 @@ fun InteractiveExerciseScreen(
 
             // Feedback Panel
             feedbackState?.let { (isCorrect, explanation) ->
+                AnswerFeedbackEffect(isCorrect)
                 DanayarLayeredCard(
                     containerColor = if (isCorrect) SuccessGreen.copy(alpha = 0.14f)
                     else MaterialTheme.colorScheme.error.copy(alpha = 0.12f),
