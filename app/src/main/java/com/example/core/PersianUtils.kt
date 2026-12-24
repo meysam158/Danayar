@@ -204,6 +204,8 @@ object MathExpressionValidator {
     fun normalizeMathString(input: String): String {
         var s = PersianUtils.toLatinDigits(input).trim().replace(" ", "")
         s = s.replace("٪", "%")
+        // Accept "x=5" (or "5=x") as the answer "5".
+        s = s.replace(Regex("^[a-zA-Z]=(?=.)"), "").replace(Regex("(?<=.)=[a-zA-Z]$"), "")
         if (s.endsWith("%")) {
             val num = s.dropLast(1).toDoubleOrNull()
             if (num != null) return (num / 100.0).toString()
