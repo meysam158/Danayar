@@ -78,6 +78,7 @@ import com.example.ui.screens.OfflineStateScreen
 import com.example.ui.screens.PackageStoreScreen
 import com.example.ui.screens.ParentDashboardScreen
 import com.example.ui.screens.PaymentResultScreen
+import com.example.ui.screens.VipLockedScreen
 import com.example.ui.screens.PersonalizedPlanScreen
 import com.example.ui.screens.ProfileScreen
 import com.example.ui.screens.ProgressAnalyticsScreen
@@ -651,6 +652,13 @@ fun DanayarAppRoot() {
                     val lesson = curriculumRepo.getLessonById(lessonId)
                     val subject = lesson?.let { curriculumRepo.getSubjectById(it.subjectId) }
                     val chapter = lesson?.let { curriculumRepo.getChapterById(it.chapterId)?.second }
+                    if (chapter != null && chapter.number > 1 && !uiState.isVip) {
+                        VipLockedScreen(
+                            onBack = { navController.popBackStack() },
+                            onSeePlans = { navController.navigate(DanayarRoutes.VIP_PLANS) }
+                        )
+                        return@composable
+                    }
                     LessonDetailScreen(
                         lesson = lesson,
                         subject = subject,
@@ -668,6 +676,15 @@ fun DanayarAppRoot() {
                     arguments = listOf(navArgument("lessonId") { type = NavType.StringType })
                 ) { entry ->
                     val lessonId = entry.arguments?.getString("lessonId").orEmpty()
+                    val chapterNumber = curriculumRepo.getLessonById(lessonId)
+                        ?.let { curriculumRepo.getChapterById(it.chapterId)?.second?.number }
+                    if (chapterNumber != null && chapterNumber > 1 && !uiState.isVip) {
+                        VipLockedScreen(
+                            onBack = { navController.popBackStack() },
+                            onSeePlans = { navController.navigate(DanayarRoutes.VIP_PLANS) }
+                        )
+                        return@composable
+                    }
                     InteractiveExerciseScreen(
                         lesson = curriculumRepo.getLessonById(lessonId),
                         onBack = { navController.popBackStack() },
