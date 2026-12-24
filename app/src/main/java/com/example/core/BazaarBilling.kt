@@ -11,6 +11,7 @@ import ir.cafebazaar.poolakey.Payment
 import ir.cafebazaar.poolakey.config.PaymentConfiguration
 import ir.cafebazaar.poolakey.config.SecurityCheck
 import ir.cafebazaar.poolakey.request.PurchaseRequest
+import java.lang.ref.WeakReference
 
 /**
  * Cafe Bazaar subscriptions. Product ids in the Bazaar panel must be
@@ -23,6 +24,8 @@ object BazaarBilling {
 
     private const val PREFS = "bazaar_billing"
     private const val KEY_VIP = "vip"
+
+    private var host = WeakReference<ComponentActivity>(null)
 
     private fun productId(planId: String) = "danayar_" + planId.lowercase()
 
@@ -42,7 +45,8 @@ object BazaarBilling {
     }
 
     /** Restores the cached state, then asks Bazaar which subscriptions are active. */
-    fun refresh(context: Context) {
+    fun refresh(context: ComponentActivity) {
+        host = WeakReference(context)
         if (BuildConfig.BAZAAR_RSA_KEY.isBlank()) return
         isVip = context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).getBoolean(KEY_VIP, false)
         val app = context.applicationContext
@@ -59,7 +63,8 @@ object BazaarBilling {
         }
     }
 
-    fun subscribe(activity: ComponentActivity, planId: String) {
+    fun subscribe(planId: String) {
+        val activity = host.get() ?: return
         if (BuildConfig.BAZAAR_RSA_KEY.isBlank()) {
             toast(activity, "پرداخت هنوز فعال نشده است.")
             return

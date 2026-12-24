@@ -907,7 +907,7 @@ fun DanayarAppRoot() {
                             if (itemType != "PACKAGE" && provider == PaymentProvider.CAFE_BAZAAR &&
                                 !uiState.profile.parentSpendingBlocked
                             ) {
-                                BazaarBilling.subscribe(this@MainActivity, itemId)
+                                BazaarBilling.subscribe(itemId)
                             }
                             navController.navigate(DanayarRoutes.PAYMENT_RESULT)
                         },
@@ -924,7 +924,7 @@ fun DanayarAppRoot() {
                             if (itemType != "PACKAGE" && provider == PaymentProvider.CAFE_BAZAAR &&
                                 !uiState.profile.parentSpendingBlocked
                             ) {
-                                BazaarBilling.subscribe(this@MainActivity, itemId)
+                                BazaarBilling.subscribe(itemId)
                             }
                             navController.navigate(DanayarRoutes.PAYMENT_RESULT)
                         }
@@ -940,7 +940,7 @@ fun DanayarAppRoot() {
                             if (itemType != "PACKAGE" && provider == PaymentProvider.CAFE_BAZAAR &&
                                 !uiState.profile.parentSpendingBlocked
                             ) {
-                                BazaarBilling.subscribe(this@MainActivity, itemId)
+                                BazaarBilling.subscribe(itemId)
                             }
                             navController.navigate(DanayarRoutes.PAYMENT_RESULT)
                         }
