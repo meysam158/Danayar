@@ -32,6 +32,8 @@ import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
+import com.example.core.BazaarBilling
+import com.example.core.PaymentProvider
 import com.example.core.configureAppCheck
 import com.example.data.local.DanayarDatabase
 import com.example.data.local.DiagnosticRepository
@@ -105,6 +107,7 @@ class MainActivity : ComponentActivity() {
         // Must initialize App Check before any Firebase AI Logic / Firestore calls
         configureAppCheck(this, intent)
         enableEdgeToEdge()
+        BazaarBilling.refresh(this)
         setContent {
             DanayarAppRoot()
         }
@@ -901,6 +904,11 @@ fun DanayarAppRoot() {
                         onBack = { navController.popBackStack() },
                         onStartPayment = { itemId, itemTitle, itemType, provider ->
                             vm.startPaymentFlow(itemId, itemTitle, itemType, provider)
+                            if (itemType != "PACKAGE" && provider == PaymentProvider.CAFE_BAZAAR &&
+                                !uiState.profile.parentSpendingBlocked
+                            ) {
+                                BazaarBilling.subscribe(this@MainActivity, itemId)
+                            }
                             navController.navigate(DanayarRoutes.PAYMENT_RESULT)
                         },
                         onOpenFamilyPlan = { navController.navigate(DanayarRoutes.FAMILY_PLAN) },
@@ -913,6 +921,11 @@ fun DanayarAppRoot() {
                         onBack = { navController.popBackStack() },
                         onStartPayment = { itemId, itemTitle, itemType, provider ->
                             vm.startPaymentFlow(itemId, itemTitle, itemType, provider)
+                            if (itemType != "PACKAGE" && provider == PaymentProvider.CAFE_BAZAAR &&
+                                !uiState.profile.parentSpendingBlocked
+                            ) {
+                                BazaarBilling.subscribe(this@MainActivity, itemId)
+                            }
                             navController.navigate(DanayarRoutes.PAYMENT_RESULT)
                         }
                     )
@@ -924,6 +937,11 @@ fun DanayarAppRoot() {
                         onBack = { navController.popBackStack() },
                         onStartPayment = { itemId, itemTitle, itemType, provider ->
                             vm.startPaymentFlow(itemId, itemTitle, itemType, provider)
+                            if (itemType != "PACKAGE" && provider == PaymentProvider.CAFE_BAZAAR &&
+                                !uiState.profile.parentSpendingBlocked
+                            ) {
+                                BazaarBilling.subscribe(this@MainActivity, itemId)
+                            }
                             navController.navigate(DanayarRoutes.PAYMENT_RESULT)
                         }
                     )

@@ -19,6 +19,9 @@ android {
     versionCode = 1
     versionName = "1.0"
 
+    // Public key from the Cafe Bazaar panel. Purchases stay disabled while it is empty.
+    buildConfigField("String", "BAZAAR_RSA_KEY", "\"${System.getenv("BAZAAR_RSA_KEY") ?: ""}\"")
+
     testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
   }
 
@@ -106,6 +109,7 @@ dependencies {
   implementation(libs.androidx.room.ktx)
   implementation(libs.androidx.room.runtime)
   implementation(libs.coil.compose)
+  implementation("com.github.cafebazaar.Poolakey:poolakey:2.2.0")
   implementation(libs.converter.moshi)
   implementation(libs.firebase.ai)
   implementation(libs.firebase.firestore)

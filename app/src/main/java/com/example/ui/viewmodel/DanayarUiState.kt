@@ -1,5 +1,7 @@
 package com.example.ui.viewmodel
 
+import com.example.core.BazaarBilling
+
 import com.example.core.AdPlacementConfig
 import com.example.core.PaymentProvider
 import com.example.core.PaymentVerificationState
@@ -104,7 +106,7 @@ data class DanayarMainUiState(
     val userNotice: String? = null
 ) {
     val isVip: Boolean
-        get() = VipPlanId.fromRaw(profile.vipPlan) != VipPlanId.FREE
+        get() = VipPlanId.fromRaw(profile.vipPlan) != VipPlanId.FREE || BazaarBilling.isVip
 
     val dailyAiLimit: Int
         get() = when (VipPlanId.fromRaw(profile.vipPlan)) {

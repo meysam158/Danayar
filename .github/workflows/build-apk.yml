@@ -17,6 +17,7 @@ jobs:
       KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
       STORE_PASSWORD: ${{ secrets.STORE_PASSWORD }}
       KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+      BAZAAR_RSA_KEY: ${{ secrets.BAZAAR_RSA_KEY }}
 
     steps:
       - name: Checkout repository
