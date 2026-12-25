@@ -103,7 +103,13 @@ class TextbookCurriculumRepository(
         if (exam.questions.size >= MIN_EXAM_QUESTIONS) return exam
         val subject = subjects.firstOrNull { it.id == exam.subjectId } ?: return exam
         val usedIds = exam.questions.map { it.id }.toSet()
-        val extra = subject.chapters
+        // Math 7 chapter exams draw only from their own chapter.
+        val chapters = if (exam.examType == ExamType.CHAPTER && subject.id == "math_7") {
+            subject.chapters.filter { c -> c.lessons.any { l -> l.exercises.any { it.id in usedIds } } }
+        } else {
+            subject.chapters
+        }
+        val extra = chapters
             .flatMap { it.lessons }
             .flatMap { it.exercises }
             .distinctBy { it.id }
