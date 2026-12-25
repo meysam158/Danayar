@@ -576,7 +576,7 @@ fun InteractiveExerciseScreen(
                                 // Clean schematic graduated cylinder illustration
                                 val cx = size.width / 2f
                                 drawRect(
-                                    color = MaterialTheme.colorScheme.primary,
+                                    color = OceanBlue,
                                     topLeft = Offset(cx - 35f, 10f),
                                     size = Size(70f, size.height - 20f)
                                 )
