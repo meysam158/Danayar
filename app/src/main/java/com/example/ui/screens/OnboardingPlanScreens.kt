@@ -101,7 +101,7 @@ fun GradeSelectionScreen(
                         .clickable { grade = g }
                         .testTag("grade_option_$g"),
                     shape = RoundedCornerShape(18.dp),
-                    color = if (isSelected) IceBlue else MaterialTheme.colorScheme.surface,
+                    color = if (isSelected) MaterialTheme.colorScheme.primaryContainer else MaterialTheme.colorScheme.surface,
                     border = BorderStroke(
                         if (isSelected) 2.dp else 1.dp,
                         if (isSelected) OceanBlue else MaterialTheme.colorScheme.outline
@@ -186,7 +186,7 @@ fun AcademicTrackSelectionScreen(
             availableTracks.forEach { track ->
                 val isSelected = selectedTrack == track
                 DanayarLayeredCard(
-                    containerColor = if (isSelected) IceBlue else MaterialTheme.colorScheme.surface,
+                    containerColor = if (isSelected) MaterialTheme.colorScheme.primaryContainer else MaterialTheme.colorScheme.surface,
                     borderColor = if (isSelected) OceanBlue else MaterialTheme.colorScheme.outline.copy(alpha = 0.5f),
                     onClick = { selectedTrack = track },
                     modifier = Modifier.testTag("track_${track.id}")
@@ -341,7 +341,7 @@ fun SubjectSelectionScreen(
                 }
             }
 
-            DanayarLayeredCard(containerColor = IceBlue, borderColor = OceanBlue) {
+            DanayarLayeredCard(containerColor = MaterialTheme.colorScheme.primaryContainer, borderColor = OceanBlue) {
                 Text(
                     text = "نحوه شروع یادگیری خود را انتخاب کنید",
                     style = MaterialTheme.typography.titleSmall,
@@ -369,7 +369,7 @@ fun SubjectSelectionScreen(
                     shape = RoundedCornerShape(16.dp),
                     border = BorderStroke(1.5.dp, OceanBlue)
                 ) {
-                    Text("شرکت در آزمون تعیین سطح اختیاری", fontWeight = FontWeight.Bold, color = OceanBlue)
+                    Text("شرکت در آزمون تعیین سطح اختیاری", fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.primary)
                 }
             }
         }
@@ -427,7 +427,7 @@ fun DiagnosticAssessmentScreen(
             Text(
                 text = "پرسش ${PersianUtils.toPersianInt(currentIndex + 1)} از ${PersianUtils.toPersianInt(questions.size)}",
                 style = MaterialTheme.typography.labelLarge,
-                color = OceanBlue
+                color = MaterialTheme.colorScheme.primary
             )
 
             DanayarLayeredCard {
@@ -445,7 +445,7 @@ fun DiagnosticAssessmentScreen(
                         .clickable { selectedOption = opt }
                         .testTag("diag_opt_$opt"),
                     shape = RoundedCornerShape(16.dp),
-                    color = if (isSelected) IceBlue else MaterialTheme.colorScheme.surface,
+                    color = if (isSelected) MaterialTheme.colorScheme.primaryContainer else MaterialTheme.colorScheme.surface,
                     border = BorderStroke(
                         if (isSelected) 2.dp else 1.dp,
                         if (isSelected) OceanBlue else MaterialTheme.colorScheme.outline
@@ -581,12 +581,12 @@ fun PersonalizedPlanScreen(
                                 Text(
                                     text = "${step.subjectTitleFa} • ${step.chapterTitleFa} (${PersianUtils.toPersianInt(step.exerciseCount)} تمرین)",
                                     style = MaterialTheme.typography.labelSmall,
-                                    color = OceanBlue
+                                    color = MaterialTheme.colorScheme.primary
                                 )
                             }
                             Surface(
                                 shape = RoundedCornerShape(50),
-                                color = if (step.isPriorityReview) IceBlue else MaterialTheme.colorScheme.surfaceVariant
+                                color = if (step.isPriorityReview) MaterialTheme.colorScheme.primaryContainer else MaterialTheme.colorScheme.surfaceVariant
                             ) {
                                 Text(
                                     text = step.statusBadgeFa,

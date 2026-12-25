@@ -158,7 +158,7 @@ fun LessonDetailScreen(
                             text = "صفحه ${PersianUtils.toPersianInt(lesson.pageNumber)}",
                             style = MaterialTheme.typography.labelLarge,
                             fontWeight = FontWeight.Bold,
-                            color = OceanBlue
+                            color = MaterialTheme.colorScheme.primary
                         )
                     }
                     Spacer(modifier = Modifier.height(8.dp))
@@ -243,7 +243,7 @@ fun LessonDetailScreen(
                         Text("تعاریف و مفاهیم کلیدی درس", style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold)
                         Spacer(modifier = Modifier.height(6.dp))
                         lesson.importantDefinitions.forEach { def ->
-                            Text(def.term, fontWeight = FontWeight.Bold, color = OceanBlue, style = MaterialTheme.typography.titleSmall)
+                            Text(def.term, fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.primary, style = MaterialTheme.typography.titleSmall)
                             PersianProseWithMath(text = def.definition, style = MaterialTheme.typography.bodySmall)
                             Spacer(modifier = Modifier.height(6.dp))
                         }
@@ -254,7 +254,7 @@ fun LessonDetailScreen(
             if (lesson.keyPoints.isNotEmpty()) {
                 item {
                     DanayarLayeredCard(containerColor = MaterialTheme.colorScheme.surfaceVariant) {
-                        Text("نکات کلیدی و اصطلاحات مهم", style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold, color = OceanBlue)
+                        Text("نکات کلیدی و اصطلاحات مهم", style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.primary)
                         Spacer(modifier = Modifier.height(6.dp))
                         lesson.keyPoints.forEach { point ->
                             Row(
@@ -262,7 +262,7 @@ fun LessonDetailScreen(
                                 horizontalArrangement = Arrangement.spacedBy(6.dp),
                                 modifier = Modifier.padding(vertical = 2.dp)
                             ) {
-                                Text("•", color = OceanBlue, fontWeight = FontWeight.ExtraBold)
+                                Text("•", color = MaterialTheme.colorScheme.primary, fontWeight = FontWeight.ExtraBold)
                                 PersianProseWithMath(text = point, style = MaterialTheme.typography.bodySmall)
                             }
                         }
@@ -278,7 +278,7 @@ fun LessonDetailScreen(
                                 text = "${example.titleFa} (صفحه ${PersianUtils.toPersianInt(example.pageNumber)})",
                                 style = MaterialTheme.typography.titleSmall,
                                 fontWeight = FontWeight.Bold,
-                                color = OceanBlue
+                                color = MaterialTheme.colorScheme.primary
                             )
                             Spacer(modifier = Modifier.height(6.dp))
                             PersianProseWithMath(text = example.problemText)
@@ -302,7 +302,7 @@ fun LessonDetailScreen(
             if (lesson.diagramNotes.isNotEmpty()) {
                 item {
                     DanayarLayeredCard {
-                        Text("جدول، نمودار و تصویر آموزشی درس", style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold, color = OceanBlue)
+                        Text("جدول، نمودار و تصویر آموزشی درس", style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.primary)
                         Spacer(modifier = Modifier.height(6.dp))
                         lesson.diagramNotes.forEach { note ->
                             PersianProseWithMath(text = "• $note", style = MaterialTheme.typography.bodySmall)
@@ -325,10 +325,10 @@ fun LessonDetailScreen(
             }
 
             item {
-                DanayarLayeredCard(containerColor = IceBlue, borderColor = SkyBlue) {
-                    Text("خلاصه سریع مرور", style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold, color = OceanBlue)
+                DanayarLayeredCard(containerColor = MaterialTheme.colorScheme.primaryContainer, borderColor = SkyBlue) {
+                    Text("خلاصه سریع مرور", style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.primary)
                     Spacer(modifier = Modifier.height(4.dp))
-                    PersianProseWithMath(text = lesson.revisionSummary, style = MaterialTheme.typography.bodyMedium, color = DeepNavy)
+                    PersianProseWithMath(text = lesson.revisionSummary, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onPrimaryContainer)
                 }
             }
 
@@ -548,7 +548,7 @@ fun InteractiveExerciseScreen(
                 Text(
                     text = "${exercise.type.titleFa} • $difficultyLabel",
                     style = MaterialTheme.typography.labelMedium,
-                    color = OceanBlue,
+                    color = MaterialTheme.colorScheme.primary,
                     fontWeight = FontWeight.Bold,
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis
@@ -568,7 +568,7 @@ fun InteractiveExerciseScreen(
                     Spacer(modifier = Modifier.height(10.dp))
                     Surface(
                         shape = RoundedCornerShape(14.dp),
-                        color = IceBlue,
+                        color = MaterialTheme.colorScheme.primaryContainer,
                         modifier = Modifier.fillMaxWidth()
                     ) {
                         Column(modifier = Modifier.padding(12.dp)) {
@@ -576,7 +576,7 @@ fun InteractiveExerciseScreen(
                                 // Clean schematic graduated cylinder illustration
                                 val cx = size.width / 2f
                                 drawRect(
-                                    color = OceanBlue,
+                                    color = MaterialTheme.colorScheme.primary,
                                     topLeft = Offset(cx - 35f, 10f),
                                     size = Size(70f, size.height - 20f)
                                 )
@@ -589,7 +589,7 @@ fun InteractiveExerciseScreen(
                             Text(
                                 text = exercise.diagramDescription,
                                 style = MaterialTheme.typography.labelSmall,
-                                color = OceanBlue,
+                                color = MaterialTheme.colorScheme.primary,
                                 fontWeight = FontWeight.Bold
                             )
                         }
@@ -624,7 +624,7 @@ fun InteractiveExerciseScreen(
                                 .clickable(enabled = feedbackState == null) { selectedOption = opt }
                                 .testTag("exercise_option_$opt"),
                             shape = RoundedCornerShape(16.dp),
-                            color = if (isSelected) IceBlue else MaterialTheme.colorScheme.surface,
+                            color = if (isSelected) MaterialTheme.colorScheme.primaryContainer else MaterialTheme.colorScheme.surface,
                             border = BorderStroke(
                                 if (isSelected) 2.dp else 1.dp,
                                 if (isSelected) OceanBlue else MaterialTheme.colorScheme.outline
@@ -649,7 +649,7 @@ fun InteractiveExerciseScreen(
                                     .clickable(enabled = feedbackState == null) { selectedOption = opt }
                                     .testTag("exercise_option_$opt"),
                                 shape = RoundedCornerShape(16.dp),
-                                color = if (isSelected) IceBlue else MaterialTheme.colorScheme.surface,
+                                color = if (isSelected) MaterialTheme.colorScheme.primaryContainer else MaterialTheme.colorScheme.surface,
                                 border = BorderStroke(
                                     if (isSelected) 2.dp else 1.dp,
                                     if (isSelected) OceanBlue else MaterialTheme.colorScheme.outline
@@ -792,7 +792,7 @@ fun InteractiveExerciseScreen(
                                         .fillMaxWidth()
                                         .clickable(enabled = feedbackState == null) { activeLeftMatch = pair.left },
                                     shape = RoundedCornerShape(12.dp),
-                                    color = if (isActive) IceBlue else MaterialTheme.colorScheme.surface,
+                                    color = if (isActive) MaterialTheme.colorScheme.primaryContainer else MaterialTheme.colorScheme.surface,
                                     border = BorderStroke(1.5.dp, if (isActive) OceanBlue else MaterialTheme.colorScheme.outline)
                                 ) {
                                     Column(modifier = Modifier.padding(10.dp)) {
@@ -865,7 +865,7 @@ fun InteractiveExerciseScreen(
                             text = "تحلیل گزینه‌های نادرست:",
                             style = MaterialTheme.typography.labelMedium,
                             fontWeight = FontWeight.Bold,
-                            color = OceanBlue
+                            color = MaterialTheme.colorScheme.primary
                         )
                         exercise.distractorExplanations.forEach { (opt, reason) ->
                             PersianProseWithMath(
@@ -1009,7 +1009,7 @@ fun LessonResultsScreen(
                         Text("دقت پاسخ", style = MaterialTheme.typography.labelMedium)
                     }
                     Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                        Text("+${PersianUtils.toPersianInt(xpEarned)}", style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.ExtraBold, color = OceanBlue)
+                        Text("+${PersianUtils.toPersianInt(xpEarned)}", style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.ExtraBold, color = MaterialTheme.colorScheme.primary)
                         Text("امتیاز XP", style = MaterialTheme.typography.labelMedium)
                     }
                     Column(horizontalAlignment = Alignment.CenterHorizontally) {

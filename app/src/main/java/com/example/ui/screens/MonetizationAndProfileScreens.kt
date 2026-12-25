@@ -185,7 +185,7 @@ fun VipPlansScreen(
                         text = plan.priceToman?.let { "${PersianUtils.toPersianLong(it)} تومان" }
                             ?: "تعرفه این طرح به‌صورت پویا از پنل مدیریت سرور تنظیم می‌شود",
                         style = MaterialTheme.typography.labelMedium,
-                        color = OceanBlue,
+                        color = MaterialTheme.colorScheme.primary,
                         fontWeight = FontWeight.Bold
                     )
                     Spacer(modifier = Modifier.height(10.dp))
@@ -304,7 +304,7 @@ fun PackageStoreScreen(
                             Text(
                                 text = pkg.category,
                                 style = MaterialTheme.typography.labelSmall,
-                                color = OceanBlue,
+                                color = MaterialTheme.colorScheme.primary,
                                 fontWeight = FontWeight.Bold,
                                 modifier = Modifier.padding(horizontal = 10.dp, vertical = 4.dp)
                             )
@@ -323,7 +323,7 @@ fun PackageStoreScreen(
                     Text(
                         text = "${PersianUtils.toPersianInt(pkg.includedChaptersCount)} فصل • ${PersianUtils.toPersianInt(pkg.includedExamsCount)} آزمون • اعتبار ${PersianUtils.toPersianInt(pkg.validityDays)} روز",
                         style = MaterialTheme.typography.labelSmall,
-                        color = OceanBlue
+                        color = MaterialTheme.colorScheme.primary
                     )
                     Spacer(modifier = Modifier.height(10.dp))
                     GlossyPrimaryButton(
@@ -410,7 +410,7 @@ fun PaymentResultScreen(
                 Text(
                     text = "درگاه انتخابی: ${paymentState.provider.titleFa}",
                     style = MaterialTheme.typography.labelMedium,
-                    color = OceanBlue
+                    color = MaterialTheme.colorScheme.primary
                 )
                 Spacer(modifier = Modifier.height(8.dp))
                 Text(
@@ -633,11 +633,11 @@ fun NotificationsScreen(
         ) {
             items(state.notifications) { item ->
                 DanayarLayeredCard(
-                    containerColor = if (item.unread) IceBlue else MaterialTheme.colorScheme.surface,
+                    containerColor = if (item.unread) MaterialTheme.colorScheme.primaryContainer else MaterialTheme.colorScheme.surface,
                     borderColor = if (item.unread) OceanBlue else MaterialTheme.colorScheme.outline.copy(alpha = 0.4f)
                 ) {
                     Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
-                        Text(item.category, style = MaterialTheme.typography.labelSmall, color = OceanBlue, fontWeight = FontWeight.Bold)
+                        Text(item.category, style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.primary, fontWeight = FontWeight.Bold)
                         Text(item.timeLabelFa, style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                     }
                     Spacer(modifier = Modifier.height(4.dp))
@@ -788,7 +788,7 @@ fun EmptyAndErrorStateScreen(
                         Text(src.title, fontWeight = FontWeight.Bold)
                         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(4.dp)) {
                             Icon(Icons.Rounded.Verified, contentDescription = null, tint = OceanBlue, modifier = Modifier.size(16.dp))
-                            Text(PersianUtils.toPersianPercent(src.pageCoveragePercent), color = OceanBlue, fontWeight = FontWeight.Bold)
+                            Text(PersianUtils.toPersianPercent(src.pageCoveragePercent), color = MaterialTheme.colorScheme.primary, fontWeight = FontWeight.Bold)
                         }
                     }
                     Text(

@@ -235,7 +235,7 @@ fun HomeDashboardScreen(
         if (!state.isAuthenticated) {
             item {
                 DanayarLayeredCard(
-                    containerColor = IceBlue,
+                    containerColor = MaterialTheme.colorScheme.primaryContainer,
                     borderColor = OceanBlue,
                     onClick = { onNavigate(DanayarRoutes.LOGIN) }
                 ) {
@@ -249,19 +249,19 @@ fun HomeDashboardScreen(
                                 text = "حساب مهمان فعال است",
                                 style = MaterialTheme.typography.titleSmall,
                                 fontWeight = FontWeight.Bold,
-                                color = DeepNavy
+                                color = MaterialTheme.colorScheme.onPrimaryContainer
                             )
                             Text(
                                 text = "برای همگام‌سازی ابری پیشرفت، گزارش والدین و کلاس درس، با گوگل وارد شوید.",
                                 style = MaterialTheme.typography.bodySmall,
-                                color = RoyalNavy
+                                color = MaterialTheme.colorScheme.onPrimaryContainer
                             )
                         }
                         Text(
                             text = "اتصال",
                             style = MaterialTheme.typography.labelLarge,
                             fontWeight = FontWeight.ExtraBold,
-                            color = OceanBlue
+                            color = MaterialTheme.colorScheme.primary
                         )
                     }
                 }
@@ -284,7 +284,7 @@ fun HomeDashboardScreen(
                     Text(
                         text = "${PersianUtils.toPersianInt(state.dailyStudyMinutesDone)} از ${PersianUtils.toPersianInt(profile.dailyGoalMinutes)} دقیقه",
                         style = MaterialTheme.typography.labelLarge,
-                        color = OceanBlue
+                        color = MaterialTheme.colorScheme.primary
                     )
                 }
                 Spacer(modifier = Modifier.height(8.dp))
@@ -325,7 +325,7 @@ fun HomeDashboardScreen(
             val latestReport = state.diagnostic.diagnosticReports.firstOrNull()
             DanayarLayeredCard(
                 modifier = Modifier.testTag("home_diagnostic_card"),
-                containerColor = if (pausedSession != null) WarmOrange.copy(alpha = 0.12f) else IceBlue,
+                containerColor = if (pausedSession != null) WarmOrange.copy(alpha = 0.12f) else MaterialTheme.colorScheme.primaryContainer,
                 borderColor = if (pausedSession != null) WarmOrange else OceanBlue
             ) {
                 Row(
@@ -342,7 +342,7 @@ fun HomeDashboardScreen(
                             },
                             style = MaterialTheme.typography.titleMedium,
                             fontWeight = FontWeight.Bold,
-                            color = DeepNavy
+                            color = MaterialTheme.colorScheme.onPrimaryContainer
                         )
                         Spacer(modifier = Modifier.height(4.dp))
                         Text(
@@ -352,7 +352,7 @@ fun HomeDashboardScreen(
                                 else -> "مسیر استاندارد کتاب‌های پایه ${PersianUtils.toPersianInt(profile.grade)} باز است؛ برای شخصی‌سازی دقیق‌تر می‌توانید ارزیابی بدهید."
                             },
                             style = MaterialTheme.typography.bodySmall,
-                            color = RoyalNavy
+                            color = MaterialTheme.colorScheme.onPrimaryContainer
                         )
                     }
                 }
@@ -392,7 +392,7 @@ fun HomeDashboardScreen(
                 Text(
                     text = "مشاهده همه",
                     style = MaterialTheme.typography.labelLarge,
-                    color = OceanBlue,
+                    color = MaterialTheme.colorScheme.primary,
                     modifier = Modifier.clickable { onNavigate(DanayarRoutes.MISSIONS) }
                 )
             }
@@ -442,7 +442,7 @@ fun HomeDashboardScreen(
                 Text(
                     text = "تمام پایه‌ها (۷–۱۲)",
                     style = MaterialTheme.typography.labelLarge,
-                    color = OceanBlue,
+                    color = MaterialTheme.colorScheme.primary,
                     modifier = Modifier
                         .clickable { onNavigate(DanayarRoutes.GRADE_OVERVIEW) }
                         .testTag("home_all_grades_link")
@@ -480,7 +480,7 @@ fun HomeDashboardScreen(
             Spacer(modifier = Modifier.height(10.dp))
             DanayarLayeredCard(
                 modifier = Modifier.testTag("home_coverage_dashboard_card"),
-                containerColor = IceBlue,
+                containerColor = MaterialTheme.colorScheme.primaryContainer,
                 borderColor = OceanBlue.copy(alpha = 0.5f),
                 onClick = { onNavigate(DanayarRoutes.COVERAGE_DASHBOARD) }
             ) {
@@ -500,12 +500,12 @@ fun HomeDashboardScreen(
                                 text = "نقشه کامل پوشش کتب درسی (۷ تا ۱۲)",
                                 style = MaterialTheme.typography.titleSmall,
                                 fontWeight = FontWeight.Bold,
-                                color = DeepNavy
+                                color = MaterialTheme.colorScheme.onPrimaryContainer
                             )
                             Text(
                                 text = "مشاهده آمار واقعی فصل‌ها، درس‌ها و بانک تمرین",
                                 style = MaterialTheme.typography.labelSmall,
-                                color = RoyalNavy
+                                color = MaterialTheme.colorScheme.onPrimaryContainer
                             )
                         }
                     }
@@ -513,7 +513,7 @@ fun HomeDashboardScreen(
                         text = "مشاهده",
                         style = MaterialTheme.typography.labelLarge,
                         fontWeight = FontWeight.ExtraBold,
-                        color = OceanBlue
+                        color = MaterialTheme.colorScheme.primary
                     )
                 }
             }
@@ -775,17 +775,17 @@ fun GradeOverviewScreen(
             verticalArrangement = Arrangement.spacedBy(12.dp)
         ) {
             item {
-                DanayarLayeredCard(containerColor = IceBlue, borderColor = OceanBlue) {
+                DanayarLayeredCard(containerColor = MaterialTheme.colorScheme.primaryContainer, borderColor = OceanBlue) {
                     Text(
                         text = "نقشه پوشش منابع رسمی آموزش‌وپرورش",
                         style = MaterialTheme.typography.titleMedium,
                         fontWeight = FontWeight.Bold,
-                        color = DeepNavy
+                        color = MaterialTheme.colorScheme.onPrimaryContainer
                     )
                     Text(
                         text = "منبع اصلی: ${OfficialSourcesPolicy.CHAP_BASE_URL} و ${OfficialSourcesPolicy.OERP_BASE_URL}\nدرصد پوشش هر کتاب بر اساس صفحات و فصل‌های استخراج‌شده و بازبینی‌شده محاسبه می‌شود و بخش‌های ناقص صریحاً اعلام می‌شوند.",
                         style = MaterialTheme.typography.bodySmall,
-                        color = RoyalNavy
+                        color = MaterialTheme.colorScheme.onPrimaryContainer
                     )
                     Spacer(modifier = Modifier.height(8.dp))
                     OutlinedButton(
@@ -795,7 +795,7 @@ fun GradeOverviewScreen(
                             .testTag("open_coverage_dashboard_btn"),
                         border = BorderStroke(1.dp, OceanBlue)
                     ) {
-                        Text("مشاهده گزارش جامع پوشش کل پایه‌ها", fontWeight = FontWeight.Bold, color = OceanBlue)
+                        Text("مشاهده گزارش جامع پوشش کل پایه‌ها", fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.primary)
                     }
                 }
             }
@@ -893,7 +893,7 @@ fun GradeOverviewScreen(
                                 Text(
                                     text = hit.kind.titleFa,
                                     style = MaterialTheme.typography.labelSmall,
-                                    color = OceanBlue,
+                                    color = MaterialTheme.colorScheme.primary,
                                     fontWeight = FontWeight.Bold
                                 )
                                 SourceVerificationChip(status = hit.verificationStatus)
@@ -946,7 +946,7 @@ fun GradeOverviewScreen(
                         Text(
                             text = "${PersianUtils.toPersianInt(subject.chapters.size)} فصل • ${PersianUtils.toPersianInt(lessonsCount)} درس • ${PersianUtils.toPersianInt(exercisesCount)} تمرین",
                             style = MaterialTheme.typography.labelMedium,
-                            color = OceanBlue,
+                            color = MaterialTheme.colorScheme.primary,
                             fontWeight = FontWeight.Bold
                         )
                         Text(
@@ -1039,7 +1039,7 @@ fun SubjectOverviewScreen(
                             text = "جزئیات فصل",
                             style = MaterialTheme.typography.labelMedium,
                             fontWeight = FontWeight.Bold,
-                            color = OceanBlue
+                            color = MaterialTheme.colorScheme.primary
                         )
                     }
                     Text(
@@ -1063,7 +1063,7 @@ fun SubjectOverviewScreen(
                                 verticalAlignment = Alignment.CenterVertically
                             ) {
                                 Text(lesson.titleFa, fontWeight = FontWeight.Bold, style = MaterialTheme.typography.bodyMedium, modifier = Modifier.weight(1f))
-                                Text("صفحه ${PersianUtils.toPersianInt(lesson.pageNumber)}", style = MaterialTheme.typography.labelSmall, color = OceanBlue)
+                                Text("صفحه ${PersianUtils.toPersianInt(lesson.pageNumber)}", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.primary)
                             }
                         }
                     }

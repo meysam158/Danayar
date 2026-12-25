@@ -171,7 +171,7 @@ fun FlashcardsScreen(
                             Text(
                                 text = "پرسش / مفهوم (برای مشاهده پاسخ ضربه بزنید)",
                                 style = MaterialTheme.typography.labelMedium,
-                                color = OceanBlue
+                                color = MaterialTheme.colorScheme.primary
                             )
                             PersianProseWithMath(
                                 text = card.frontFa,
@@ -236,7 +236,7 @@ fun FlashcardsScreen(
                     modifier = Modifier.weight(1f),
                     border = BorderStroke(1.dp, OceanBlue)
                 ) {
-                    Text("متوسط", color = OceanBlue, fontWeight = FontWeight.Bold)
+                    Text("متوسط", color = MaterialTheme.colorScheme.primary, fontWeight = FontWeight.Bold)
                 }
                 Button(
                     onClick = {
@@ -301,7 +301,7 @@ fun ProgressAnalyticsScreen(
                     Spacer(modifier = Modifier.height(10.dp))
                     Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceAround) {
                         Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                            Text(PersianUtils.toPersianInt(state.profile.xp.toInt()), style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.ExtraBold, color = OceanBlue)
+                            Text(PersianUtils.toPersianInt(state.profile.xp.toInt()), style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.ExtraBold, color = MaterialTheme.colorScheme.primary)
                             Text("کل XP", style = MaterialTheme.typography.labelSmall)
                         }
                         Column(horizontalAlignment = Alignment.CenterHorizontally) {
@@ -322,7 +322,7 @@ fun ProgressAnalyticsScreen(
                 val cmp = diagState.comparisonSummary
                 DanayarLayeredCard(
                     modifier = Modifier.testTag("analytics_diagnostic_card"),
-                    containerColor = if (latestReport != null) MaterialTheme.colorScheme.surface else IceBlue,
+                    containerColor = if (latestReport != null) MaterialTheme.colorScheme.surface else MaterialTheme.colorScheme.primaryContainer,
                     borderColor = OceanBlue.copy(alpha = 0.45f)
                 ) {
                     Row(
@@ -340,7 +340,7 @@ fun ProgressAnalyticsScreen(
                     Text(
                         text = "وضعیت ارزیابی: ${diagState.entryStatus.titleFa}",
                         style = MaterialTheme.typography.labelLarge,
-                        color = OceanBlue,
+                        color = MaterialTheme.colorScheme.primary,
                         fontWeight = FontWeight.Bold
                     )
                     Spacer(modifier = Modifier.height(6.dp))
@@ -419,7 +419,7 @@ fun ProgressAnalyticsScreen(
                                 "هنوز کارنامه تعیین سطحی ثبت نشده است. با انجام یک آزمون کوتاه، نقاط قوت و مباحث نیازمند مرور در این بخش نمایش داده می‌شوند."
                             },
                             style = MaterialTheme.typography.bodySmall,
-                            color = RoyalNavy
+                            color = MaterialTheme.colorScheme.onPrimaryContainer
                         )
                         Spacer(modifier = Modifier.height(10.dp))
                         OutlinedButton(
@@ -430,7 +430,7 @@ fun ProgressAnalyticsScreen(
                                 .testTag("analytics_open_diag_hub_btn"),
                             border = BorderStroke(1.dp, OceanBlue)
                         ) {
-                            Text("ورود به مرکز آزمون تعیین سطح اختیاری", fontWeight = FontWeight.Bold, color = OceanBlue)
+                            Text("ورود به مرکز آزمون تعیین سطح اختیاری", fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.primary)
                         }
                     }
                 }
@@ -494,7 +494,7 @@ fun LeaderboardScreen(
 
             items(state.leaderboard) { entry ->
                 DanayarLayeredCard(
-                    containerColor = if (entry.isCurrentUser) IceBlue else MaterialTheme.colorScheme.surface,
+                    containerColor = if (entry.isCurrentUser) MaterialTheme.colorScheme.primaryContainer else MaterialTheme.colorScheme.surface,
                     borderColor = if (entry.isCurrentUser) OceanBlue else MaterialTheme.colorScheme.outline.copy(alpha = 0.4f)
                 ) {
                     Row(
@@ -527,7 +527,7 @@ fun LeaderboardScreen(
                         Text(
                             text = "${PersianUtils.toPersianInt(entry.weeklyXp)} XP",
                             fontWeight = FontWeight.ExtraBold,
-                            color = OceanBlue
+                            color = MaterialTheme.colorScheme.primary
                         )
                     }
                 }
@@ -587,18 +587,18 @@ fun MissionsScreen(
 
             if (!state.isVip) {
                 item {
-                    DanayarLayeredCard(containerColor = IceBlue, borderColor = OceanBlue) {
+                    DanayarLayeredCard(containerColor = MaterialTheme.colorScheme.primaryContainer, borderColor = OceanBlue) {
                         Text(
                             text = "دریافت سهمیه اضافی اختیاری (تبلیغ جایزه‌دار)",
                             style = MaterialTheme.typography.titleMedium,
                             fontWeight = FontWeight.Bold,
-                            color = DeepNavy
+                            color = MaterialTheme.colorScheme.onPrimaryContainer
                         )
                         Spacer(modifier = Modifier.height(4.dp))
                         Text(
                             text = "تماشای تبلیغ کاملاً اختیاری است و هرگز وسط درس یا آزمون نمایش داده نمی‌شود.",
                             style = MaterialTheme.typography.bodySmall,
-                            color = RoyalNavy
+                            color = MaterialTheme.colorScheme.onPrimaryContainer
                         )
                         Spacer(modifier = Modifier.height(10.dp))
                         OutlinedButton(
@@ -834,7 +834,7 @@ fun ParentDashboardScreen(
                 Text(
                     text = "وضعیت تعیین سطح: ${state.diagnostic.entryStatus.titleFa}",
                     style = MaterialTheme.typography.labelLarge,
-                    color = OceanBlue,
+                    color = MaterialTheme.colorScheme.primary,
                     fontWeight = FontWeight.Bold
                 )
                 if (latestDiag != null) {
@@ -943,12 +943,12 @@ fun TeacherClassroomScreen(
         ) {
             if (!state.isAuthenticated) {
                 item {
-                    DanayarLayeredCard(containerColor = IceBlue, borderColor = OceanBlue) {
-                        Text("نیازمند ورود با حساب گوگل", fontWeight = FontWeight.Bold, color = DeepNavy)
+                    DanayarLayeredCard(containerColor = MaterialTheme.colorScheme.primaryContainer, borderColor = OceanBlue) {
+                        Text("نیازمند ورود با حساب گوگل", fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.onPrimaryContainer)
                         Text(
                             text = "برای ایجاد کلاس درسی ابری و صدور کد دعوت دانش‌آموزان در فایراستور، با حساب گوگل وارد شوید.",
                             style = MaterialTheme.typography.bodySmall,
-                            color = RoyalNavy
+                            color = MaterialTheme.colorScheme.onPrimaryContainer
                         )
                         Spacer(modifier = Modifier.height(8.dp))
                         OutlinedButton(onClick = onGoGoogleLogin) {
@@ -1007,7 +1007,7 @@ fun TeacherClassroomScreen(
                             Text(
                                 text = "پایه ${PersianUtils.toPersianInt(cls.grade.toInt())} • کد دعوت: ${cls.inviteCode}",
                                 style = MaterialTheme.typography.bodySmall,
-                                color = OceanBlue,
+                                color = MaterialTheme.colorScheme.primary,
                                 fontWeight = FontWeight.Bold
                             )
                             Text(
