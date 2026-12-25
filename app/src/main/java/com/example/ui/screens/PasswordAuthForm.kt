@@ -20,6 +20,8 @@ import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.unit.dp
 import com.example.ui.components.GlossyPrimaryButton
 import com.google.firebase.Firebase
+import com.google.firebase.FirebaseNetworkException
+import com.google.firebase.auth.FirebaseAuthException
 import com.google.firebase.auth.FirebaseAuthInvalidCredentialsException
 import com.google.firebase.auth.FirebaseAuthInvalidUserException
 import com.google.firebase.auth.FirebaseAuthUserCollisionException
@@ -65,7 +67,14 @@ fun PasswordAuthForm(isRegistration: Boolean, onAuthSuccess: () -> Unit) {
                     is FirebaseAuthUserCollisionException -> "این نام کاربری قبلاً ثبت شده است."
                     is FirebaseAuthInvalidUserException,
                     is FirebaseAuthInvalidCredentialsException -> "نام کاربری یا رمز عبور درست نیست."
-                    else -> "ارتباط برقرار نشد. اینترنت را بررسی کنید."
+                    is FirebaseNetworkException ->
+                        "به سرور Firebase وصل نشدیم. اینترنت یا فیلترشکن را عوض کنید."
+                    else -> {
+                        // Show the real cause instead of blaming the connection.
+                        val code = (e as? FirebaseAuthException)?.errorCode
+                        if (code == "ERROR_OPERATION_NOT_ALLOWED") "ورود با رمز هنوز در Firebase فعال نشده است."
+                        else "خطا: ${code ?: e.localizedMessage}"
+                    }
                 }
             } finally {
                 busy = false
