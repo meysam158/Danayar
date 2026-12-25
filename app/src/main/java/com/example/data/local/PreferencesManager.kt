@@ -19,7 +19,7 @@ data class AppSettingsState(
     val guestModeActive: Boolean = false,
     val soundEffectsEnabled: Boolean = true,
     val studyRemindersEnabled: Boolean = true,
-    val parentPinCode: String = "1234",
+    val parentPinCode: String = "",
     val parentNotificationsEnabled: Boolean = true,
     val diagnosticEntryStatus: String = "NOT_STARTED"
 )
@@ -45,7 +45,7 @@ class PreferencesManager(private val context: Context) {
             guestModeActive = prefs[Keys.GUEST_MODE] ?: false,
             soundEffectsEnabled = prefs[Keys.SOUND_ENABLED] ?: true,
             studyRemindersEnabled = prefs[Keys.REMINDERS_ENABLED] ?: true,
-            parentPinCode = prefs[Keys.PARENT_PIN] ?: "1234",
+            parentPinCode = prefs[Keys.PARENT_PIN] ?: "",
             parentNotificationsEnabled = prefs[Keys.PARENT_NOTIFICATIONS] ?: true,
             diagnosticEntryStatus = prefs[Keys.DIAGNOSTIC_STATUS] ?: "NOT_STARTED"
         )

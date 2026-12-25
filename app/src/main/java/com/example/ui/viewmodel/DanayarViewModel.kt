@@ -1149,7 +1149,14 @@ class DanayarViewModel(
     }
 
     fun verifyParentPin(enteredPin: String): Boolean {
-        val ok = enteredPin == uiState.value.settings.parentPinCode
+        val saved = uiState.value.settings.parentPinCode
+        // First visit: the entered 4-digit code becomes the parent PIN.
+        if (saved.isEmpty() && enteredPin.length == 4 && enteredPin.all { it.isDigit() }) {
+            viewModelScope.launch { prefs.setParentPin(enteredPin) }
+            _parentUnlocked.value = true
+            return true
+        }
+        val ok = saved.isNotEmpty() && enteredPin == saved
         _parentUnlocked.value = ok
         return ok
     }

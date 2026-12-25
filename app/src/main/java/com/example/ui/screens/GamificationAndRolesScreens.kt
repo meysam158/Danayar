@@ -717,7 +717,7 @@ fun ParentDashboardScreen(
                 Text("ورود به بخش والدین", style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.ExtraBold)
                 Spacer(modifier = Modifier.height(6.dp))
                 Text(
-                    text = "برای مشاهده گزارش تحصیلی و مدیریت محدودیت خرید، رمز ۴ رقمی والدین را وارد کنید (رمز پیش‌فرض اولیه: ۱۲۳۴).",
+                    text = "برای مشاهده گزارش تحصیلی و مدیریت محدودیت خرید، رمز ۴ رقمی والدین را وارد کنید. بار اول، رمزی که وارد می‌کنید به‌عنوان رمز والدین ذخیره می‌شود.",
                     style = MaterialTheme.typography.bodySmall,
                     textAlign = TextAlign.Center,
                     color = MaterialTheme.colorScheme.onSurfaceVariant
