@@ -234,7 +234,7 @@ fun FamilyPlanScreen(
                     Icon(Icons.Rounded.FamilyRestroom, contentDescription = null, tint = SkyBlue, modifier = Modifier.size(44.dp))
                     Column {
                         Text("پوشش هم‌زمان تا ۴ فرزند (پایه ۷ تا ۱۲)", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.ExtraBold, color = Color.White)
-                        Text("همراه با پنل نظارت والدین و گزارش هفتگی اختصاصی", style = MaterialTheme.typography.bodySmall, color = IceBlue)
+                        Text("همراه با گزارش هفتگی اختصاصی", style = MaterialTheme.typography.bodySmall, color = IceBlue)
                     }
                 }
             }
@@ -244,7 +244,7 @@ fun FamilyPlanScreen(
                 Spacer(modifier = Modifier.height(8.dp))
                 listOf(
                     "سهمیه ۱۲۰ پرسش روزانه معلم هوشمند برای هر پروفایل",
-                    "دسترسی کامل به پنل والدین و قفل کنترل خرید",
+                    "گزارش پیشرفت تحصیلی",
                     "صرفه‌جویی اقتصادی نسبت به خرید اشتراک‌های تکی",
                     "محیط کاملاً ایمن و بدون تبلیغات برای همه فرزندان"
                 ).forEach {
@@ -492,7 +492,6 @@ fun ProfileScreen(
                     Triple("تنظیمات و تم (روشن / تیره)", Icons.Rounded.Settings, DanayarRoutes.SETTINGS),
                     Triple("اعلان‌ها و پیام‌های آموزشی", Icons.Rounded.Notifications, DanayarRoutes.NOTIFICATIONS),
                     Triple("مدیریت درس‌های آفلاین", Icons.Rounded.CloudDone, DanayarRoutes.OFFLINE_STATE),
-                    Triple("پنل والدین و قفل کنترل", Icons.Rounded.FamilyRestroom, DanayarRoutes.PARENT_DASHBOARD),
                     Triple("اشتراک VIP و بسته‌ها", Icons.Rounded.WorkspacePremium, DanayarRoutes.VIP_PLANS),
                     Triple("ممیزی منابع رسمی و وضعیت خطا", Icons.Rounded.Info, DanayarRoutes.EMPTY_ERROR_STATE)
                 )

@@ -904,8 +904,7 @@ fun DanayarAppRoot() {
                         onBack = { navController.popBackStack() },
                         onStartPayment = { itemId, itemTitle, itemType, provider ->
                             vm.startPaymentFlow(itemId, itemTitle, itemType, provider)
-                            if (itemType != "PACKAGE" && provider == PaymentProvider.CAFE_BAZAAR &&
-                                !uiState.profile.parentSpendingBlocked
+                            if (itemType != "PACKAGE" && provider == PaymentProvider.CAFE_BAZAAR
                             ) {
                                 BazaarBilling.subscribe(itemId)
                             }
@@ -921,8 +920,7 @@ fun DanayarAppRoot() {
                         onBack = { navController.popBackStack() },
                         onStartPayment = { itemId, itemTitle, itemType, provider ->
                             vm.startPaymentFlow(itemId, itemTitle, itemType, provider)
-                            if (itemType != "PACKAGE" && provider == PaymentProvider.CAFE_BAZAAR &&
-                                !uiState.profile.parentSpendingBlocked
+                            if (itemType != "PACKAGE" && provider == PaymentProvider.CAFE_BAZAAR
                             ) {
                                 BazaarBilling.subscribe(itemId)
                             }
@@ -937,8 +935,7 @@ fun DanayarAppRoot() {
                         onBack = { navController.popBackStack() },
                         onStartPayment = { itemId, itemTitle, itemType, provider ->
                             vm.startPaymentFlow(itemId, itemTitle, itemType, provider)
-                            if (itemType != "PACKAGE" && provider == PaymentProvider.CAFE_BAZAAR &&
-                                !uiState.profile.parentSpendingBlocked
+                            if (itemType != "PACKAGE" && provider == PaymentProvider.CAFE_BAZAAR
                             ) {
                                 BazaarBilling.subscribe(itemId)
                             }

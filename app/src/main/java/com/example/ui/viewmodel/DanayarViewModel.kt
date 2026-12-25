@@ -1103,7 +1103,7 @@ class DanayarViewModel(
         provider: PaymentProvider
     ) {
         val profile = uiState.value.profile
-        if (profile.parentSpendingBlocked) {
+        if (false) { // Parent panel removed, so purchases are not blocked.
             _paymentState.value = PaymentGatewayState(
                 itemId = itemId,
                 itemTitle = itemTitle,

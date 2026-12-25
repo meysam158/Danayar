@@ -533,7 +533,6 @@ fun HomeDashboardScreen(
                 Triple("نمودار پیشرفت", Icons.Rounded.BarChart, DanayarRoutes.PROGRESS_ANALYTICS),
                 Triple("جدول لیگ", Icons.Rounded.Leaderboard, DanayarRoutes.LEADERBOARD),
                 Triple("نشان‌های افتخار", Icons.Rounded.EmojiEvents, DanayarRoutes.ACHIEVEMENTS),
-                Triple("پنل والدین", Icons.Rounded.FamilyRestroom, DanayarRoutes.PARENT_DASHBOARD),
                 Triple("کلاس معلم", Icons.Rounded.School, DanayarRoutes.TEACHER_CLASSROOM),
                 Triple("فروشگاه بسته‌ها", Icons.Rounded.Storefront, DanayarRoutes.PACKAGE_STORE)
             )

@@ -58,9 +58,8 @@ class DanayarAiRepository {
                 قوانین قطعی و غیرقابل نقض شما:
                 ۱. همیشه با زبان فارسی استاندارد، محترمانه، با نیم‌فاصله صحیح و مناسب نوجوانان پاسخ دهید.
                 ۲. هرگز مستقیماً فقط پاسخ نهایی را ندهید؛ مفهوم را گام‌به‌گام آموزش دهید تا دانش‌آموز یاد بگیرد.
-                ۳. تنها از محتوای کتاب‌های درسی رسمی ارائه‌شده در بخش «منابع بازیابی‌شده» استناد کنید.
-                ۴. اگر پرسش دانش‌آموز در منابع تأییدشده ارائه‌شده پوشش داده نشده یا خارج از محدوده منابع است، حتماً این جمله را عیناً بیان کنید:
-                «${OfficialSourcesPolicy.UNVERIFIED_ANSWER_NOTICE}»
+                ۳. اگر «منابع بازیابی‌شده» به پرسش مربوط است، به آن استناد کنید.
+                ۴. اگر منابع به پرسش مربوط نیست، حتی اگر پرسش از درس دیگری است، با دانش عمومی خود کامل و دقیق پاسخ دهید و پاسخ را دقیقاً با عبارت «توضیح هوش مصنوعی (متن کتاب نیست):» شروع کنید.
                 ۵. هرگز شماره صفحه، فرمول یا نام فصل کتاب درسی را حدس نزنید یا جعل نکنید.
                 ۶. بین «محتوای مستقیم کتاب درسی» و «توضیح ساده‌شده آموزشی» تمایز روشن بگذارید.
                 ۷. فرمول‌های ریاضی و شیمی را خوانا و دقیق بنویسید.
@@ -149,7 +148,7 @@ class DanayarAiRepository {
             } else {
                 appendLine("=== وضعیت منابع ===")
                 appendLine("هیچ گذاره منطبق و تأییدشده‌ای در پایگاه کتاب درسی برای این پرسش پیدا نشد.")
-                appendLine("تأکید: حتماً در ابتدای پاسخ جمله «${OfficialSourcesPolicy.UNVERIFIED_ANSWER_NOTICE}» را ذکر کن.")
+                appendLine("پاسخ کامل بده و آن را با «توضیح هوش مصنوعی (متن کتاب نیست):» شروع کن.")
             }
             appendLine("=== پرسش دانش‌آموز ===")
             appendLine(question)
@@ -182,12 +181,15 @@ class DanayarAiRepository {
             throw IllegalStateException("مدل هوش مصنوعی پاسخی برنگرداند. لطفاً دوباره تلاش کنید.")
         }
 
+        // Never show textbook pages as the source of a general-knowledge answer.
+        val fromBook = isGrounded && !finalText.trimStart().startsWith("توضیح هوش مصنوعی")
+
         emit(
             AiStreamChunk(
                 accumulatedText = finalText,
                 isComplete = true,
-                isSourceGrounded = isGrounded,
-                sourceCitationSummary = citationSummary
+                isSourceGrounded = fromBook,
+                sourceCitationSummary = if (fromBook) citationSummary else "توضیح هوش مصنوعی؛ با کتاب تطبیق دهید"
             )
         )
     }
