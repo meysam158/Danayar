@@ -22485,6 +22485,156 @@
                   "sourceReference": "عربی، زبان قرآن هفتم - فصل 1: درس ۱ تا ۳: آشنایی، ضمایر و اسماء اشاره (صفحه 22) | تمرین هم‌تراز با کتاب درسی",
                   "verificationStatus": "AUTHORED_PRACTICE",
                   "distractorExplanations": {}
+                },
+                {
+                  "id": "ex_arabic_7_ch1_l1_n1",
+                  "lessonId": "arabic_7_ch1_l1",
+                  "type": "MULTIPLE_CHOICE",
+                  "difficulty": 1,
+                  "promptFa": "برای اشاره به «طالِبَةٌ» نزدیک کدام درست است؟",
+                  "mathExpression": null,
+                  "diagramDescription": null,
+                  "audioTranscriptFa": null,
+                  "options": [
+                    "هُوَ",
+                    "هٰذا",
+                    "هٰذِهِ",
+                    "ذٰلِكَ"
+                  ],
+                  "matchingPairs": [],
+                  "orderingItems": [],
+                  "stepPrompts": [],
+                  "correctAnswer": "هٰذِهِ",
+                  "acceptableAnswers": [],
+                  "hintFa": "به نکتهٔ اصلی درس فکر کن.",
+                  "explanationFa": "طالبة مؤنث است و برای نزدیک «هٰذِهِ» می‌آید.",
+                  "sourceReference": "سؤال تألیفی دانایار (هنوز با کتاب درسی تطبیق داده نشده)",
+                  "verificationStatus": "AUTHORED_PRACTICE",
+                  "distractorExplanations": {
+                    "هٰذا": "پاسخ درست «هٰذِهِ» است. طالبة مؤنث است و برای نزدیک «هٰذِهِ» می‌آید.",
+                    "ذٰلِكَ": "پاسخ درست «هٰذِهِ» است. طالبة مؤنث است و برای نزدیک «هٰذِهِ» می‌آید.",
+                    "هُوَ": "پاسخ درست «هٰذِهِ» است. طالبة مؤنث است و برای نزدیک «هٰذِهِ» می‌آید."
+                  }
+                },
+                {
+                  "id": "ex_arabic_7_ch1_l1_n2",
+                  "lessonId": "arabic_7_ch1_l1",
+                  "type": "MULTIPLE_CHOICE",
+                  "difficulty": 2,
+                  "promptFa": "برای اشاره به «وَلَدٌ» دور کدام درست است؟",
+                  "mathExpression": null,
+                  "diagramDescription": null,
+                  "audioTranscriptFa": null,
+                  "options": [
+                    "تِلْكَ",
+                    "هٰذِهِ",
+                    "هِيَ",
+                    "ذٰلِكَ"
+                  ],
+                  "matchingPairs": [],
+                  "orderingItems": [],
+                  "stepPrompts": [],
+                  "correctAnswer": "ذٰلِكَ",
+                  "acceptableAnswers": [],
+                  "hintFa": "به نکتهٔ اصلی درس فکر کن.",
+                  "explanationFa": "ولد مذکر است و برای دور «ذٰلِكَ» می‌آید.",
+                  "sourceReference": "سؤال تألیفی دانایار (هنوز با کتاب درسی تطبیق داده نشده)",
+                  "verificationStatus": "AUTHORED_PRACTICE",
+                  "distractorExplanations": {
+                    "تِلْكَ": "پاسخ درست «ذٰلِكَ» است. ولد مذکر است و برای دور «ذٰلِكَ» می‌آید.",
+                    "هٰذِهِ": "پاسخ درست «ذٰلِكَ» است. ولد مذکر است و برای دور «ذٰلِكَ» می‌آید.",
+                    "هِيَ": "پاسخ درست «ذٰلِكَ» است. ولد مذکر است و برای دور «ذٰلِكَ» می‌آید."
+                  }
+                },
+                {
+                  "id": "ex_arabic_7_ch1_l1_n3",
+                  "lessonId": "arabic_7_ch1_l1",
+                  "type": "MULTIPLE_CHOICE",
+                  "difficulty": 3,
+                  "promptFa": "ترجمهٔ «مَنْ هُوَ؟» چیست؟",
+                  "mathExpression": null,
+                  "diagramDescription": null,
+                  "audioTranscriptFa": null,
+                  "options": [
+                    "او چیست؟",
+                    "او کیست؟",
+                    "تو کیستی؟",
+                    "او کجاست؟"
+                  ],
+                  "matchingPairs": [],
+                  "orderingItems": [],
+                  "stepPrompts": [],
+                  "correctAnswer": "او کیست؟",
+                  "acceptableAnswers": [],
+                  "hintFa": "به نکتهٔ اصلی درس فکر کن.",
+                  "explanationFa": "«مَنْ» یعنی چه کسی و «هُوَ» یعنی او (مذکر).",
+                  "sourceReference": "سؤال تألیفی دانایار (هنوز با کتاب درسی تطبیق داده نشده)",
+                  "verificationStatus": "AUTHORED_PRACTICE",
+                  "distractorExplanations": {
+                    "او چیست؟": "پاسخ درست «او کیست؟» است. «مَنْ» یعنی چه کسی و «هُوَ» یعنی او (مذکر).",
+                    "او کجاست؟": "پاسخ درست «او کیست؟» است. «مَنْ» یعنی چه کسی و «هُوَ» یعنی او (مذکر).",
+                    "تو کیستی؟": "پاسخ درست «او کیست؟» است. «مَنْ» یعنی چه کسی و «هُوَ» یعنی او (مذکر)."
+                  }
+                },
+                {
+                  "id": "ex_arabic_7_ch1_l1_n4",
+                  "lessonId": "arabic_7_ch1_l1",
+                  "type": "MULTIPLE_CHOICE",
+                  "difficulty": 1,
+                  "promptFa": "ضمیر «أَنا» به چه معناست؟",
+                  "mathExpression": null,
+                  "diagramDescription": null,
+                  "audioTranscriptFa": null,
+                  "options": [
+                    "ما",
+                    "او",
+                    "من",
+                    "تو"
+                  ],
+                  "matchingPairs": [],
+                  "orderingItems": [],
+                  "stepPrompts": [],
+                  "correctAnswer": "من",
+                  "acceptableAnswers": [],
+                  "hintFa": "به نکتهٔ اصلی درس فکر کن.",
+                  "explanationFa": "«أنا» ضمیر اول‌شخص مفرد است.",
+                  "sourceReference": "سؤال تألیفی دانایار (هنوز با کتاب درسی تطبیق داده نشده)",
+                  "verificationStatus": "AUTHORED_PRACTICE",
+                  "distractorExplanations": {
+                    "تو": "پاسخ درست «من» است. «أنا» ضمیر اول‌شخص مفرد است.",
+                    "او": "پاسخ درست «من» است. «أنا» ضمیر اول‌شخص مفرد است.",
+                    "ما": "پاسخ درست «من» است. «أنا» ضمیر اول‌شخص مفرد است."
+                  }
+                },
+                {
+                  "id": "ex_arabic_7_ch1_l1_n5",
+                  "lessonId": "arabic_7_ch1_l1",
+                  "type": "MULTIPLE_CHOICE",
+                  "difficulty": 2,
+                  "promptFa": "«تِلْكَ شَجَرَةٌ» یعنی چه؟",
+                  "mathExpression": null,
+                  "diagramDescription": null,
+                  "audioTranscriptFa": null,
+                  "options": [
+                    "آن‌ها درخت‌اند.",
+                    "آن، درخت است.",
+                    "این درخت است.",
+                    "آن گل است."
+                  ],
+                  "matchingPairs": [],
+                  "orderingItems": [],
+                  "stepPrompts": [],
+                  "correctAnswer": "آن، درخت است.",
+                  "acceptableAnswers": [],
+                  "hintFa": "به نکتهٔ اصلی درس فکر کن.",
+                  "explanationFa": "«تلك» اشاره به دورِ مؤنث و «شجرة» یعنی درخت.",
+                  "sourceReference": "سؤال تألیفی دانایار (هنوز با کتاب درسی تطبیق داده نشده)",
+                  "verificationStatus": "AUTHORED_PRACTICE",
+                  "distractorExplanations": {
+                    "این درخت است.": "پاسخ درست «آن، درخت است.» است. «تلك» اشاره به دورِ مؤنث و «شجرة» یعنی درخت.",
+                    "آن‌ها درخت‌اند.": "پاسخ درست «آن، درخت است.» است. «تلك» اشاره به دورِ مؤنث و «شجرة» یعنی درخت.",
+                    "آن گل است.": "پاسخ درست «آن، درخت است.» است. «تلك» اشاره به دورِ مؤنث و «شجرة» یعنی درخت."
+                  }
                 }
               ],
               "keyPoints": [
@@ -22928,6 +23078,156 @@
                   "sourceReference": "عربی، زبان قرآن هفتم - فصل 2: درس ۴ تا ۶: مفرد، مثنی و جمع (صفحه 34) | تمرین هم‌تراز با کتاب درسی",
                   "verificationStatus": "AUTHORED_PRACTICE",
                   "distractorExplanations": {}
+                },
+                {
+                  "id": "ex_arabic_7_ch2_l1_n1",
+                  "lessonId": "arabic_7_ch2_l1",
+                  "type": "MULTIPLE_CHOICE",
+                  "difficulty": 1,
+                  "promptFa": "مثنای «كِتاب» در حالت «ـانِ» کدام است؟",
+                  "mathExpression": null,
+                  "diagramDescription": null,
+                  "audioTranscriptFa": null,
+                  "options": [
+                    "كِتابونَ",
+                    "كِتاباتٌ",
+                    "كِتابانِ",
+                    "كُتُبٌ"
+                  ],
+                  "matchingPairs": [],
+                  "orderingItems": [],
+                  "stepPrompts": [],
+                  "correctAnswer": "كِتابانِ",
+                  "acceptableAnswers": [],
+                  "hintFa": "به نکتهٔ اصلی درس فکر کن.",
+                  "explanationFa": "برای مثنی «ـانِ» یا «ـَيْنِ» به آخر اسم می‌افزاییم.",
+                  "sourceReference": "سؤال تألیفی دانایار (هنوز با کتاب درسی تطبیق داده نشده)",
+                  "verificationStatus": "AUTHORED_PRACTICE",
+                  "distractorExplanations": {
+                    "كُتُبٌ": "پاسخ درست «كِتابانِ» است. برای مثنی «ـانِ» یا «ـَيْنِ» به آخر اسم می‌افزاییم.",
+                    "كِتابونَ": "پاسخ درست «كِتابانِ» است. برای مثنی «ـانِ» یا «ـَيْنِ» به آخر اسم می‌افزاییم.",
+                    "كِتاباتٌ": "پاسخ درست «كِتابانِ» است. برای مثنی «ـانِ» یا «ـَيْنِ» به آخر اسم می‌افزاییم."
+                  }
+                },
+                {
+                  "id": "ex_arabic_7_ch2_l1_n2",
+                  "lessonId": "arabic_7_ch2_l1",
+                  "type": "MULTIPLE_CHOICE",
+                  "difficulty": 2,
+                  "promptFa": "جمع «مُعَلِّم» کدام است؟",
+                  "mathExpression": null,
+                  "diagramDescription": null,
+                  "audioTranscriptFa": null,
+                  "options": [
+                    "مُعَلِّمانِ",
+                    "مُعَلِّمَتانِ",
+                    "مُعَلِّمَةٌ",
+                    "مُعَلِّمونَ"
+                  ],
+                  "matchingPairs": [],
+                  "orderingItems": [],
+                  "stepPrompts": [],
+                  "correctAnswer": "مُعَلِّمونَ",
+                  "acceptableAnswers": [],
+                  "hintFa": "به نکتهٔ اصلی درس فکر کن.",
+                  "explanationFa": "جمع مذکر سالم با «ـونَ» یا «ـينَ» ساخته می‌شود.",
+                  "sourceReference": "سؤال تألیفی دانایار (هنوز با کتاب درسی تطبیق داده نشده)",
+                  "verificationStatus": "AUTHORED_PRACTICE",
+                  "distractorExplanations": {
+                    "مُعَلِّمانِ": "پاسخ درست «مُعَلِّمونَ» است. جمع مذکر سالم با «ـونَ» یا «ـينَ» ساخته می‌شود.",
+                    "مُعَلِّمَةٌ": "پاسخ درست «مُعَلِّمونَ» است. جمع مذکر سالم با «ـونَ» یا «ـينَ» ساخته می‌شود.",
+                    "مُعَلِّمَتانِ": "پاسخ درست «مُعَلِّمونَ» است. جمع مذکر سالم با «ـونَ» یا «ـينَ» ساخته می‌شود."
+                  }
+                },
+                {
+                  "id": "ex_arabic_7_ch2_l1_n3",
+                  "lessonId": "arabic_7_ch2_l1",
+                  "type": "MULTIPLE_CHOICE",
+                  "difficulty": 3,
+                  "promptFa": "جمع «مُؤْمِنَة» کدام است؟",
+                  "mathExpression": null,
+                  "diagramDescription": null,
+                  "audioTranscriptFa": null,
+                  "options": [
+                    "مُؤْمِنانِ",
+                    "مُؤْمِناتٌ",
+                    "مُؤْمِنتانِ",
+                    "مُؤْمِنونَ"
+                  ],
+                  "matchingPairs": [],
+                  "orderingItems": [],
+                  "stepPrompts": [],
+                  "correctAnswer": "مُؤْمِناتٌ",
+                  "acceptableAnswers": [],
+                  "hintFa": "به نکتهٔ اصلی درس فکر کن.",
+                  "explanationFa": "جمع مؤنث سالم با «ـات» ساخته می‌شود.",
+                  "sourceReference": "سؤال تألیفی دانایار (هنوز با کتاب درسی تطبیق داده نشده)",
+                  "verificationStatus": "AUTHORED_PRACTICE",
+                  "distractorExplanations": {
+                    "مُؤْمِنونَ": "پاسخ درست «مُؤْمِناتٌ» است. جمع مؤنث سالم با «ـات» ساخته می‌شود.",
+                    "مُؤْمِنتانِ": "پاسخ درست «مُؤْمِناتٌ» است. جمع مؤنث سالم با «ـات» ساخته می‌شود.",
+                    "مُؤْمِنانِ": "پاسخ درست «مُؤْمِناتٌ» است. جمع مؤنث سالم با «ـات» ساخته می‌شود."
+                  }
+                },
+                {
+                  "id": "ex_arabic_7_ch2_l1_n4",
+                  "lessonId": "arabic_7_ch2_l1",
+                  "type": "MULTIPLE_CHOICE",
+                  "difficulty": 1,
+                  "promptFa": "«رَجُلانِ» یعنی چه؟",
+                  "mathExpression": null,
+                  "diagramDescription": null,
+                  "audioTranscriptFa": null,
+                  "options": [
+                    "مردان",
+                    "یک مرد",
+                    "دو مرد",
+                    "دو زن"
+                  ],
+                  "matchingPairs": [],
+                  "orderingItems": [],
+                  "stepPrompts": [],
+                  "correctAnswer": "دو مرد",
+                  "acceptableAnswers": [],
+                  "hintFa": "به نکتهٔ اصلی درس فکر کن.",
+                  "explanationFa": "پسوند «ـانِ» نشانهٔ مثنی است.",
+                  "sourceReference": "سؤال تألیفی دانایار (هنوز با کتاب درسی تطبیق داده نشده)",
+                  "verificationStatus": "AUTHORED_PRACTICE",
+                  "distractorExplanations": {
+                    "مردان": "پاسخ درست «دو مرد» است. پسوند «ـانِ» نشانهٔ مثنی است.",
+                    "یک مرد": "پاسخ درست «دو مرد» است. پسوند «ـانِ» نشانهٔ مثنی است.",
+                    "دو زن": "پاسخ درست «دو مرد» است. پسوند «ـانِ» نشانهٔ مثنی است."
+                  }
+                },
+                {
+                  "id": "ex_arabic_7_ch2_l1_n5",
+                  "lessonId": "arabic_7_ch2_l1",
+                  "type": "MULTIPLE_CHOICE",
+                  "difficulty": 2,
+                  "promptFa": "کدام واژه جمع مکسّر است؟",
+                  "mathExpression": null,
+                  "diagramDescription": null,
+                  "audioTranscriptFa": null,
+                  "options": [
+                    "مُعَلِّمونَ",
+                    "قَلَمانِ",
+                    "طالِباتٌ",
+                    "أَقْلامٌ"
+                  ],
+                  "matchingPairs": [],
+                  "orderingItems": [],
+                  "stepPrompts": [],
+                  "correctAnswer": "أَقْلامٌ",
+                  "acceptableAnswers": [],
+                  "hintFa": "به نکتهٔ اصلی درس فکر کن.",
+                  "explanationFa": "در «أقلام» شکل مفردِ «قَلَم» شکسته شده است.",
+                  "sourceReference": "سؤال تألیفی دانایار (هنوز با کتاب درسی تطبیق داده نشده)",
+                  "verificationStatus": "AUTHORED_PRACTICE",
+                  "distractorExplanations": {
+                    "مُعَلِّمونَ": "پاسخ درست «أَقْلامٌ» است. در «أقلام» شکل مفردِ «قَلَم» شکسته شده است.",
+                    "طالِباتٌ": "پاسخ درست «أَقْلامٌ» است. در «أقلام» شکل مفردِ «قَلَم» شکسته شده است.",
+                    "قَلَمانِ": "پاسخ درست «أَقْلامٌ» است. در «أقلام» شکل مفردِ «قَلَم» شکسته شده است."
+                  }
                 }
               ],
               "keyPoints": [
@@ -23371,6 +23671,156 @@
                   "sourceReference": "عربی، زبان قرآن هفتم - فصل 3: درس ۷ تا ۹: فعل ماضی (صفحه 46) | تمرین هم‌تراز با کتاب درسی",
                   "verificationStatus": "AUTHORED_PRACTICE",
                   "distractorExplanations": {}
+                },
+                {
+                  "id": "ex_arabic_7_ch3_l1_n1",
+                  "lessonId": "arabic_7_ch3_l1",
+                  "type": "MULTIPLE_CHOICE",
+                  "difficulty": 1,
+                  "promptFa": "«ذَهَبْتُ» یعنی چه؟",
+                  "mathExpression": null,
+                  "diagramDescription": null,
+                  "audioTranscriptFa": null,
+                  "options": [
+                    "رفتیم",
+                    "رفتم",
+                    "رفتی",
+                    "رفت"
+                  ],
+                  "matchingPairs": [],
+                  "orderingItems": [],
+                  "stepPrompts": [],
+                  "correctAnswer": "رفتم",
+                  "acceptableAnswers": [],
+                  "hintFa": "به نکتهٔ اصلی درس فکر کن.",
+                  "explanationFa": "پسوند «تُ» نشانهٔ اول‌شخص مفرد است.",
+                  "sourceReference": "سؤال تألیفی دانایار (هنوز با کتاب درسی تطبیق داده نشده)",
+                  "verificationStatus": "AUTHORED_PRACTICE",
+                  "distractorExplanations": {
+                    "رفتی": "پاسخ درست «رفتم» است. پسوند «تُ» نشانهٔ اول‌شخص مفرد است.",
+                    "رفت": "پاسخ درست «رفتم» است. پسوند «تُ» نشانهٔ اول‌شخص مفرد است.",
+                    "رفتیم": "پاسخ درست «رفتم» است. پسوند «تُ» نشانهٔ اول‌شخص مفرد است."
+                  }
+                },
+                {
+                  "id": "ex_arabic_7_ch3_l1_n2",
+                  "lessonId": "arabic_7_ch3_l1",
+                  "type": "MULTIPLE_CHOICE",
+                  "difficulty": 2,
+                  "promptFa": "برای «او (مؤنث) نوشت» کدام درست است؟",
+                  "mathExpression": null,
+                  "diagramDescription": null,
+                  "audioTranscriptFa": null,
+                  "options": [
+                    "كَتَبْنا",
+                    "كَتَبَ",
+                    "كَتَبْتَ",
+                    "كَتَبَتْ"
+                  ],
+                  "matchingPairs": [],
+                  "orderingItems": [],
+                  "stepPrompts": [],
+                  "correctAnswer": "كَتَبَتْ",
+                  "acceptableAnswers": [],
+                  "hintFa": "به نکتهٔ اصلی درس فکر کن.",
+                  "explanationFa": "«تْ» ساکن نشانهٔ سوم‌شخص مفرد مؤنث است.",
+                  "sourceReference": "سؤال تألیفی دانایار (هنوز با کتاب درسی تطبیق داده نشده)",
+                  "verificationStatus": "AUTHORED_PRACTICE",
+                  "distractorExplanations": {
+                    "كَتَبَ": "پاسخ درست «كَتَبَتْ» است. «تْ» ساکن نشانهٔ سوم‌شخص مفرد مؤنث است.",
+                    "كَتَبْتَ": "پاسخ درست «كَتَبَتْ» است. «تْ» ساکن نشانهٔ سوم‌شخص مفرد مؤنث است.",
+                    "كَتَبْنا": "پاسخ درست «كَتَبَتْ» است. «تْ» ساکن نشانهٔ سوم‌شخص مفرد مؤنث است."
+                  }
+                },
+                {
+                  "id": "ex_arabic_7_ch3_l1_n3",
+                  "lessonId": "arabic_7_ch3_l1",
+                  "type": "MULTIPLE_CHOICE",
+                  "difficulty": 3,
+                  "promptFa": "«قَرَأْنا» یعنی چه؟",
+                  "mathExpression": null,
+                  "diagramDescription": null,
+                  "audioTranscriptFa": null,
+                  "options": [
+                    "خواندم",
+                    "خواندید",
+                    "خواندیم",
+                    "خواندند"
+                  ],
+                  "matchingPairs": [],
+                  "orderingItems": [],
+                  "stepPrompts": [],
+                  "correctAnswer": "خواندیم",
+                  "acceptableAnswers": [],
+                  "hintFa": "به نکتهٔ اصلی درس فکر کن.",
+                  "explanationFa": "ضمیر «نا» به معنی «ما» است.",
+                  "sourceReference": "سؤال تألیفی دانایار (هنوز با کتاب درسی تطبیق داده نشده)",
+                  "verificationStatus": "AUTHORED_PRACTICE",
+                  "distractorExplanations": {
+                    "خواندند": "پاسخ درست «خواندیم» است. ضمیر «نا» به معنی «ما» است.",
+                    "خواندید": "پاسخ درست «خواندیم» است. ضمیر «نا» به معنی «ما» است.",
+                    "خواندم": "پاسخ درست «خواندیم» است. ضمیر «نا» به معنی «ما» است."
+                  }
+                },
+                {
+                  "id": "ex_arabic_7_ch3_l1_n4",
+                  "lessonId": "arabic_7_ch3_l1",
+                  "type": "MULTIPLE_CHOICE",
+                  "difficulty": 1,
+                  "promptFa": "فعل مناسب «أَنْتَ ... الدَّرْسَ» کدام است؟",
+                  "mathExpression": null,
+                  "diagramDescription": null,
+                  "audioTranscriptFa": null,
+                  "options": [
+                    "فَهِمْتِ",
+                    "فَهِمَ",
+                    "فَهِمْتَ",
+                    "فَهِمْتُ"
+                  ],
+                  "matchingPairs": [],
+                  "orderingItems": [],
+                  "stepPrompts": [],
+                  "correctAnswer": "فَهِمْتَ",
+                  "acceptableAnswers": [],
+                  "hintFa": "به نکتهٔ اصلی درس فکر کن.",
+                  "explanationFa": "«أنتَ» با پسوند «تَ» می‌آید.",
+                  "sourceReference": "سؤال تألیفی دانایار (هنوز با کتاب درسی تطبیق داده نشده)",
+                  "verificationStatus": "AUTHORED_PRACTICE",
+                  "distractorExplanations": {
+                    "فَهِمْتِ": "پاسخ درست «فَهِمْتَ» است. «أنتَ» با پسوند «تَ» می‌آید.",
+                    "فَهِمْتُ": "پاسخ درست «فَهِمْتَ» است. «أنتَ» با پسوند «تَ» می‌آید.",
+                    "فَهِمَ": "پاسخ درست «فَهِمْتَ» است. «أنتَ» با پسوند «تَ» می‌آید."
+                  }
+                },
+                {
+                  "id": "ex_arabic_7_ch3_l1_n5",
+                  "lessonId": "arabic_7_ch3_l1",
+                  "type": "MULTIPLE_CHOICE",
+                  "difficulty": 2,
+                  "promptFa": "«هُمْ خَرَجوا» یعنی چه؟",
+                  "mathExpression": null,
+                  "diagramDescription": null,
+                  "audioTranscriptFa": null,
+                  "options": [
+                    "شما خارج شدید.",
+                    "او خارج شد.",
+                    "ما خارج شدیم.",
+                    "آن‌ها خارج شدند."
+                  ],
+                  "matchingPairs": [],
+                  "orderingItems": [],
+                  "stepPrompts": [],
+                  "correctAnswer": "آن‌ها خارج شدند.",
+                  "acceptableAnswers": [],
+                  "hintFa": "به نکتهٔ اصلی درس فکر کن.",
+                  "explanationFa": "«واو» پایان فعل برای جمع مذکر غایب است.",
+                  "sourceReference": "سؤال تألیفی دانایار (هنوز با کتاب درسی تطبیق داده نشده)",
+                  "verificationStatus": "AUTHORED_PRACTICE",
+                  "distractorExplanations": {
+                    "شما خارج شدید.": "پاسخ درست «آن‌ها خارج شدند.» است. «واو» پایان فعل برای جمع مذکر غایب است.",
+                    "ما خارج شدیم.": "پاسخ درست «آن‌ها خارج شدند.» است. «واو» پایان فعل برای جمع مذکر غایب است.",
+                    "او خارج شد.": "پاسخ درست «آن‌ها خارج شدند.» است. «واو» پایان فعل برای جمع مذکر غایب است."
+                  }
                 }
               ],
               "keyPoints": [
@@ -23814,6 +24264,156 @@
                   "sourceReference": "عربی، زبان قرآن هفتم - فصل 4: درس ۱۰ تا ۱۲: فعل مضارع و حروف استفهام (صفحه 58) | تمرین هم‌تراز با کتاب درسی",
                   "verificationStatus": "AUTHORED_PRACTICE",
                   "distractorExplanations": {}
+                },
+                {
+                  "id": "ex_arabic_7_ch4_l1_n1",
+                  "lessonId": "arabic_7_ch4_l1",
+                  "type": "MULTIPLE_CHOICE",
+                  "difficulty": 1,
+                  "promptFa": "«يَكْتُبُ» یعنی چه؟",
+                  "mathExpression": null,
+                  "diagramDescription": null,
+                  "audioTranscriptFa": null,
+                  "options": [
+                    "می‌نویسد",
+                    "نوشت",
+                    "بنویس",
+                    "نوشته‌اند"
+                  ],
+                  "matchingPairs": [],
+                  "orderingItems": [],
+                  "stepPrompts": [],
+                  "correctAnswer": "می‌نویسد",
+                  "acceptableAnswers": [],
+                  "hintFa": "به نکتهٔ اصلی درس فکر کن.",
+                  "explanationFa": "فعل مضارعِ سوم‌شخص مفرد مذکر است.",
+                  "sourceReference": "سؤال تألیفی دانایار (هنوز با کتاب درسی تطبیق داده نشده)",
+                  "verificationStatus": "AUTHORED_PRACTICE",
+                  "distractorExplanations": {
+                    "نوشت": "پاسخ درست «می‌نویسد» است. فعل مضارعِ سوم‌شخص مفرد مذکر است.",
+                    "بنویس": "پاسخ درست «می‌نویسد» است. فعل مضارعِ سوم‌شخص مفرد مذکر است.",
+                    "نوشته‌اند": "پاسخ درست «می‌نویسد» است. فعل مضارعِ سوم‌شخص مفرد مذکر است."
+                  }
+                },
+                {
+                  "id": "ex_arabic_7_ch4_l1_n2",
+                  "lessonId": "arabic_7_ch4_l1",
+                  "type": "MULTIPLE_CHOICE",
+                  "difficulty": 2,
+                  "promptFa": "برای «من می‌روم» کدام درست است؟",
+                  "mathExpression": null,
+                  "diagramDescription": null,
+                  "audioTranscriptFa": null,
+                  "options": [
+                    "أَذْهَبُ",
+                    "نَذْهَبُ",
+                    "تَذْهَبُ",
+                    "يَذْهَبُ"
+                  ],
+                  "matchingPairs": [],
+                  "orderingItems": [],
+                  "stepPrompts": [],
+                  "correctAnswer": "أَذْهَبُ",
+                  "acceptableAnswers": [],
+                  "hintFa": "به نکتهٔ اصلی درس فکر کن.",
+                  "explanationFa": "حرف «أ» نشانهٔ اول‌شخص مفرد مضارع است.",
+                  "sourceReference": "سؤال تألیفی دانایار (هنوز با کتاب درسی تطبیق داده نشده)",
+                  "verificationStatus": "AUTHORED_PRACTICE",
+                  "distractorExplanations": {
+                    "تَذْهَبُ": "پاسخ درست «أَذْهَبُ» است. حرف «أ» نشانهٔ اول‌شخص مفرد مضارع است.",
+                    "يَذْهَبُ": "پاسخ درست «أَذْهَبُ» است. حرف «أ» نشانهٔ اول‌شخص مفرد مضارع است.",
+                    "نَذْهَبُ": "پاسخ درست «أَذْهَبُ» است. حرف «أ» نشانهٔ اول‌شخص مفرد مضارع است."
+                  }
+                },
+                {
+                  "id": "ex_arabic_7_ch4_l1_n3",
+                  "lessonId": "arabic_7_ch4_l1",
+                  "type": "MULTIPLE_CHOICE",
+                  "difficulty": 3,
+                  "promptFa": "«أَيْنَ» دربارهٔ چه می‌پرسد؟",
+                  "mathExpression": null,
+                  "diagramDescription": null,
+                  "audioTranscriptFa": null,
+                  "options": [
+                    "تعداد",
+                    "مکان",
+                    "زمان",
+                    "شخص"
+                  ],
+                  "matchingPairs": [],
+                  "orderingItems": [],
+                  "stepPrompts": [],
+                  "correctAnswer": "مکان",
+                  "acceptableAnswers": [],
+                  "hintFa": "به نکتهٔ اصلی درس فکر کن.",
+                  "explanationFa": "«أين» یعنی کجا.",
+                  "sourceReference": "سؤال تألیفی دانایار (هنوز با کتاب درسی تطبیق داده نشده)",
+                  "verificationStatus": "AUTHORED_PRACTICE",
+                  "distractorExplanations": {
+                    "زمان": "پاسخ درست «مکان» است. «أين» یعنی کجا.",
+                    "شخص": "پاسخ درست «مکان» است. «أين» یعنی کجا.",
+                    "تعداد": "پاسخ درست «مکان» است. «أين» یعنی کجا."
+                  }
+                },
+                {
+                  "id": "ex_arabic_7_ch4_l1_n4",
+                  "lessonId": "arabic_7_ch4_l1",
+                  "type": "MULTIPLE_CHOICE",
+                  "difficulty": 1,
+                  "promptFa": "در «... عُمْرُكَ؟» کدام کلمه می‌آید؟",
+                  "mathExpression": null,
+                  "diagramDescription": null,
+                  "audioTranscriptFa": null,
+                  "options": [
+                    "هَلْ",
+                    "كَمْ",
+                    "مَنْ",
+                    "أَيْنَ"
+                  ],
+                  "matchingPairs": [],
+                  "orderingItems": [],
+                  "stepPrompts": [],
+                  "correctAnswer": "كَمْ",
+                  "acceptableAnswers": [],
+                  "hintFa": "به نکتهٔ اصلی درس فکر کن.",
+                  "explanationFa": "«كم» برای پرسیدن مقدار و تعداد است.",
+                  "sourceReference": "سؤال تألیفی دانایار (هنوز با کتاب درسی تطبیق داده نشده)",
+                  "verificationStatus": "AUTHORED_PRACTICE",
+                  "distractorExplanations": {
+                    "أَيْنَ": "پاسخ درست «كَمْ» است. «كم» برای پرسیدن مقدار و تعداد است.",
+                    "مَنْ": "پاسخ درست «كَمْ» است. «كم» برای پرسیدن مقدار و تعداد است.",
+                    "هَلْ": "پاسخ درست «كَمْ» است. «كم» برای پرسیدن مقدار و تعداد است."
+                  }
+                },
+                {
+                  "id": "ex_arabic_7_ch4_l1_n5",
+                  "lessonId": "arabic_7_ch4_l1",
+                  "type": "MULTIPLE_CHOICE",
+                  "difficulty": 2,
+                  "promptFa": "«هَلْ أَنْتَ طالِبٌ؟» را با کدام می‌توان پاسخ داد؟",
+                  "mathExpression": null,
+                  "diagramDescription": null,
+                  "audioTranscriptFa": null,
+                  "options": [
+                    "أَمْسِ.",
+                    "في البَيْتِ.",
+                    "خَمْسَةٌ.",
+                    "نَعَمْ، أَنا طالِبٌ."
+                  ],
+                  "matchingPairs": [],
+                  "orderingItems": [],
+                  "stepPrompts": [],
+                  "correctAnswer": "نَعَمْ، أَنا طالِبٌ.",
+                  "acceptableAnswers": [],
+                  "hintFa": "به نکتهٔ اصلی درس فکر کن.",
+                  "explanationFa": "پرسش با «هل» پاسخ بله یا خیر می‌خواهد.",
+                  "sourceReference": "سؤال تألیفی دانایار (هنوز با کتاب درسی تطبیق داده نشده)",
+                  "verificationStatus": "AUTHORED_PRACTICE",
+                  "distractorExplanations": {
+                    "في البَيْتِ.": "پاسخ درست «نَعَمْ، أَنا طالِبٌ.» است. پرسش با «هل» پاسخ بله یا خیر می‌خواهد.",
+                    "خَمْسَةٌ.": "پاسخ درست «نَعَمْ، أَنا طالِبٌ.» است. پرسش با «هل» پاسخ بله یا خیر می‌خواهد.",
+                    "أَمْسِ.": "پاسخ درست «نَعَمْ، أَنا طالِبٌ.» است. پرسش با «هل» پاسخ بله یا خیر می‌خواهد."
+                  }
                 }
               ],
               "keyPoints": [
@@ -24318,6 +24918,156 @@
                   "sourceReference": "انگلیسی هفتم (Prospect 1) - فصل 1: Lessons 1-2: My Name & My Age (صفحه 22) | تمرین هم‌تراز با کتاب درسی",
                   "verificationStatus": "AUTHORED_PRACTICE",
                   "distractorExplanations": {}
+                },
+                {
+                  "id": "ex_english_7_ch1_l1_n1",
+                  "lessonId": "english_7_ch1_l1",
+                  "type": "MULTIPLE_CHOICE",
+                  "difficulty": 1,
+                  "promptFa": "Choose the correct sentence.",
+                  "mathExpression": null,
+                  "diagramDescription": null,
+                  "audioTranscriptFa": null,
+                  "options": [
+                    "My name is Ali.",
+                    "I name is Ali.",
+                    "My name are Ali.",
+                    "Me name Ali."
+                  ],
+                  "matchingPairs": [],
+                  "orderingItems": [],
+                  "stepPrompts": [],
+                  "correctAnswer": "My name is Ali.",
+                  "acceptableAnswers": [],
+                  "hintFa": "به نکتهٔ اصلی درس فکر کن.",
+                  "explanationFa": "'My name' takes the verb 'is'.",
+                  "sourceReference": "سؤال تألیفی دانایار (هنوز با کتاب درسی تطبیق داده نشده)",
+                  "verificationStatus": "AUTHORED_PRACTICE",
+                  "distractorExplanations": {
+                    "My name are Ali.": "پاسخ درست «My name is Ali.» است. 'My name' takes the verb 'is'.",
+                    "I name is Ali.": "پاسخ درست «My name is Ali.» است. 'My name' takes the verb 'is'.",
+                    "Me name Ali.": "پاسخ درست «My name is Ali.» است. 'My name' takes the verb 'is'."
+                  }
+                },
+                {
+                  "id": "ex_english_7_ch1_l1_n2",
+                  "lessonId": "english_7_ch1_l1",
+                  "type": "MULTIPLE_CHOICE",
+                  "difficulty": 2,
+                  "promptFa": "'How old are you?' Choose the answer.",
+                  "mathExpression": null,
+                  "diagramDescription": null,
+                  "audioTranscriptFa": null,
+                  "options": [
+                    "I'm fine.",
+                    "I'm twelve.",
+                    "I'm from Iran.",
+                    "I'm Sara."
+                  ],
+                  "matchingPairs": [],
+                  "orderingItems": [],
+                  "stepPrompts": [],
+                  "correctAnswer": "I'm twelve.",
+                  "acceptableAnswers": [],
+                  "hintFa": "به نکتهٔ اصلی درس فکر کن.",
+                  "explanationFa": "The question asks about age.",
+                  "sourceReference": "سؤال تألیفی دانایار (هنوز با کتاب درسی تطبیق داده نشده)",
+                  "verificationStatus": "AUTHORED_PRACTICE",
+                  "distractorExplanations": {
+                    "I'm fine.": "پاسخ درست «I'm twelve.» است. The question asks about age.",
+                    "I'm Sara.": "پاسخ درست «I'm twelve.» است. The question asks about age.",
+                    "I'm from Iran.": "پاسخ درست «I'm twelve.» است. The question asks about age."
+                  }
+                },
+                {
+                  "id": "ex_english_7_ch1_l1_n3",
+                  "lessonId": "english_7_ch1_l1",
+                  "type": "MULTIPLE_CHOICE",
+                  "difficulty": 3,
+                  "promptFa": "What is the number after 'eleven'?",
+                  "mathExpression": null,
+                  "diagramDescription": null,
+                  "audioTranscriptFa": null,
+                  "options": [
+                    "ten",
+                    "twenty",
+                    "thirteen",
+                    "twelve"
+                  ],
+                  "matchingPairs": [],
+                  "orderingItems": [],
+                  "stepPrompts": [],
+                  "correctAnswer": "twelve",
+                  "acceptableAnswers": [],
+                  "hintFa": "به نکتهٔ اصلی درس فکر کن.",
+                  "explanationFa": "Eleven is followed by twelve.",
+                  "sourceReference": "سؤال تألیفی دانایار (هنوز با کتاب درسی تطبیق داده نشده)",
+                  "verificationStatus": "AUTHORED_PRACTICE",
+                  "distractorExplanations": {
+                    "twenty": "پاسخ درست «twelve» است. Eleven is followed by twelve.",
+                    "thirteen": "پاسخ درست «twelve» است. Eleven is followed by twelve.",
+                    "ten": "پاسخ درست «twelve» است. Eleven is followed by twelve."
+                  }
+                },
+                {
+                  "id": "ex_english_7_ch1_l1_n4",
+                  "lessonId": "english_7_ch1_l1",
+                  "type": "MULTIPLE_CHOICE",
+                  "difficulty": 1,
+                  "promptFa": "Complete: '___ your first name?'",
+                  "mathExpression": null,
+                  "diagramDescription": null,
+                  "audioTranscriptFa": null,
+                  "options": [
+                    "Where's",
+                    "What's",
+                    "How's",
+                    "Who's"
+                  ],
+                  "matchingPairs": [],
+                  "orderingItems": [],
+                  "stepPrompts": [],
+                  "correctAnswer": "What's",
+                  "acceptableAnswers": [],
+                  "hintFa": "به نکتهٔ اصلی درس فکر کن.",
+                  "explanationFa": "'What's your first name?' asks for a name.",
+                  "sourceReference": "سؤال تألیفی دانایار (هنوز با کتاب درسی تطبیق داده نشده)",
+                  "verificationStatus": "AUTHORED_PRACTICE",
+                  "distractorExplanations": {
+                    "Who's": "پاسخ درست «What's» است. 'What's your first name?' asks for a name.",
+                    "Where's": "پاسخ درست «What's» است. 'What's your first name?' asks for a name.",
+                    "How's": "پاسخ درست «What's» است. 'What's your first name?' asks for a name."
+                  }
+                },
+                {
+                  "id": "ex_english_7_ch1_l1_n5",
+                  "lessonId": "english_7_ch1_l1",
+                  "type": "MULTIPLE_CHOICE",
+                  "difficulty": 2,
+                  "promptFa": "What do you say when you meet someone?",
+                  "mathExpression": null,
+                  "diagramDescription": null,
+                  "audioTranscriptFa": null,
+                  "options": [
+                    "Good night.",
+                    "Nice to meet you.",
+                    "Goodbye.",
+                    "See you."
+                  ],
+                  "matchingPairs": [],
+                  "orderingItems": [],
+                  "stepPrompts": [],
+                  "correctAnswer": "Nice to meet you.",
+                  "acceptableAnswers": [],
+                  "hintFa": "به نکتهٔ اصلی درس فکر کن.",
+                  "explanationFa": "It is used in introductions.",
+                  "sourceReference": "سؤال تألیفی دانایار (هنوز با کتاب درسی تطبیق داده نشده)",
+                  "verificationStatus": "AUTHORED_PRACTICE",
+                  "distractorExplanations": {
+                    "Goodbye.": "پاسخ درست «Nice to meet you.» است. It is used in introductions.",
+                    "Good night.": "پاسخ درست «Nice to meet you.» است. It is used in introductions.",
+                    "See you.": "پاسخ درست «Nice to meet you.» است. It is used in introductions."
+                  }
                 }
               ],
               "keyPoints": [
@@ -24761,6 +25511,156 @@
                   "sourceReference": "انگلیسی هفتم (Prospect 1) - فصل 2: Lessons 3-4: My Family & My Days (صفحه 34) | تمرین هم‌تراز با کتاب درسی",
                   "verificationStatus": "AUTHORED_PRACTICE",
                   "distractorExplanations": {}
+                },
+                {
+                  "id": "ex_english_7_ch2_l1_n1",
+                  "lessonId": "english_7_ch2_l1",
+                  "type": "MULTIPLE_CHOICE",
+                  "difficulty": 1,
+                  "promptFa": "Your father's father is your ...",
+                  "mathExpression": null,
+                  "diagramDescription": null,
+                  "audioTranscriptFa": null,
+                  "options": [
+                    "cousin",
+                    "uncle",
+                    "brother",
+                    "grandfather"
+                  ],
+                  "matchingPairs": [],
+                  "orderingItems": [],
+                  "stepPrompts": [],
+                  "correctAnswer": "grandfather",
+                  "acceptableAnswers": [],
+                  "hintFa": "به نکتهٔ اصلی درس فکر کن.",
+                  "explanationFa": "Grandfather = پدربزرگ.",
+                  "sourceReference": "سؤال تألیفی دانایار (هنوز با کتاب درسی تطبیق داده نشده)",
+                  "verificationStatus": "AUTHORED_PRACTICE",
+                  "distractorExplanations": {
+                    "uncle": "پاسخ درست «grandfather» است. Grandfather = پدربزرگ.",
+                    "brother": "پاسخ درست «grandfather» است. Grandfather = پدربزرگ.",
+                    "cousin": "پاسخ درست «grandfather» است. Grandfather = پدربزرگ."
+                  }
+                },
+                {
+                  "id": "ex_english_7_ch2_l1_n2",
+                  "lessonId": "english_7_ch2_l1",
+                  "type": "MULTIPLE_CHOICE",
+                  "difficulty": 2,
+                  "promptFa": "Your mother's sister is your ...",
+                  "mathExpression": null,
+                  "diagramDescription": null,
+                  "audioTranscriptFa": null,
+                  "options": [
+                    "aunt",
+                    "uncle",
+                    "grandmother",
+                    "niece"
+                  ],
+                  "matchingPairs": [],
+                  "orderingItems": [],
+                  "stepPrompts": [],
+                  "correctAnswer": "aunt",
+                  "acceptableAnswers": [],
+                  "hintFa": "به نکتهٔ اصلی درس فکر کن.",
+                  "explanationFa": "Aunt = خاله یا عمه.",
+                  "sourceReference": "سؤال تألیفی دانایار (هنوز با کتاب درسی تطبیق داده نشده)",
+                  "verificationStatus": "AUTHORED_PRACTICE",
+                  "distractorExplanations": {
+                    "uncle": "پاسخ درست «aunt» است. Aunt = خاله یا عمه.",
+                    "niece": "پاسخ درست «aunt» است. Aunt = خاله یا عمه.",
+                    "grandmother": "پاسخ درست «aunt» است. Aunt = خاله یا عمه."
+                  }
+                },
+                {
+                  "id": "ex_english_7_ch2_l1_n3",
+                  "lessonId": "english_7_ch2_l1",
+                  "type": "MULTIPLE_CHOICE",
+                  "difficulty": 3,
+                  "promptFa": "Which day comes after Saturday?",
+                  "mathExpression": null,
+                  "diagramDescription": null,
+                  "audioTranscriptFa": null,
+                  "options": [
+                    "Sunday",
+                    "Friday",
+                    "Monday",
+                    "Thursday"
+                  ],
+                  "matchingPairs": [],
+                  "orderingItems": [],
+                  "stepPrompts": [],
+                  "correctAnswer": "Sunday",
+                  "acceptableAnswers": [],
+                  "hintFa": "به نکتهٔ اصلی درس فکر کن.",
+                  "explanationFa": "The order is Saturday, Sunday.",
+                  "sourceReference": "سؤال تألیفی دانایار (هنوز با کتاب درسی تطبیق داده نشده)",
+                  "verificationStatus": "AUTHORED_PRACTICE",
+                  "distractorExplanations": {
+                    "Friday": "پاسخ درست «Sunday» است. The order is Saturday, Sunday.",
+                    "Monday": "پاسخ درست «Sunday» است. The order is Saturday, Sunday.",
+                    "Thursday": "پاسخ درست «Sunday» است. The order is Saturday, Sunday."
+                  }
+                },
+                {
+                  "id": "ex_english_7_ch2_l1_n4",
+                  "lessonId": "english_7_ch2_l1",
+                  "type": "MULTIPLE_CHOICE",
+                  "difficulty": 1,
+                  "promptFa": "Complete: 'He ___ my brother.'",
+                  "mathExpression": null,
+                  "diagramDescription": null,
+                  "audioTranscriptFa": null,
+                  "options": [
+                    "are",
+                    "am",
+                    "be",
+                    "is"
+                  ],
+                  "matchingPairs": [],
+                  "orderingItems": [],
+                  "stepPrompts": [],
+                  "correctAnswer": "is",
+                  "acceptableAnswers": [],
+                  "hintFa": "به نکتهٔ اصلی درس فکر کن.",
+                  "explanationFa": "'He' takes 'is'.",
+                  "sourceReference": "سؤال تألیفی دانایار (هنوز با کتاب درسی تطبیق داده نشده)",
+                  "verificationStatus": "AUTHORED_PRACTICE",
+                  "distractorExplanations": {
+                    "am": "پاسخ درست «is» است. 'He' takes 'is'.",
+                    "are": "پاسخ درست «is» است. 'He' takes 'is'.",
+                    "be": "پاسخ درست «is» است. 'He' takes 'is'."
+                  }
+                },
+                {
+                  "id": "ex_english_7_ch2_l1_n5",
+                  "lessonId": "english_7_ch2_l1",
+                  "type": "MULTIPLE_CHOICE",
+                  "difficulty": 2,
+                  "promptFa": "'What's your father's job?'",
+                  "mathExpression": null,
+                  "diagramDescription": null,
+                  "audioTranscriptFa": null,
+                  "options": [
+                    "He's forty.",
+                    "He's a dentist.",
+                    "He's at home.",
+                    "He's fine."
+                  ],
+                  "matchingPairs": [],
+                  "orderingItems": [],
+                  "stepPrompts": [],
+                  "correctAnswer": "He's a dentist.",
+                  "acceptableAnswers": [],
+                  "hintFa": "به نکتهٔ اصلی درس فکر کن.",
+                  "explanationFa": "A job answers the question.",
+                  "sourceReference": "سؤال تألیفی دانایار (هنوز با کتاب درسی تطبیق داده نشده)",
+                  "verificationStatus": "AUTHORED_PRACTICE",
+                  "distractorExplanations": {
+                    "He's forty.": "پاسخ درست «He's a dentist.» است. A job answers the question.",
+                    "He's at home.": "پاسخ درست «He's a dentist.» است. A job answers the question.",
+                    "He's fine.": "پاسخ درست «He's a dentist.» است. A job answers the question."
+                  }
                 }
               ],
               "keyPoints": [
@@ -25204,6 +26104,156 @@
                   "sourceReference": "انگلیسی هفتم (Prospect 1) - فصل 3: Lessons 5-6: My Class & My Body (صفحه 46) | تمرین هم‌تراز با کتاب درسی",
                   "verificationStatus": "AUTHORED_PRACTICE",
                   "distractorExplanations": {}
+                },
+                {
+                  "id": "ex_english_7_ch3_l1_n1",
+                  "lessonId": "english_7_ch3_l1",
+                  "type": "MULTIPLE_CHOICE",
+                  "difficulty": 1,
+                  "promptFa": "Where does a teacher write?",
+                  "mathExpression": null,
+                  "diagramDescription": null,
+                  "audioTranscriptFa": null,
+                  "options": [
+                    "in the car",
+                    "in the fridge",
+                    "on the bed",
+                    "on the board"
+                  ],
+                  "matchingPairs": [],
+                  "orderingItems": [],
+                  "stepPrompts": [],
+                  "correctAnswer": "on the board",
+                  "acceptableAnswers": [],
+                  "hintFa": "به نکتهٔ اصلی درس فکر کن.",
+                  "explanationFa": "A classroom has a board.",
+                  "sourceReference": "سؤال تألیفی دانایار (هنوز با کتاب درسی تطبیق داده نشده)",
+                  "verificationStatus": "AUTHORED_PRACTICE",
+                  "distractorExplanations": {
+                    "in the fridge": "پاسخ درست «on the board» است. A classroom has a board.",
+                    "on the bed": "پاسخ درست «on the board» است. A classroom has a board.",
+                    "in the car": "پاسخ درست «on the board» است. A classroom has a board."
+                  }
+                },
+                {
+                  "id": "ex_english_7_ch3_l1_n2",
+                  "lessonId": "english_7_ch3_l1",
+                  "type": "MULTIPLE_CHOICE",
+                  "difficulty": 2,
+                  "promptFa": "Which one is a part of the body?",
+                  "mathExpression": null,
+                  "diagramDescription": null,
+                  "audioTranscriptFa": null,
+                  "options": [
+                    "knee",
+                    "pen",
+                    "desk",
+                    "window"
+                  ],
+                  "matchingPairs": [],
+                  "orderingItems": [],
+                  "stepPrompts": [],
+                  "correctAnswer": "knee",
+                  "acceptableAnswers": [],
+                  "hintFa": "به نکتهٔ اصلی درس فکر کن.",
+                  "explanationFa": "Knee = زانو.",
+                  "sourceReference": "سؤال تألیفی دانایار (هنوز با کتاب درسی تطبیق داده نشده)",
+                  "verificationStatus": "AUTHORED_PRACTICE",
+                  "distractorExplanations": {
+                    "desk": "پاسخ درست «knee» است. Knee = زانو.",
+                    "pen": "پاسخ درست «knee» است. Knee = زانو.",
+                    "window": "پاسخ درست «knee» است. Knee = زانو."
+                  }
+                },
+                {
+                  "id": "ex_english_7_ch3_l1_n3",
+                  "lessonId": "english_7_ch3_l1",
+                  "type": "MULTIPLE_CHOICE",
+                  "difficulty": 3,
+                  "promptFa": "Complete: 'There ___ two books on the desk.'",
+                  "mathExpression": null,
+                  "diagramDescription": null,
+                  "audioTranscriptFa": null,
+                  "options": [
+                    "be",
+                    "is",
+                    "are",
+                    "am"
+                  ],
+                  "matchingPairs": [],
+                  "orderingItems": [],
+                  "stepPrompts": [],
+                  "correctAnswer": "are",
+                  "acceptableAnswers": [],
+                  "hintFa": "به نکتهٔ اصلی درس فکر کن.",
+                  "explanationFa": "Plural nouns take 'are'.",
+                  "sourceReference": "سؤال تألیفی دانایار (هنوز با کتاب درسی تطبیق داده نشده)",
+                  "verificationStatus": "AUTHORED_PRACTICE",
+                  "distractorExplanations": {
+                    "is": "پاسخ درست «are» است. Plural nouns take 'are'.",
+                    "am": "پاسخ درست «are» است. Plural nouns take 'are'.",
+                    "be": "پاسخ درست «are» است. Plural nouns take 'are'."
+                  }
+                },
+                {
+                  "id": "ex_english_7_ch3_l1_n4",
+                  "lessonId": "english_7_ch3_l1",
+                  "type": "MULTIPLE_CHOICE",
+                  "difficulty": 1,
+                  "promptFa": "You see with your ...",
+                  "mathExpression": null,
+                  "diagramDescription": null,
+                  "audioTranscriptFa": null,
+                  "options": [
+                    "ears",
+                    "feet",
+                    "eyes",
+                    "nose"
+                  ],
+                  "matchingPairs": [],
+                  "orderingItems": [],
+                  "stepPrompts": [],
+                  "correctAnswer": "eyes",
+                  "acceptableAnswers": [],
+                  "hintFa": "به نکتهٔ اصلی درس فکر کن.",
+                  "explanationFa": "Eyes are used for seeing.",
+                  "sourceReference": "سؤال تألیفی دانایار (هنوز با کتاب درسی تطبیق داده نشده)",
+                  "verificationStatus": "AUTHORED_PRACTICE",
+                  "distractorExplanations": {
+                    "ears": "پاسخ درست «eyes» است. Eyes are used for seeing.",
+                    "nose": "پاسخ درست «eyes» است. Eyes are used for seeing.",
+                    "feet": "پاسخ درست «eyes» است. Eyes are used for seeing."
+                  }
+                },
+                {
+                  "id": "ex_english_7_ch3_l1_n5",
+                  "lessonId": "english_7_ch3_l1",
+                  "type": "MULTIPLE_CHOICE",
+                  "difficulty": 2,
+                  "promptFa": "'I have a ___. I need a dentist.'",
+                  "mathExpression": null,
+                  "diagramDescription": null,
+                  "audioTranscriptFa": null,
+                  "options": [
+                    "headache",
+                    "sore throat",
+                    "toothache",
+                    "backache"
+                  ],
+                  "matchingPairs": [],
+                  "orderingItems": [],
+                  "stepPrompts": [],
+                  "correctAnswer": "toothache",
+                  "acceptableAnswers": [],
+                  "hintFa": "به نکتهٔ اصلی درس فکر کن.",
+                  "explanationFa": "Toothache = دندان‌درد.",
+                  "sourceReference": "سؤال تألیفی دانایار (هنوز با کتاب درسی تطبیق داده نشده)",
+                  "verificationStatus": "AUTHORED_PRACTICE",
+                  "distractorExplanations": {
+                    "headache": "پاسخ درست «toothache» است. Toothache = دندان‌درد.",
+                    "sore throat": "پاسخ درست «toothache» است. Toothache = دندان‌درد.",
+                    "backache": "پاسخ درست «toothache» است. Toothache = دندان‌درد."
+                  }
                 }
               ],
               "keyPoints": [
@@ -25647,6 +26697,156 @@
                   "sourceReference": "انگلیسی هفتم (Prospect 1) - فصل 4: Lessons 7-8: My Colors & My World (صفحه 58) | تمرین هم‌تراز با کتاب درسی",
                   "verificationStatus": "AUTHORED_PRACTICE",
                   "distractorExplanations": {}
+                },
+                {
+                  "id": "ex_english_7_ch4_l1_n1",
+                  "lessonId": "english_7_ch4_l1",
+                  "type": "MULTIPLE_CHOICE",
+                  "difficulty": 1,
+                  "promptFa": "What color is the sky on a clear day?",
+                  "mathExpression": null,
+                  "diagramDescription": null,
+                  "audioTranscriptFa": null,
+                  "options": [
+                    "green",
+                    "black",
+                    "blue",
+                    "brown"
+                  ],
+                  "matchingPairs": [],
+                  "orderingItems": [],
+                  "stepPrompts": [],
+                  "correctAnswer": "blue",
+                  "acceptableAnswers": [],
+                  "hintFa": "به نکتهٔ اصلی درس فکر کن.",
+                  "explanationFa": "A clear sky is blue.",
+                  "sourceReference": "سؤال تألیفی دانایار (هنوز با کتاب درسی تطبیق داده نشده)",
+                  "verificationStatus": "AUTHORED_PRACTICE",
+                  "distractorExplanations": {
+                    "green": "پاسخ درست «blue» است. A clear sky is blue.",
+                    "brown": "پاسخ درست «blue» است. A clear sky is blue.",
+                    "black": "پاسخ درست «blue» است. A clear sky is blue."
+                  }
+                },
+                {
+                  "id": "ex_english_7_ch4_l1_n2",
+                  "lessonId": "english_7_ch4_l1",
+                  "type": "MULTIPLE_CHOICE",
+                  "difficulty": 2,
+                  "promptFa": "Mix yellow and blue to get ...",
+                  "mathExpression": null,
+                  "diagramDescription": null,
+                  "audioTranscriptFa": null,
+                  "options": [
+                    "green",
+                    "pink",
+                    "red",
+                    "white"
+                  ],
+                  "matchingPairs": [],
+                  "orderingItems": [],
+                  "stepPrompts": [],
+                  "correctAnswer": "green",
+                  "acceptableAnswers": [],
+                  "hintFa": "به نکتهٔ اصلی درس فکر کن.",
+                  "explanationFa": "Yellow and blue make green.",
+                  "sourceReference": "سؤال تألیفی دانایار (هنوز با کتاب درسی تطبیق داده نشده)",
+                  "verificationStatus": "AUTHORED_PRACTICE",
+                  "distractorExplanations": {
+                    "red": "پاسخ درست «green» است. Yellow and blue make green.",
+                    "pink": "پاسخ درست «green» است. Yellow and blue make green.",
+                    "white": "پاسخ درست «green» است. Yellow and blue make green."
+                  }
+                },
+                {
+                  "id": "ex_english_7_ch4_l1_n3",
+                  "lessonId": "english_7_ch4_l1",
+                  "type": "MULTIPLE_CHOICE",
+                  "difficulty": 3,
+                  "promptFa": "Which one is a room in a house?",
+                  "mathExpression": null,
+                  "diagramDescription": null,
+                  "audioTranscriptFa": null,
+                  "options": [
+                    "park",
+                    "street",
+                    "river",
+                    "kitchen"
+                  ],
+                  "matchingPairs": [],
+                  "orderingItems": [],
+                  "stepPrompts": [],
+                  "correctAnswer": "kitchen",
+                  "acceptableAnswers": [],
+                  "hintFa": "به نکتهٔ اصلی درس فکر کن.",
+                  "explanationFa": "Kitchen = آشپزخانه.",
+                  "sourceReference": "سؤال تألیفی دانایار (هنوز با کتاب درسی تطبیق داده نشده)",
+                  "verificationStatus": "AUTHORED_PRACTICE",
+                  "distractorExplanations": {
+                    "street": "پاسخ درست «kitchen» است. Kitchen = آشپزخانه.",
+                    "park": "پاسخ درست «kitchen» است. Kitchen = آشپزخانه.",
+                    "river": "پاسخ درست «kitchen» است. Kitchen = آشپزخانه."
+                  }
+                },
+                {
+                  "id": "ex_english_7_ch4_l1_n4",
+                  "lessonId": "english_7_ch4_l1",
+                  "type": "MULTIPLE_CHOICE",
+                  "difficulty": 1,
+                  "promptFa": "Complete: 'The cat is ___ the table.' (زیر)",
+                  "mathExpression": null,
+                  "diagramDescription": null,
+                  "audioTranscriptFa": null,
+                  "options": [
+                    "under",
+                    "on",
+                    "in",
+                    "behind"
+                  ],
+                  "matchingPairs": [],
+                  "orderingItems": [],
+                  "stepPrompts": [],
+                  "correctAnswer": "under",
+                  "acceptableAnswers": [],
+                  "hintFa": "به نکتهٔ اصلی درس فکر کن.",
+                  "explanationFa": "Under = زیر.",
+                  "sourceReference": "سؤال تألیفی دانایار (هنوز با کتاب درسی تطبیق داده نشده)",
+                  "verificationStatus": "AUTHORED_PRACTICE",
+                  "distractorExplanations": {
+                    "on": "پاسخ درست «under» است. Under = زیر.",
+                    "in": "پاسخ درست «under» است. Under = زیر.",
+                    "behind": "پاسخ درست «under» است. Under = زیر."
+                  }
+                },
+                {
+                  "id": "ex_english_7_ch4_l1_n5",
+                  "lessonId": "english_7_ch4_l1",
+                  "type": "MULTIPLE_CHOICE",
+                  "difficulty": 2,
+                  "promptFa": "'Where do you live?'",
+                  "mathExpression": null,
+                  "diagramDescription": null,
+                  "audioTranscriptFa": null,
+                  "options": [
+                    "I live in Tehran.",
+                    "I like red.",
+                    "I'm a student.",
+                    "I am ten."
+                  ],
+                  "matchingPairs": [],
+                  "orderingItems": [],
+                  "stepPrompts": [],
+                  "correctAnswer": "I live in Tehran.",
+                  "acceptableAnswers": [],
+                  "hintFa": "به نکتهٔ اصلی درس فکر کن.",
+                  "explanationFa": "The question asks about a place.",
+                  "sourceReference": "سؤال تألیفی دانایار (هنوز با کتاب درسی تطبیق داده نشده)",
+                  "verificationStatus": "AUTHORED_PRACTICE",
+                  "distractorExplanations": {
+                    "I am ten.": "پاسخ درست «I live in Tehran.» است. The question asks about a place.",
+                    "I like red.": "پاسخ درست «I live in Tehran.» است. The question asks about a place.",
+                    "I'm a student.": "پاسخ درست «I live in Tehran.» است. The question asks about a place."
+                  }
                 }
               ],
               "keyPoints": [
