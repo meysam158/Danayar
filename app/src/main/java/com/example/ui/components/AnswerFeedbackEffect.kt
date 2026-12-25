@@ -1,57 +1,124 @@
 package com.example.ui.components
 
+import android.animation.ObjectAnimator
+import android.animation.ValueAnimator
+import android.graphics.Canvas
+import android.graphics.ColorFilter
+import android.graphics.Paint
+import android.graphics.PixelFormat
+import android.graphics.drawable.Drawable
 import android.media.AudioManager
 import android.media.ToneGenerator
 import android.view.HapticFeedbackConstants
-import androidx.compose.animation.core.Animatable
-import androidx.compose.animation.core.LinearEasing
-import androidx.compose.animation.core.tween
-import androidx.compose.foundation.Canvas
-import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.height
+import android.view.View
+import androidx.core.animation.doOnEnd
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
-import androidx.compose.runtime.remember
-import androidx.compose.ui.Modifier
-import androidx.compose.ui.geometry.Offset
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.platform.LocalView
-import androidx.compose.ui.unit.dp
-import com.example.ui.theme.AccentCyan
-import com.example.ui.theme.GoldAccent
-import com.example.ui.theme.SuccessGreen
-import com.example.ui.theme.WarmOrange
 import kotlinx.coroutines.delay
+import kotlin.random.Random
 
-/** Sound, haptic and a short confetti burst shown once when an answer is checked. */
+/** Correct answers in a row during this app session. */
+private var streak = 0
+
+/** Sound, haptic, screen shake and falling flowers, shown once per checked answer. */
 @Composable
 fun AnswerFeedbackEffect(isCorrect: Boolean) {
     val view = LocalView.current
-    val progress = remember { Animatable(0f) }
+    // Survives scrolling, so the celebration does not replay.
+    var played by rememberSaveable(isCorrect) { mutableStateOf(false) }
 
     LaunchedEffect(isCorrect) {
+        if (played) return@LaunchedEffect
+        played = true
+        streak = if (isCorrect) streak + 1 else 0
         view.performHapticFeedback(
             if (isCorrect) HapticFeedbackConstants.VIRTUAL_KEY else HapticFeedbackConstants.LONG_PRESS
         )
+        if (isCorrect) celebrate(view, streak)
         // ToneGenerator may be unavailable on some devices; feedback then stays silent.
         val tone = runCatching { ToneGenerator(AudioManager.STREAM_MUSIC, 60) }.getOrNull()
         try {
             tone?.startTone(if (isCorrect) ToneGenerator.TONE_PROP_ACK else ToneGenerator.TONE_PROP_NACK, 250)
-            if (isCorrect) progress.animateTo(1f, tween(900, easing = LinearEasing))
-            delay(350)
+            delay(400)
         } finally {
             tone?.release()
         }
     }
+}
 
-    if (isCorrect && progress.value < 1f) {
-        val colors = listOf(GoldAccent, AccentCyan, SuccessGreen, WarmOrange)
-        Canvas(Modifier.fillMaxWidth().height(48.dp)) {
-            val t = progress.value
-            repeat(28) { i ->
-                val x = size.width * ((i * 37 % 100) / 100f)
-                val y = size.height * (t * (0.6f + (i % 5) * 0.15f))
-                drawCircle(colors[i % colors.size].copy(alpha = 1f - t), 4.dp.toPx(), Offset(x, y))
+private fun celebrate(view: View, streak: Int) {
+    val d = view.resources.displayMetrics.density
+    ObjectAnimator.ofFloat(view, View.TRANSLATION_X, 0f, -10f * d, 10f * d, -7f * d, 7f * d, -3f * d, 0f)
+        .setDuration(450)
+        .start()
+
+    // Drawn on the view overlay, so it never blocks touches or changes the layout.
+    val burst = Celebration(d, streak)
+    burst.setBounds(0, 0, view.width, view.height)
+    view.overlay.add(burst)
+    ValueAnimator.ofFloat(0f, 1f).apply {
+        duration = 1800
+        addUpdateListener {
+            burst.progress = it.animatedValue as Float
+            burst.invalidateSelf()
+            view.invalidate()
+        }
+        doOnEnd { view.overlay.remove(burst) }
+        start()
+    }
+}
+
+private class Celebration(private val density: Float, private val streak: Int) : Drawable() {
+    var progress = 0f
+
+    private val flowers = listOf("🌸", "🌺", "🌼", "⭐", "🎉")
+    private val colors = intArrayOf(
+        0xFFFFC857.toInt(), 0xFFFF5FA2.toInt(), 0xFF35C8E8.toInt(), 0xFF2BD98A.toInt(), 0xFF8B6CFF.toInt()
+    )
+    private val paint = Paint(Paint.ANTI_ALIAS_FLAG)
+    private val pieces = List(60) { Piece(Random.nextFloat(), Random.nextFloat(), 0.7f + Random.nextFloat() * 0.8f) }
+
+    private class Piece(val x: Float, val delay: Float, val speed: Float)
+
+    override fun draw(canvas: Canvas) {
+        val w = bounds.width().toFloat()
+        val h = bounds.height().toFloat()
+        val alpha = (255 * (1f - progress).coerceAtMost(0.4f) / 0.4f).toInt()
+        pieces.forEachIndexed { i, p ->
+            val y = h * (progress * p.speed * 1.4f - p.delay * 0.4f)
+            if (y < 0f) return@forEachIndexed
+            if (i % 3 == 0) {
+                paint.textSize = 22f * density
+                paint.color = 0xFF000000.toInt()
+                paint.alpha = alpha
+                canvas.drawText(flowers[i % flowers.size], p.x * w, y, paint)
+            } else {
+                paint.color = colors[i % colors.size]
+                paint.alpha = alpha
+                canvas.save()
+                canvas.rotate(progress * 540f + i * 25f, p.x * w, y)
+                canvas.drawRect(p.x * w - 4f * density, y - 7f * density, p.x * w + 4f * density, y + 7f * density, paint)
+                canvas.restore()
             }
         }
+        if (streak >= 3) {
+            paint.textAlign = Paint.Align.CENTER
+            paint.textSize = 28f * density
+            paint.color = colors[0]
+            paint.alpha = alpha
+            canvas.drawText("🏆 $streak پاسخ درست پشت سر هم!", w / 2f, h * 0.3f, paint)
+            paint.textAlign = Paint.Align.LEFT
+        }
     }
+
+    override fun setAlpha(alpha: Int) = Unit
+    override fun setColorFilter(colorFilter: ColorFilter?) = Unit
+
+    @Deprecated("Deprecated in Java")
+    override fun getOpacity() = PixelFormat.TRANSLUCENT
 }
