@@ -26,7 +26,7 @@ fun VipLockedScreen(onBack: () -> Unit, onSeePlans: () -> Unit) {
         ) {
             Text("🔒", style = MaterialTheme.typography.displayMedium)
             Text(
-                "این درس ویژه اعضای VIP است.\nفصل اول هر درس رایگان است.",
+                "این بخش ویژه اعضای VIP است.\nفصل اول هر درس رایگان است.",
                 style = MaterialTheme.typography.titleMedium,
                 textAlign = TextAlign.Center
             )

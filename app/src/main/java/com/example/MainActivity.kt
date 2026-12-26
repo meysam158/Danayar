@@ -34,6 +34,7 @@ import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
 import com.example.core.BazaarBilling
+import com.example.domain.model.ExamType
 import com.example.core.PaymentProvider
 import com.example.core.configureAppCheck
 import com.example.data.local.DanayarDatabase
@@ -795,8 +796,24 @@ fun DanayarAppRoot() {
                     arguments = listOf(navArgument("examId") { type = NavType.StringType })
                 ) { entry ->
                     val examId = entry.arguments?.getString("examId").orEmpty()
+                    val exam = curriculumRepo.getExamById(examId)
+                    // Free: placement tests and chapter-1 exams. Everything else is VIP.
+                    val firstQuestionId = exam?.questions?.firstOrNull()?.id
+                    val chapterNumber = curriculumRepo.getAllSubjects()
+                        .flatMap { it.chapters }
+                        .firstOrNull { c -> c.lessons.any { l -> l.exercises.any { it.id == firstQuestionId } } }
+                        ?.number
+                    val isFree = exam == null || exam.examType == ExamType.DIAGNOSTIC ||
+                        (exam.examType == ExamType.CHAPTER && chapterNumber == 1)
+                    if (!isFree && !uiState.isVip) {
+                        VipLockedScreen(
+                            onBack = { navController.popBackStack() },
+                            onSeePlans = { navController.navigate(DanayarRoutes.VIP_PLANS) }
+                        )
+                        return@composable
+                    }
                     ExamInterfaceScreen(
-                        exam = curriculumRepo.getExamById(examId),
+                        exam = exam,
                         onBack = { navController.popBackStack() },
                         onSubmitExam = { exam, ans, duration ->
                             vm.submitExamAttempt(exam, ans, duration)

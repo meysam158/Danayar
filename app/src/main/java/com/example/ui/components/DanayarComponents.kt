@@ -1,5 +1,7 @@
 package com.example.ui.components
 
+import com.example.core.MathText
+
 import androidx.compose.animation.core.RepeatMode
 import androidx.compose.animation.core.Spring
 import androidx.compose.animation.core.animateFloat
@@ -276,7 +278,7 @@ fun PersianProseWithMath(
     style: androidx.compose.ui.text.TextStyle = MaterialTheme.typography.bodyLarge
 ) {
     Text(
-        text = PersianUtils.formatMixedPersianMath(text),
+        text = PersianUtils.formatMixedPersianMath(MathText.readable(text)),
         modifier = modifier,
         color = color,
         style = style
