@@ -6,7 +6,6 @@ enum class VipPlanId(val firestoreValue: String, val titleFa: String, val durati
     VIP_QUARTERLY("VIP_QUARTERLY", "دانایار VIP سه‌ماهه", 3),
     VIP_SEMIANNUAL("VIP_SEMIANNUAL", "دانایار VIP شش‌ماهه", 6),
     VIP_ANNUAL("VIP_ANNUAL", "دانایار VIP یک‌ساله", 12),
-    FAMILY_VIP("FAMILY_VIP", "اشتراک خانواده دانایار", 12);
 
     companion object {
         fun fromRaw(raw: String): VipPlanId =
@@ -41,15 +40,14 @@ data class EducationalPackage(
 
 enum class PaymentProvider(val titleFa: String) {
     CAFE_BAZAAR("پرداخت درون‌برنامه‌ای کافه‌بازار"),
-    MYKET("پرداخت درون‌برنامه‌ای مایکت"),
-    ZARINPAL("درگاه پرداخت شتابی زرین‌پال")
+    MYKET("پرداخت درون‌برنامه‌ای مایکت")
 }
 
 enum class PaymentVerificationState(val titleFa: String) {
     NOT_STARTED("در انتظار اتصال به درگاه پرداخت"),
     AWAITING_GATEWAY_CONFIRMATION("در انتظار تأیید سمت سرور و درگاه"),
     RESTORE_CHECK_PENDING("درخواست بازیابی خرید ثبت شد؛ نیاز به اتصال سرور"),
-    BLOCKED_BY_PARENT("توسط کنترل والدین مسدود شده است")
+    NOT_CONFIGURED("پرداخت هنوز به فروشگاه متصل نشده است"),
 }
 
 enum class AdPlacement(val titleFa: String) {
@@ -150,7 +148,7 @@ object MonetizationCatalogDefaults {
         RemotePricingPlan(
             planId = VipPlanId.VIP_ANNUAL,
             titleFa = "دانایار VIP یک‌ساله",
-            subtitleFa = "همراه کامل سال تحصیلی ۱۴۰۴–۱۴۰۳",
+            subtitleFa = "همراه کامل سال تحصیلی",
             priceToman = null,
             discountPercent = 35,
             aiDailyLimit = 120,

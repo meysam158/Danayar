@@ -229,19 +229,16 @@ fun SubjectSelectionScreen(
     initialSelectedIds: List<String>,
     initialDailyMinutes: Int,
     initialStyle: LearningStyle,
-    initialParentPinEnabled: Boolean,
     onBack: () -> Unit,
     onStartLearningDirectly: (
         selectedIds: List<String>,
         dailyMinutes: Int,
         style: LearningStyle,
-        parentLink: Boolean
-    ) -> Unit = { _, _, _, _ -> },
+    ) -> Unit = { _, _, _ -> },
     onContinueToDiagnostic: (
         selectedIds: List<String>,
         dailyMinutes: Int,
         style: LearningStyle,
-        parentLink: Boolean
     ) -> Unit
 ) {
     val chosen = remember {
@@ -252,7 +249,6 @@ fun SubjectSelectionScreen(
     }
     var dailyMinutes by remember { mutableIntStateOf(initialDailyMinutes.coerceIn(15, 120)) }
     var style by remember { mutableStateOf(initialStyle) }
-    var linkParent by remember { mutableStateOf(initialParentPinEnabled) }
 
     Scaffold(
         topBar = { DanayarTopBar(title = "تنظیم هدف و دروس", onBack = onBack) }
@@ -323,24 +319,6 @@ fun SubjectSelectionScreen(
                 }
             }
 
-            DanayarLayeredCard {
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.SpaceBetween,
-                    verticalAlignment = Alignment.CenterVertically
-                ) {
-                    Column(modifier = Modifier.weight(1f)) {
-                        Text("اتصال اختیاری حساب والدین", style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold)
-                        Text(
-                            "فعال‌سازی قفل پین برای گزارش پیشرفت و محدودیت خرید",
-                            style = MaterialTheme.typography.bodySmall,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant
-                        )
-                    }
-                    Switch(checked = linkParent, onCheckedChange = { linkParent = it })
-                }
-            }
-
             DanayarLayeredCard(containerColor = IceBlue, borderColor = OceanBlue) {
                 Text(
                     text = "نحوه شروع یادگیری خود را انتخاب کنید",
@@ -356,12 +334,12 @@ fun SubjectSelectionScreen(
                 Spacer(modifier = Modifier.height(10.dp))
                 GlossyPrimaryButton(
                     text = "شروع یادگیری (ورود مستقیم به داشبورد)",
-                    onClick = { onStartLearningDirectly(chosen.toList(), dailyMinutes, style, linkParent) },
+                    onClick = { onStartLearningDirectly(chosen.toList(), dailyMinutes, style) },
                     testTag = "subject_skip_diagnostic_button"
                 )
                 Spacer(modifier = Modifier.height(8.dp))
                 androidx.compose.material3.OutlinedButton(
-                    onClick = { onContinueToDiagnostic(chosen.toList(), dailyMinutes, style, linkParent) },
+                    onClick = { onContinueToDiagnostic(chosen.toList(), dailyMinutes, style) },
                     modifier = Modifier
                         .fillMaxWidth()
                         .height(50.dp)

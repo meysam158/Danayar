@@ -38,11 +38,9 @@ object DanayarRoutes {
     const val MISSIONS = "missions"
     const val ACHIEVEMENTS = "achievements"
 
-    const val PARENT_DASHBOARD = "parent_dashboard"
     const val TEACHER_CLASSROOM = "teacher_classroom"
 
     const val VIP_PLANS = "vip_plans"
-    const val FAMILY_PLAN = "family_plan"
     const val PACKAGE_STORE = "package_store"
     const val PAYMENT_RESULT = "payment_result"
 

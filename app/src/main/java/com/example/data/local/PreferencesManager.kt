@@ -19,8 +19,6 @@ data class AppSettingsState(
     val guestModeActive: Boolean = false,
     val soundEffectsEnabled: Boolean = true,
     val studyRemindersEnabled: Boolean = true,
-    val parentPinCode: String = "1234",
-    val parentNotificationsEnabled: Boolean = true,
     val diagnosticEntryStatus: String = "NOT_STARTED"
 )
 
@@ -31,8 +29,6 @@ class PreferencesManager(private val context: Context) {
         val GUEST_MODE = booleanPreferencesKey("guest_mode_active")
         val SOUND_ENABLED = booleanPreferencesKey("sound_effects_enabled")
         val REMINDERS_ENABLED = booleanPreferencesKey("study_reminders_enabled")
-        val PARENT_PIN = stringPreferencesKey("parent_pin_code")
-        val PARENT_NOTIFICATIONS = booleanPreferencesKey("parent_notifications_enabled")
         val DIAGNOSTIC_STATUS = stringPreferencesKey("diagnostic_entry_status")
     }
 
@@ -45,8 +41,6 @@ class PreferencesManager(private val context: Context) {
             guestModeActive = prefs[Keys.GUEST_MODE] ?: false,
             soundEffectsEnabled = prefs[Keys.SOUND_ENABLED] ?: true,
             studyRemindersEnabled = prefs[Keys.REMINDERS_ENABLED] ?: true,
-            parentPinCode = prefs[Keys.PARENT_PIN] ?: "1234",
-            parentNotificationsEnabled = prefs[Keys.PARENT_NOTIFICATIONS] ?: true,
             diagnosticEntryStatus = prefs[Keys.DIAGNOSTIC_STATUS] ?: "NOT_STARTED"
         )
     }
@@ -65,14 +59,6 @@ class PreferencesManager(private val context: Context) {
 
     suspend fun setStudyRemindersEnabled(enabled: Boolean) {
         context.danayarDataStore.edit { it[Keys.REMINDERS_ENABLED] = enabled }
-    }
-
-    suspend fun setParentPin(pin: String) {
-        context.danayarDataStore.edit { it[Keys.PARENT_PIN] = pin }
-    }
-
-    suspend fun setParentNotificationsEnabled(enabled: Boolean) {
-        context.danayarDataStore.edit { it[Keys.PARENT_NOTIFICATIONS] = enabled }
     }
 
     suspend fun setDiagnosticEntryStatus(status: String) {
