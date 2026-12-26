@@ -29,8 +29,9 @@ This checklist tracks release blockers verified from the repository. A checked i
 
 ## Known implementation boundaries
 
-- The parent PIN is a local convenience gate. It is not a strong security boundary against a person with device/app-data access.
+- The parent PIN is a local convenience gate. It is stored through DataStore, which is not an encryption layer by itself; do not treat it as a strong credential. Consider an Android Keystore-backed encryption design before relying on it for sensitive protection.
 - A first-time user who reaches the parent dashboard can create its PIN. The app currently has no independent adult identity verification.
+- Firestore rules currently allow the signed-in owner to update `parentDailyLimitMinutes` and `parentSpendingBlocked` on their own profile. These fields are therefore not enforceable parental controls against a student who controls that account. A trusted parent identity/custom claim or server-mediated control flow is required before making that security claim.
 - Payment and advertising abstractions are not proof of working provider integrations. Store/network credentials and end-to-end verification are required.
 - Curriculum page counts are metadata, not evidence that every page has been extracted, reviewed, and licensed for display.
 
