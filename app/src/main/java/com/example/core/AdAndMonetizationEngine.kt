@@ -6,7 +6,6 @@ enum class VipPlanId(val firestoreValue: String, val titleFa: String, val durati
     VIP_QUARTERLY("VIP_QUARTERLY", "دانایار VIP سه‌ماهه", 3),
     VIP_SEMIANNUAL("VIP_SEMIANNUAL", "دانایار VIP شش‌ماهه", 6),
     VIP_ANNUAL("VIP_ANNUAL", "دانایار VIP یک‌ساله", 12),
-    FAMILY_VIP("FAMILY_VIP", "اشتراک خانواده دانایار", 12);
 
     companion object {
         fun fromRaw(raw: String): VipPlanId =
@@ -41,8 +40,7 @@ data class EducationalPackage(
 
 enum class PaymentProvider(val titleFa: String) {
     CAFE_BAZAAR("پرداخت درون‌برنامه‌ای کافه‌بازار"),
-    MYKET("پرداخت درون‌برنامه‌ای مایکت"),
-    ZARINPAL("درگاه پرداخت شتابی زرین‌پال")
+    MYKET("پرداخت درون‌برنامه‌ای مایکت")
 }
 
 enum class PaymentVerificationState(val titleFa: String) {
@@ -150,7 +148,7 @@ object MonetizationCatalogDefaults {
         RemotePricingPlan(
             planId = VipPlanId.VIP_ANNUAL,
             titleFa = "دانایار VIP یک‌ساله",
-            subtitleFa = "همراه کامل سال تحصیلی ۱۴۰۴–۱۴۰۳",
+            subtitleFa = "همراه کامل سال تحصیلی",
             priceToman = null,
             discountPercent = 35,
             aiDailyLimit = 120,
