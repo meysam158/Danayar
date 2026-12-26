@@ -3,6 +3,7 @@ package com.example
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
+import androidx.activity.SystemBarStyle
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.layout.WindowInsets
@@ -106,7 +107,11 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         // Must initialize App Check before any Firebase AI Logic / Firestore calls
         configureAppCheck(this, intent)
-        enableEdgeToEdge()
+        // Light status and navigation icons on the dark theme, whatever the system setting is.
+        enableEdgeToEdge(
+            statusBarStyle = SystemBarStyle.dark(android.graphics.Color.TRANSPARENT),
+            navigationBarStyle = SystemBarStyle.dark(android.graphics.Color.TRANSPARENT)
+        )
         BazaarBilling.refresh(this)
         setContent {
             DanayarAppRoot()
@@ -177,13 +182,7 @@ fun DanayarAppRoot() {
     val paymentState by vm.paymentState.collectAsStateWithLifecycle()
     val parentUnlocked by vm.parentUnlocked.collectAsStateWithLifecycle()
 
-    val isDark = when (settings.themeMode) {
-        ThemeMode.SYSTEM -> isSystemInDarkTheme()
-        ThemeMode.LIGHT -> false
-        ThemeMode.DARK -> true
-    }
-
-    DanayarTheme(darkTheme = isDark) {
+    DanayarTheme(darkTheme = true) {
         val navController = rememberNavController()
         val snackbarHostState = remember { SnackbarHostState() }
         val backStackEntry by navController.currentBackStackEntryAsState()

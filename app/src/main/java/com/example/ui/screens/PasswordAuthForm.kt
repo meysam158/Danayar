@@ -2,11 +2,6 @@ package com.example.ui.screens
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.Row
-import androidx.compose.material3.FilterChip
-import androidx.compose.ui.platform.LocalContext
-import com.example.ui.theme.AppStyle
-import com.example.ui.theme.Style
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material3.MaterialTheme
@@ -41,7 +36,6 @@ private val USERNAME = Regex("^[a-z0-9_.]{4,30}$")
 @Composable
 fun PasswordAuthForm(isRegistration: Boolean, onAuthSuccess: () -> Unit) {
     val scope = rememberCoroutineScope()
-    val context = LocalContext.current
     var name by remember { mutableStateOf("") }
     var password by remember { mutableStateOf("") }
     var busy by remember { mutableStateOf(false) }
@@ -106,16 +100,6 @@ fun PasswordAuthForm(isRegistration: Boolean, onAuthSuccess: () -> Unit) {
             modifier = Modifier.fillMaxWidth()
         )
         if (isRegistration) {
-            Text("رنگ برنامه را انتخاب کن:")
-            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                listOf(Style.GIRL to "دخترانه", Style.BOY to "پسرانه", Style.SUNNY to "آفتابی").forEach { (style, label) ->
-                    FilterChip(
-                        selected = AppStyle.current == style,
-                        onClick = { AppStyle.select(context, style) },
-                        label = { Text(label) }
-                    )
-                }
-            }
             Text(
                 "برای بازیابی رمز فراموش‌شده، با ایمیل ثبت‌نام کنید.",
                 style = MaterialTheme.typography.bodySmall

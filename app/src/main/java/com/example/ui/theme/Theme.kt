@@ -5,44 +5,17 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Shapes
 import androidx.compose.material3.darkColorScheme
-import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
-import androidx.compose.runtime.remember
-import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 
-private fun lightScheme() = lightColorScheme(
-    primary = OceanBlue,
-    onPrimary = Color.White,
-    primaryContainer = IceBlue,
-    onPrimaryContainer = DeepNavy,
-    secondary = AccentCyan,
-    onSecondary = DeepNavy,
-    secondaryContainer = SurfaceVariantLight,
-    onSecondaryContainer = RoyalNavy,
-    tertiary = WarmOrange,
-    onTertiary = DeepNavy,
-    tertiaryContainer = Color(0xFFFFF0DB),
-    onTertiaryContainer = Color(0xFF4A2800),
-    background = SoftWhite,
-    onBackground = PrimaryText,
-    surface = SurfaceCardLight,
-    onSurface = PrimaryText,
-    surfaceVariant = SurfaceVariantLight,
-    onSurfaceVariant = SecondaryTextLight,
-    outline = OutlineLight,
-    error = ErrorRedLight,
-    onError = Color.White
-)
-
 private fun darkScheme() = darkColorScheme(
     primary = SkyBlue,
     onPrimary = DeepNavy,
-    primaryContainer = RoyalNavy,
+    primaryContainer = DarkSurfaceVariant,
     onPrimaryContainer = IceBlue,
     secondary = AccentCyan,
     onSecondary = DeepNavy,
@@ -75,9 +48,8 @@ fun DanayarTheme(
     darkTheme: Boolean = isSystemInDarkTheme(),
     content: @Composable () -> Unit
 ) {
-    val context = LocalContext.current
-    remember { AppStyle.load(context) }
-    val colorScheme = if (darkTheme) darkScheme() else lightScheme()
+    // Midnight AI is the only theme; darkTheme stays in the signature for existing callers.
+    val colorScheme = darkScheme()
 
     CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Rtl) {
         MaterialTheme(

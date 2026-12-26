@@ -557,9 +557,7 @@ fun SettingsScreen(
                 Text("حالت نمایش و رنگ‌بندی", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
                 Spacer(modifier = Modifier.height(6.dp))
                 listOf(
-                    ThemeMode.SYSTEM to "هماهنگ با سیستم",
-                    ThemeMode.LIGHT to "حالت روشن (سفید و آبی اقیانوسی)",
-                    ThemeMode.DARK to "حالت تیره (سرمه‌ای عمیق دانایار)"
+                    ThemeMode.DARK to "حالت تیره (Midnight AI)"
                 ).forEach { (mode, label) ->
                     Row(
                         modifier = Modifier
@@ -567,7 +565,7 @@ fun SettingsScreen(
                             .clickable { onSetThemeMode(mode) },
                         verticalAlignment = Alignment.CenterVertically
                     ) {
-                        RadioButton(selected = state.settings.themeMode == mode, onClick = { onSetThemeMode(mode) })
+                        RadioButton(selected = true, onClick = { onSetThemeMode(mode) })
                         Text(label)
                     }
                 }

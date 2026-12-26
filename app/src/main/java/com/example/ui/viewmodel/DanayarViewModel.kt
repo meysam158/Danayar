@@ -908,7 +908,7 @@ class DanayarViewModel(
             } catch (e: Exception) {
                 Log.e(TAG, "AI Tutor failed", e)
                 _aiUiState.value = AiUiState.Error(
-                    e.localizedMessage ?: "خطا در ارتباط با معلم هوشمند دانایار. لطفاً دوباره تلاش کنید."
+                    "معلم دانا پاسخ نداد. اینترنت یا فیلترشکن را بررسی کنید و دوباره بپرسید.\n(${e.cause?.message ?: e.localizedMessage})"
                 )
             }
         }

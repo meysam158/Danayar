@@ -1,5 +1,6 @@
 package com.example.data.remote
 
+import com.google.firebase.ai.type.UnknownException
 import android.graphics.Bitmap
 import android.util.Log
 import com.example.core.OfficialSourcesPolicy
@@ -114,7 +115,7 @@ class DanayarAiRepository {
         } catch (e: CancellationException) {
             throw e
         } catch (e: Exception) {
-            if (!isTransientAiFailure(e)) {
+            if (!isTransientAiFailure(e) && e !is UnknownException) {
                 throw e
             }
             Log.w(TAG, "Primary model hit transient error; falling back", e)
