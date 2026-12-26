@@ -1112,8 +1112,8 @@ class DanayarViewModel(
             itemTitle = "بازیابی خریدهای پیشین",
             itemType = "RESTORE",
             provider = PaymentProvider.CAFE_BAZAAR,
-            verificationState = PaymentVerificationState.RESTORE_CHECK_PENDING,
-            detailMessage = "درخواست بررسی رسیدهای خرید ثبت شد؛ اتصال به سرور تأیید خرید بازار/مایکت پس از انتشار بسته الزامی است."
+            verificationState = PaymentVerificationState.NOT_CONFIGURED,
+            detailMessage = "بازیابی خرید هنوز به SDK فروشگاه متصل نیست؛ هیچ درخواستی به بازار یا مایکت ارسال نشده است."
         )
     }
 
