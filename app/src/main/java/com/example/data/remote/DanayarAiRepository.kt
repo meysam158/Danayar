@@ -81,12 +81,13 @@ class DanayarAiRepository {
         )
 
     private val primaryModel by lazy {
-        // gemini-4-hydrogen requires ThinkingLevel.LOW or higher (never MINIMAL)
-        createModel(modelName = "gemini-4-hydrogen", level = ThinkingLevel.LOW)
+        // Fastest model first; the stronger one is the fallback.
+        createModel(modelName = "gemini-3.5-flash-lite", level = ThinkingLevel.MINIMAL)
     }
 
     private val fallbackModel by lazy {
-        createModel(modelName = "gemini-3.5-flash-lite", level = ThinkingLevel.MINIMAL)
+        // gemini-4-hydrogen requires ThinkingLevel.LOW or higher (never MINIMAL)
+        createModel(modelName = "gemini-4-hydrogen", level = ThinkingLevel.LOW)
     }
 
     private fun isTransientAiFailure(e: Exception): Boolean {

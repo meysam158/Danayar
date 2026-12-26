@@ -600,7 +600,7 @@ fun InteractiveExerciseScreen(
                     OutlinedButton(
                         onClick = {
                             val spoken = exercise.audioTranscriptFa ?: exercise.promptFa
-                            ttsEngine?.speak(spoken, TextToSpeech.QUEUE_FLUSH, null, "ex_tts")
+                            speakPersian(context, ttsEngine, spoken)
                         },
                         modifier = Modifier.fillMaxWidth()
                     ) {

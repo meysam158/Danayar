@@ -318,13 +318,10 @@ fun AiTutorScreen(
                             Row {
                                 IconButton(
                                     onClick = {
-                                        ttsEngine?.speak(msg.text, TextToSpeech.QUEUE_FLUSH, null, "ai_msg")
+                                        speakPersian(context, ttsEngine, msg.text)
                                     }
                                 ) {
                                     Icon(Icons.Rounded.VolumeUp, contentDescription = "خواندن صوتی پاسخ", tint = OceanBlue)
-                                }
-                                TextButton(onClick = onOpenExplanation) {
-                                    Text("تحلیل تفکیکی", style = MaterialTheme.typography.labelSmall)
                                 }
                             }
                         }
