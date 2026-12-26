@@ -98,7 +98,6 @@ fun VipPlansScreen(
     state: DanayarMainUiState,
     onBack: () -> Unit,
     onStartPayment: (itemId: String, itemTitle: String, itemType: String, provider: PaymentProvider) -> Unit,
-    onOpenFamilyPlan: () -> Unit,
     onOpenPackages: () -> Unit
 ) {
     val plans = remember { MonetizationCatalogDefaults.getRemoteConfigPlans() }
@@ -200,73 +199,10 @@ fun VipPlansScreen(
             }
 
             item {
-                Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.fillMaxWidth()) {
-                    OutlinedButton(onClick = onOpenFamilyPlan, modifier = Modifier.weight(1f)) {
-                        Text("طرح خانواده")
-                    }
-                    OutlinedButton(onClick = onOpenPackages, modifier = Modifier.weight(1f)) {
-                        Text("بسته‌های درسی")
-                    }
+                OutlinedButton(onClick = onOpenPackages, modifier = Modifier.fillMaxWidth()) {
+                    Text("مشاهده بسته‌های درسی")
                 }
             }
-        }
-    }
-}
-
-@Composable
-fun FamilyPlanScreen(
-    onBack: () -> Unit,
-    onStartPayment: (itemId: String, itemTitle: String, itemType: String, provider: PaymentProvider) -> Unit
-) {
-    Scaffold(
-        topBar = { DanayarTopBar(title = "اشتراک خانواده دانایار", onBack = onBack) }
-    ) { innerPadding ->
-        Column(
-            modifier = Modifier
-                .fillMaxSize()
-                .padding(innerPadding)
-                .verticalScroll(rememberScrollState())
-                .padding(20.dp),
-            verticalArrangement = Arrangement.spacedBy(16.dp)
-        ) {
-            DanayarLayeredCard(containerColor = DeepNavy, borderColor = AccentCyan) {
-                Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                    Icon(Icons.Rounded.FamilyRestroom, contentDescription = null, tint = SkyBlue, modifier = Modifier.size(44.dp))
-                    Column {
-                        Text("پوشش هم‌زمان تا ۴ فرزند (پایه ۷ تا ۱۲)", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.ExtraBold, color = Color.White)
-                        Text("همراه با پنل نظارت والدین و گزارش هفتگی اختصاصی", style = MaterialTheme.typography.bodySmall, color = IceBlue)
-                    }
-                }
-            }
-
-            DanayarLayeredCard {
-                Text("مزایای طرح خانواده", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
-                Spacer(modifier = Modifier.height(8.dp))
-                listOf(
-                    "سهمیه ۱۲۰ پرسش روزانه معلم هوشمند برای هر پروفایل",
-                    "دسترسی کامل به پنل والدین و قفل کنترل خرید",
-                    "صرفه‌جویی اقتصادی نسبت به خرید اشتراک‌های تکی",
-                    "محیط کاملاً ایمن و بدون تبلیغات برای همه فرزندان"
-                ).forEach {
-                    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp), modifier = Modifier.padding(vertical = 3.dp)) {
-                        Icon(Icons.Rounded.CheckCircle, contentDescription = null, tint = SuccessGreen, modifier = Modifier.size(16.dp))
-                        Text(it, style = MaterialTheme.typography.bodyMedium)
-                    }
-                }
-            }
-
-            GlossyPrimaryButton(
-                text = "ثبت درخواست اشتراک خانواده",
-                onClick = {
-                    onStartPayment(
-                        VipPlanId.FAMILY_VIP.firestoreValue,
-                        VipPlanId.FAMILY_VIP.titleFa,
-                        "FAMILY_PLAN",
-                        PaymentProvider.ZARINPAL
-                    )
-                },
-                testTag = "family_plan_buy_btn"
-            )
         }
     }
 }
@@ -386,11 +322,10 @@ fun PaymentResultScreen(
         ) {
             Icon(
                 imageVector = when (paymentState.verificationState) {
-                    PaymentVerificationState.BLOCKED_BY_PARENT -> Icons.Rounded.WarningAmber
                     else -> Icons.Rounded.Payment
                 },
                 contentDescription = null,
-                tint = if (paymentState.verificationState == PaymentVerificationState.BLOCKED_BY_PARENT) WarmOrange else OceanBlue,
+                tint = OceanBlue,
                 modifier = Modifier.size(60.dp)
             )
             Text(
@@ -492,7 +427,6 @@ fun ProfileScreen(
                     Triple("تنظیمات و تم (روشن / تیره)", Icons.Rounded.Settings, DanayarRoutes.SETTINGS),
                     Triple("اعلان‌ها و پیام‌های آموزشی", Icons.Rounded.Notifications, DanayarRoutes.NOTIFICATIONS),
                     Triple("مدیریت درس‌های آفلاین", Icons.Rounded.CloudDone, DanayarRoutes.OFFLINE_STATE),
-                    Triple("پنل والدین و قفل کنترل", Icons.Rounded.FamilyRestroom, DanayarRoutes.PARENT_DASHBOARD),
                     Triple("اشتراک VIP و بسته‌ها", Icons.Rounded.WorkspacePremium, DanayarRoutes.VIP_PLANS),
                     Triple("ممیزی منابع رسمی و وضعیت خطا", Icons.Rounded.Info, DanayarRoutes.EMPTY_ERROR_STATE)
                 )

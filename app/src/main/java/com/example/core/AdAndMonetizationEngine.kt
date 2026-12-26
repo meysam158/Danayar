@@ -49,7 +49,7 @@ enum class PaymentVerificationState(val titleFa: String) {
     NOT_STARTED("در انتظار اتصال به درگاه پرداخت"),
     AWAITING_GATEWAY_CONFIRMATION("در انتظار تأیید سمت سرور و درگاه"),
     RESTORE_CHECK_PENDING("درخواست بازیابی خرید ثبت شد؛ نیاز به اتصال سرور"),
-    BLOCKED_BY_PARENT("توسط کنترل والدین مسدود شده است")
+    NOT_CONFIGURED("پرداخت هنوز به فروشگاه متصل نشده است"),
 }
 
 enum class AdPlacement(val titleFa: String) {

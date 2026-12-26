@@ -60,7 +60,6 @@ import com.example.ui.screens.EmptyAndErrorStateScreen
 import com.example.ui.screens.ExamCenterScreen
 import com.example.ui.screens.ExamInterfaceScreen
 import com.example.ui.screens.ExamResultsScreen
-import com.example.ui.screens.FamilyPlanScreen
 import com.example.ui.screens.FlashcardsScreen
 import com.example.ui.screens.GoogleAuthScreen
 import com.example.ui.screens.GradeOverviewScreen
@@ -76,7 +75,6 @@ import com.example.ui.screens.MissionsScreen
 import com.example.ui.screens.NotificationsScreen
 import com.example.ui.screens.OfflineStateScreen
 import com.example.ui.screens.PackageStoreScreen
-import com.example.ui.screens.ParentDashboardScreen
 import com.example.ui.screens.PaymentResultScreen
 import com.example.ui.screens.PersonalizedPlanScreen
 import com.example.ui.screens.ProfileScreen
@@ -171,7 +169,6 @@ fun DanayarAppRoot() {
     val chatHistory by vm.aiChatHistory.collectAsStateWithLifecycle()
     val latestExamOutcome by vm.latestExamOutcome.collectAsStateWithLifecycle()
     val paymentState by vm.paymentState.collectAsStateWithLifecycle()
-    val parentUnlocked by vm.parentUnlocked.collectAsStateWithLifecycle()
 
     val isDark = when (settings.themeMode) {
         ThemeMode.SYSTEM -> isSystemInDarkTheme()
@@ -201,7 +198,6 @@ fun DanayarAppRoot() {
         val draftSubjects = remember { mutableStateListOf<String>() }
         var draftDailyMinutes by remember { mutableIntStateOf(uiState.profile.dailyGoalMinutes) }
         var draftStyle by remember { mutableStateOf(LearningStyle.fromRaw(uiState.profile.learningStyle)) }
-        var draftParentPin by remember { mutableStateOf(uiState.profile.parentPinEnabled) }
         var diagnosticCorrect by remember { mutableIntStateOf(2) }
         var diagnosticTotal by remember { mutableIntStateOf(3) }
 
@@ -355,14 +351,12 @@ fun DanayarAppRoot() {
                         initialSelectedIds = draftSubjects.toList(),
                         initialDailyMinutes = draftDailyMinutes,
                         initialStyle = draftStyle,
-                        initialParentPinEnabled = draftParentPin,
                         onBack = { navController.popBackStack() },
-                        onStartLearningDirectly = { chosen, minutes, style, parentPin ->
+                        onStartLearningDirectly = { chosen, minutes, style ->
                             draftSubjects.clear()
                             draftSubjects.addAll(chosen)
                             draftDailyMinutes = minutes
                             draftStyle = style
-                            draftParentPin = parentPin
                             vm.skipInitialDiagnostic(
                                 displayName = draftName,
                                 grade = draftGrade,
@@ -370,18 +364,16 @@ fun DanayarAppRoot() {
                                 selectedSubjects = chosen,
                                 dailyGoalMinutes = minutes,
                                 learningStyle = style,
-                                parentPinEnabled = parentPin
                             )
                             navController.navigate(DanayarRoutes.HOME_DASHBOARD) {
                                 popUpTo(navController.graph.findStartDestination().id) { inclusive = true }
                             }
                         },
-                        onContinueToDiagnostic = { chosen, minutes, style, parentPin ->
+                        onContinueToDiagnostic = { chosen, minutes, style ->
                             draftSubjects.clear()
                             draftSubjects.addAll(chosen)
                             draftDailyMinutes = minutes
                             draftStyle = style
-                            draftParentPin = parentPin
                             vm.saveOnboardingData(
                                 displayName = draftName,
                                 grade = draftGrade,
@@ -389,7 +381,6 @@ fun DanayarAppRoot() {
                                 selectedSubjects = chosen,
                                 dailyGoalMinutes = minutes,
                                 learningStyle = style,
-                                parentPinEnabled = parentPin,
                                 completed = false
                             )
                             vm.startDiagnosticSession(
@@ -425,7 +416,6 @@ fun DanayarAppRoot() {
                                     selectedSubjects = draftSubjects.toList(),
                                     dailyGoalMinutes = draftDailyMinutes,
                                     learningStyle = draftStyle,
-                                    parentPinEnabled = draftParentPin
                                 )
                                 navController.navigate(DanayarRoutes.HOME_DASHBOARD) {
                                     popUpTo(navController.graph.findStartDestination().id) { inclusive = true }
@@ -547,7 +537,6 @@ fun DanayarAppRoot() {
                                     selectedSubjects = draftSubjects.toList(),
                                     dailyGoalMinutes = draftDailyMinutes,
                                     learningStyle = draftStyle,
-                                    parentPinEnabled = draftParentPin,
                                     completed = true
                                 )
                             }
@@ -848,23 +837,6 @@ fun DanayarAppRoot() {
                     )
                 }
 
-                composable(DanayarRoutes.PARENT_DASHBOARD) {
-                    ParentDashboardScreen(
-                        state = uiState,
-                        parentUnlocked = parentUnlocked,
-                        onVerifyPin = { pin -> vm.verifyParentPin(pin) },
-                        onLockDashboard = { vm.lockParentDashboard() },
-                        onSaveControls = { limit, blocked, notify ->
-                            vm.updateParentControls(limit, blocked, notify)
-                        },
-                        onBack = { navController.popBackStack() },
-                        onOpenDiagnosticReport = { attemptId ->
-                            vm.selectDiagnosticReport(attemptId)
-                            navController.navigate(DanayarRoutes.DIAGNOSTIC_REPORT)
-                        }
-                    )
-                }
-
                 composable(DanayarRoutes.TEACHER_CLASSROOM) {
                     TeacherClassroomScreen(
                         state = uiState,
@@ -886,18 +858,7 @@ fun DanayarAppRoot() {
                             vm.startPaymentFlow(itemId, itemTitle, itemType, provider)
                             navController.navigate(DanayarRoutes.PAYMENT_RESULT)
                         },
-                        onOpenFamilyPlan = { navController.navigate(DanayarRoutes.FAMILY_PLAN) },
                         onOpenPackages = { navController.navigate(DanayarRoutes.PACKAGE_STORE) }
-                    )
-                }
-
-                composable(DanayarRoutes.FAMILY_PLAN) {
-                    FamilyPlanScreen(
-                        onBack = { navController.popBackStack() },
-                        onStartPayment = { itemId, itemTitle, itemType, provider ->
-                            vm.startPaymentFlow(itemId, itemTitle, itemType, provider)
-                            navController.navigate(DanayarRoutes.PAYMENT_RESULT)
-                        }
                     )
                 }
 

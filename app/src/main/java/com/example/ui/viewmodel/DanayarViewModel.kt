@@ -9,7 +9,6 @@ import android.util.Log
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.example.core.AdPlacement
-import com.example.core.ParentPinPolicy
 import com.example.core.PaymentProvider
 import com.example.core.PaymentVerificationState
 import com.example.core.RewardedUnlockType
@@ -89,8 +88,6 @@ class DanayarViewModel(
     private val _userNotice = MutableStateFlow<String?>(null)
     private val _claimedMissions = MutableStateFlow<Set<String>>(emptySet())
     private val _notifications = MutableStateFlow(defaultNotifications())
-    private val _parentUnlocked = MutableStateFlow(false)
-    val parentUnlocked: StateFlow<Boolean> = _parentUnlocked.asStateFlow()
 
     private val _aiUiState = MutableStateFlow<AiUiState>(AiUiState.Idle)
     val aiUiState: StateFlow<AiUiState> = _aiUiState.asStateFlow()
@@ -389,7 +386,6 @@ class DanayarViewModel(
         selectedSubjects: List<String>,
         dailyGoalMinutes: Int,
         learningStyle: LearningStyle,
-        parentPinEnabled: Boolean,
         completed: Boolean
     ) {
         viewModelScope.launch {
@@ -402,7 +398,6 @@ class DanayarViewModel(
                 selectedSubjects = selectedSubjects,
                 dailyGoalMinutes = dailyGoalMinutes.coerceIn(5, 300),
                 learningStyle = learningStyle.name,
-                parentPinEnabled = parentPinEnabled,
                 onboardingCompleted = completed
             )
             persistProfile(updated, isNew = isNew)
@@ -500,7 +495,6 @@ class DanayarViewModel(
         selectedSubjects: List<String>,
         dailyGoalMinutes: Int,
         learningStyle: LearningStyle,
-        parentPinEnabled: Boolean
     ) {
         viewModelScope.launch {
             prefs.setDiagnosticEntryStatus(DiagnosticEntryStatus.SKIPPED.name)
@@ -514,7 +508,6 @@ class DanayarViewModel(
                     selectedSubjects = selectedSubjects,
                     dailyGoalMinutes = dailyGoalMinutes.coerceIn(5, 300),
                     learningStyle = learningStyle.name,
-                    parentPinEnabled = parentPinEnabled,
                     onboardingCompleted = true
                 ),
                 isNew = isNew
@@ -1103,39 +1096,14 @@ class DanayarViewModel(
         itemType: String,
         provider: PaymentProvider
     ) {
-        val profile = uiState.value.profile
-        if (profile.parentSpendingBlocked) {
-            _paymentState.value = PaymentGatewayState(
-                itemId = itemId,
-                itemTitle = itemTitle,
-                itemType = itemType,
-                provider = provider,
-                verificationState = PaymentVerificationState.BLOCKED_BY_PARENT,
-                detailMessage = "خریدهای درون‌برنامه‌ای در تنظیمات کنترل والدین مسدود شده است."
-            )
-            return
-        }
-        viewModelScope.launch {
-            val recordId = UUID.randomUUID().toString()
-            dao.insertPurchaseRecord(
-                PurchaseRecordEntity(
-                    recordId = recordId,
-                    itemId = itemId,
-                    itemTitle = itemTitle,
-                    provider = provider.name,
-                    verificationState = PaymentVerificationState.AWAITING_GATEWAY_CONFIRMATION.name,
-                    createdAtMillis = System.currentTimeMillis()
-                )
-            )
-            _paymentState.value = PaymentGatewayState(
-                itemId = itemId,
-                itemTitle = itemTitle,
-                itemType = itemType,
-                provider = provider,
-                verificationState = PaymentVerificationState.AWAITING_GATEWAY_CONFIRMATION,
-                detailMessage = "درخواست پرداخت به ${provider.titleFa} آماده است. فعال‌سازی اشتراک تنها پس از دریافت تأییدیه معتبر از سرور و درگاه پرداخت انجام می‌شود (پرداخت شبیه‌سازی‌شده فعال نیست)."
-            )
-        }
+        _paymentState.value = PaymentGatewayState(
+            itemId = itemId,
+            itemTitle = itemTitle,
+            itemType = itemType,
+            provider = provider,
+            verificationState = PaymentVerificationState.NOT_CONFIGURED,
+            detailMessage = "پرداخت واقعی بازار و مایکت هنوز به شناسه محصول و کلید عمومی فروشگاه متصل نشده است. هیچ خرید یا اشتراکی ثبت یا فعال نشده است."
+        )
     }
 
     fun requestRestorePurchases() {
@@ -1147,46 +1115,6 @@ class DanayarViewModel(
             verificationState = PaymentVerificationState.RESTORE_CHECK_PENDING,
             detailMessage = "درخواست بررسی رسیدهای خرید ثبت شد؛ اتصال به سرور تأیید خرید بازار/مایکت پس از انتشار بسته الزامی است."
         )
-    }
-
-    fun verifyParentPin(enteredPin: String): Boolean {
-        val savedPin = uiState.value.settings.parentPinCode
-        if (savedPin.isBlank()) {
-            if (!ParentPinPolicy.isValid(enteredPin)) {
-                _parentUnlocked.value = false
-                return false
-            }
-            viewModelScope.launch { prefs.setParentPin(enteredPin) }
-            _parentUnlocked.value = true
-            return true
-        }
-
-        val ok = ParentPinPolicy.matches(savedPin, enteredPin)
-        _parentUnlocked.value = ok
-        return ok
-    }
-
-    fun lockParentDashboard() {
-        _parentUnlocked.value = false
-    }
-
-    fun updateParentControls(
-        dailyLimitMinutes: Int,
-        spendingBlocked: Boolean,
-        notificationsEnabled: Boolean
-    ) {
-        viewModelScope.launch {
-            prefs.setParentNotificationsEnabled(notificationsEnabled)
-            val profile = uiState.value.profile
-            persistProfile(
-                profile.copy(
-                    parentDailyLimitMinutes = dailyLimitMinutes.toLong().coerceIn(15L, 480L),
-                    parentSpendingBlocked = spendingBlocked
-                ),
-                isNew = false
-            )
-            _userNotice.value = "تنظیمات کنترل والدین ذخیره شد."
-        }
     }
 
     fun createTeacherClassroom(title: String, grade: Int, subjectId: String) {
