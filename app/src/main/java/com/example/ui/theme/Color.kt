@@ -2,30 +2,30 @@ package com.example.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-// Danayar Brand Palette
-val DeepNavy = Color(0xFF101C3A)
-val RoyalNavy = Color(0xFF172B52)
-val OceanBlue = Color(0xFF2878C7)
-val SkyBlue = Color(0xFF77C9F2)
-val IceBlue = Color(0xFFDDF4FF)
-val SoftWhite = Color(0xFFF7FBFF)
-val AccentCyan = Color(0xFF35C8E8)
-val SuccessGreen = Color(0xFF38B982)
-val WarmOrange = Color(0xFFFFA94D)
-val PrimaryText = Color(0xFF18243B)
+// Midnight AI: the single, dark-only brand palette.
+val DeepNavy = Color(0xFF101B2D)
+val RoyalNavy = Color(0xFF1D4ED8)
+val OceanBlue = Color(0xFF2563EB)
+val SkyBlue = Color(0xFF38BDF8)
+val IceBlue = Color(0xFFDBEAFE)
+val SoftWhite = Color(0xFFF8FAFC)
+val AccentCyan = Color(0xFF38BDF8)
+val SuccessGreen = Color(0xFF34D399)
+val WarmOrange = Color(0xFFFBBF24)
+val PrimaryText = Color(0xFF101B2D)
 
 // Semantic Surface & Text Tokens
-val SecondaryTextLight = Color(0xFF4A5B7C)
+val SecondaryTextLight = Color(0xFF30445F)
 val SurfaceCardLight = Color(0xFFFFFFFF)
-val SurfaceVariantLight = Color(0xFFEAF6FF)
-val OutlineLight = Color(0xFFC5DFF5)
+val SurfaceVariantLight = Color(0xFFE2ECF9)
+val OutlineLight = Color(0xFFBFD0E6)
 
-val DarkSurface = Color(0xFF142244)
-val DarkSurfaceVariant = Color(0xFF1D3160)
-val DarkOutline = Color(0xFF2E4982)
-val DarkOnSurface = Color(0xFFF0F6FF)
-val DarkSecondaryText = Color(0xFFB5CAE8)
+val DarkSurface = Color(0xFF17263C)
+val DarkSurfaceVariant = Color(0xFF20344F)
+val DarkOutline = Color(0xFF30445F)
+val DarkOnSurface = Color(0xFFF8FAFC)
+val DarkSecondaryText = Color(0xFFA9BAD0)
 
-val ErrorRedLight = Color(0xFFD93848)
-val ErrorRedDark = Color(0xFFFF6B7A)
-val GoldAccent = Color(0xFFFFC857)
+val ErrorRedLight = Color(0xFFF87171)
+val ErrorRedDark = Color(0xFFF87171)
+val GoldAccent = Color(0xFFFBBF24)

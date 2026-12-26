@@ -268,21 +268,21 @@ fun DiagnosticHubScreen(
             }
 
             item {
-                DanayarLayeredCard(containerColor = IceBlue, borderColor = OceanBlue) {
+                DanayarLayeredCard(containerColor = MaterialTheme.colorScheme.primaryContainer, borderColor = OceanBlue) {
                     Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                         Icon(Icons.Rounded.AutoAwesome, contentDescription = null, tint = OceanBlue)
                         Text(
                             text = "آزمون جامع تعیین سطح پایه ${PersianUtils.toPersianInt(selectedGrade)}",
                             style = MaterialTheme.typography.titleMedium,
                             fontWeight = FontWeight.Bold,
-                            color = DeepNavy
+                            color = MaterialTheme.colorScheme.onPrimaryContainer
                         )
                     }
                     Spacer(modifier = Modifier.height(4.dp))
                     Text(
                         text = "پوشش ${PersianUtils.toPersianInt(scopedSubjects.size)} کتاب درسی مرتبط با رشته ${AcademicTrack.fromId(selectedTrackId).titleFa} با دشواری تطبیقی.",
                         style = MaterialTheme.typography.bodySmall,
-                        color = RoyalNavy
+                        color = MaterialTheme.colorScheme.onPrimaryContainer
                     )
                     Spacer(modifier = Modifier.height(10.dp))
                     GlossyPrimaryButton(
@@ -598,7 +598,7 @@ fun AdaptiveDiagnosticScreen(
                 actions = {
                     Surface(
                         shape = RoundedCornerShape(50),
-                        color = IceBlue,
+                        color = MaterialTheme.colorScheme.primaryContainer,
                         modifier = Modifier.padding(end = 4.dp)
                     ) {
                         Row(
@@ -611,7 +611,7 @@ fun AdaptiveDiagnosticScreen(
                                 text = PersianUtils.formatDurationMinutesSeconds(elapsedSeconds),
                                 style = MaterialTheme.typography.labelLarge,
                                 fontWeight = FontWeight.Bold,
-                                color = OceanBlue
+                                color = MaterialTheme.colorScheme.primary
                             )
                         }
                     }
@@ -656,7 +656,7 @@ fun AdaptiveDiagnosticScreen(
                         shape = RoundedCornerShape(10.dp),
                         color = when {
                             active -> OceanBlue
-                            isAnswered -> IceBlue
+                            isAnswered -> MaterialTheme.colorScheme.primaryContainer
                             else -> MaterialTheme.colorScheme.surfaceVariant
                         },
                         border = BorderStroke(
@@ -684,7 +684,7 @@ fun AdaptiveDiagnosticScreen(
                     text = "سؤال ${PersianUtils.toPersianInt(safeIndex + 1)} از ${PersianUtils.toPersianInt(totalTarget)}",
                     style = MaterialTheme.typography.titleSmall,
                     fontWeight = FontWeight.ExtraBold,
-                    color = OceanBlue
+                    color = MaterialTheme.colorScheme.primary
                 )
                 Text(
                     text = "${currentQuestion.subjectTitleFa} • $diffLabel",
@@ -720,7 +720,7 @@ fun AdaptiveDiagnosticScreen(
                 Text(
                     text = "${currentQuestion.chapterTitleFa} — ${currentQuestion.topicFa}",
                     style = MaterialTheme.typography.labelMedium,
-                    color = OceanBlue,
+                    color = MaterialTheme.colorScheme.primary,
                     fontWeight = FontWeight.Bold
                 )
                 Spacer(modifier = Modifier.height(6.dp))
@@ -744,7 +744,7 @@ fun AdaptiveDiagnosticScreen(
                             Text(
                                 text = currentQuestion.diagramDescription,
                                 style = MaterialTheme.typography.labelSmall,
-                                color = OceanBlue,
+                                color = MaterialTheme.colorScheme.primary,
                                 fontWeight = FontWeight.Bold
                             )
                         }
@@ -765,7 +765,7 @@ fun AdaptiveDiagnosticScreen(
                                 .clickable { selectedOption = opt }
                                 .testTag("diag_opt_$opt"),
                             shape = RoundedCornerShape(16.dp),
-                            color = if (isSelected) IceBlue else MaterialTheme.colorScheme.surface,
+                            color = if (isSelected) MaterialTheme.colorScheme.primaryContainer else MaterialTheme.colorScheme.surface,
                             border = BorderStroke(
                                 if (isSelected) 2.dp else 1.dp,
                                 if (isSelected) OceanBlue else MaterialTheme.colorScheme.outline
@@ -790,7 +790,7 @@ fun AdaptiveDiagnosticScreen(
                                     .clickable { selectedOption = opt }
                                     .testTag("diag_opt_$opt"),
                                 shape = RoundedCornerShape(16.dp),
-                                color = if (isSelected) IceBlue else MaterialTheme.colorScheme.surface,
+                                color = if (isSelected) MaterialTheme.colorScheme.primaryContainer else MaterialTheme.colorScheme.surface,
                                 border = BorderStroke(
                                     if (isSelected) 2.dp else 1.dp,
                                     if (isSelected) OceanBlue else MaterialTheme.colorScheme.outline
@@ -931,13 +931,13 @@ fun AdaptiveDiagnosticScreen(
                                         .fillMaxWidth()
                                         .clickable { activeLeftMatch = pair.left },
                                     shape = RoundedCornerShape(12.dp),
-                                    color = if (isActive) IceBlue else MaterialTheme.colorScheme.surface,
+                                    color = if (isActive) MaterialTheme.colorScheme.primaryContainer else MaterialTheme.colorScheme.surface,
                                     border = BorderStroke(1.5.dp, if (isActive) OceanBlue else MaterialTheme.colorScheme.outline)
                                 ) {
                                     Column(modifier = Modifier.padding(10.dp)) {
                                         Text(pair.left, fontWeight = FontWeight.Bold)
                                         if (matchedRight != null) {
-                                            Text("← $matchedRight", style = MaterialTheme.typography.labelSmall, color = OceanBlue)
+                                            Text("← $matchedRight", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.primary)
                                         }
                                     }
                                 }
@@ -1127,7 +1127,7 @@ fun DiagnosticReportScreen(
                         MetricBox(
                             value = PersianUtils.toPersianInt(report.unansweredCount),
                             label = "بی‌پاسخ",
-                            color = OceanBlue
+                            color = MaterialTheme.colorScheme.primary
                         )
                     }
                     Spacer(modifier = Modifier.height(10.dp))
@@ -1142,12 +1142,12 @@ fun DiagnosticReportScreen(
             state.diagnostic.comparisonSummary?.let { cmp ->
                 if (cmp.latestAttemptId == report.attemptId) {
                     item {
-                        DanayarLayeredCard(containerColor = IceBlue, borderColor = OceanBlue) {
+                        DanayarLayeredCard(containerColor = MaterialTheme.colorScheme.primaryContainer, borderColor = OceanBlue) {
                             Text(
                                 text = "مقایسه با آزمون قبلی",
                                 style = MaterialTheme.typography.titleMedium,
                                 fontWeight = FontWeight.Bold,
-                                color = DeepNavy
+                                color = MaterialTheme.colorScheme.onPrimaryContainer
                             )
                             Spacer(modifier = Modifier.height(4.dp))
                             val sign = if (cmp.scoreDelta >= 0) "+" else ""
@@ -1158,7 +1158,7 @@ fun DiagnosticReportScreen(
                                 color = if (cmp.scoreDelta >= 0) SuccessGreen else WarmOrange
                             )
                             if (cmp.improvedTopics.isNotEmpty()) {
-                                Text("پیشرفت در: ${cmp.improvedTopics.joinToString("، ")}", style = MaterialTheme.typography.bodySmall, color = RoyalNavy)
+                                Text("پیشرفت در: ${cmp.improvedTopics.joinToString("، ")}", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onPrimaryContainer)
                             }
                         }
                     }
@@ -1212,7 +1212,7 @@ fun DiagnosticReportScreen(
                                         text = "${PersianUtils.toPersianInt(c.correct)} از ${PersianUtils.toPersianInt(c.total)} (${PersianUtils.toPersianPercent(c.scorePercent)})",
                                         style = MaterialTheme.typography.labelSmall,
                                         fontWeight = FontWeight.Bold,
-                                        color = OceanBlue
+                                        color = MaterialTheme.colorScheme.primary
                                     )
                                 }
                             }
@@ -1246,7 +1246,7 @@ fun DiagnosticReportScreen(
                                 Text(
                                     text = PersianUtils.toPersianPercent(ch.scorePercent),
                                     fontWeight = FontWeight.ExtraBold,
-                                    color = OceanBlue
+                                    color = MaterialTheme.colorScheme.primary
                                 )
                             }
                         }
@@ -1280,7 +1280,7 @@ fun DiagnosticReportScreen(
                         Spacer(modifier = Modifier.height(6.dp))
                     }
                     if (report.missingPrerequisites.isNotEmpty()) {
-                        Text("پیش‌نیازهای پیشنهادی برای مرور:", fontWeight = FontWeight.Bold, color = OceanBlue, style = MaterialTheme.typography.labelLarge)
+                        Text("پیش‌نیازهای پیشنهادی برای مرور:", fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.primary, style = MaterialTheme.typography.labelLarge)
                         report.missingPrerequisites.forEach {
                             Text("• $it", style = MaterialTheme.typography.bodySmall)
                         }
@@ -1312,7 +1312,7 @@ fun DiagnosticReportScreen(
                                 Text(
                                     text = "${rec.subjectTitleFa} • ${rec.chapterTitleFa}",
                                     style = MaterialTheme.typography.labelSmall,
-                                    color = OceanBlue
+                                    color = MaterialTheme.colorScheme.primary
                                 )
                             }
                         }

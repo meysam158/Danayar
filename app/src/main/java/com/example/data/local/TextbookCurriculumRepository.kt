@@ -45,6 +45,7 @@ class TextbookCurriculumRepository(
     }
     private val flashcards: List<Flashcard> by lazy { flashcardsAndExams.first }
     private val examDefinitions: List<ExamDefinition> by lazy { flashcardsAndExams.second }
+    private val MIN_EXAM_QUESTIONS = 15
     private val dynamicPracticeExams = ConcurrentHashMap<String, ExamDefinition>()
 
     suspend fun warmUpAll() = withContext(Dispatchers.IO) {
@@ -91,8 +92,35 @@ class TextbookCurriculumRepository(
             ?: return emptyList<Flashcard>() to emptyList()
         val parsed = adapter.fromJson(json) ?: return emptyList<Flashcard>() to emptyList()
         val cards = parsed.flashcards.map { it.toDomain() }
-        val exams = parsed.exams.map { it.toDomain(exerciseById) }.filter { it.questions.isNotEmpty() }
+        val exams = parsed.exams.map { it.toDomain(exerciseById) }
+            .filter { it.questions.isNotEmpty() }
+            .map { fillExam(it) }
         return cards to exams
+    }
+
+    /** Tops up short exams to 15 questions from the same subject, keeping the authored ones first. */
+    private fun fillExam(exam: ExamDefinition): ExamDefinition {
+        if (exam.questions.size >= MIN_EXAM_QUESTIONS) return exam
+        val subject = subjects.firstOrNull { it.id == exam.subjectId } ?: return exam
+        val usedIds = exam.questions.map { it.id }.toSet()
+        // Math 7 chapter exams draw only from their own chapter.
+        val chapters = if (exam.examType == ExamType.CHAPTER && subject.id == "math_7") {
+            subject.chapters.filter { c -> c.lessons.any { l -> l.exercises.any { it.id in usedIds } } }
+        } else {
+            subject.chapters
+        }
+        val extra = chapters
+            .flatMap { it.lessons }
+            .flatMap { it.exercises }
+            .distinctBy { it.id }
+            .filterNot { it.id in usedIds }
+            .shuffled(Random(exam.id.hashCode()))
+            .take(MIN_EXAM_QUESTIONS - exam.questions.size)
+        val questions = exam.questions + extra
+        return exam.copy(
+            questions = questions,
+            durationMinutes = maxOf(exam.durationMinutes, questions.size * 2)
+        )
     }
 
     fun getAllSubjects(): List<Subject> = subjects

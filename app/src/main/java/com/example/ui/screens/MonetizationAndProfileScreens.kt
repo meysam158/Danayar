@@ -185,7 +185,7 @@ fun VipPlansScreen(
                         text = plan.priceToman?.let { "${PersianUtils.toPersianLong(it)} تومان" }
                             ?: "تعرفه این طرح به‌صورت پویا از پنل مدیریت سرور تنظیم می‌شود",
                         style = MaterialTheme.typography.labelMedium,
-                        color = OceanBlue,
+                        color = MaterialTheme.colorScheme.primary,
                         fontWeight = FontWeight.Bold
                     )
                     Spacer(modifier = Modifier.height(10.dp))
@@ -234,7 +234,7 @@ fun FamilyPlanScreen(
                     Icon(Icons.Rounded.FamilyRestroom, contentDescription = null, tint = SkyBlue, modifier = Modifier.size(44.dp))
                     Column {
                         Text("پوشش هم‌زمان تا ۴ فرزند (پایه ۷ تا ۱۲)", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.ExtraBold, color = Color.White)
-                        Text("همراه با پنل نظارت والدین و گزارش هفتگی اختصاصی", style = MaterialTheme.typography.bodySmall, color = IceBlue)
+                        Text("همراه با گزارش هفتگی اختصاصی", style = MaterialTheme.typography.bodySmall, color = IceBlue)
                     }
                 }
             }
@@ -244,7 +244,7 @@ fun FamilyPlanScreen(
                 Spacer(modifier = Modifier.height(8.dp))
                 listOf(
                     "سهمیه ۱۲۰ پرسش روزانه معلم هوشمند برای هر پروفایل",
-                    "دسترسی کامل به پنل والدین و قفل کنترل خرید",
+                    "گزارش پیشرفت تحصیلی",
                     "صرفه‌جویی اقتصادی نسبت به خرید اشتراک‌های تکی",
                     "محیط کاملاً ایمن و بدون تبلیغات برای همه فرزندان"
                 ).forEach {
@@ -304,7 +304,7 @@ fun PackageStoreScreen(
                             Text(
                                 text = pkg.category,
                                 style = MaterialTheme.typography.labelSmall,
-                                color = OceanBlue,
+                                color = MaterialTheme.colorScheme.primary,
                                 fontWeight = FontWeight.Bold,
                                 modifier = Modifier.padding(horizontal = 10.dp, vertical = 4.dp)
                             )
@@ -323,7 +323,7 @@ fun PackageStoreScreen(
                     Text(
                         text = "${PersianUtils.toPersianInt(pkg.includedChaptersCount)} فصل • ${PersianUtils.toPersianInt(pkg.includedExamsCount)} آزمون • اعتبار ${PersianUtils.toPersianInt(pkg.validityDays)} روز",
                         style = MaterialTheme.typography.labelSmall,
-                        color = OceanBlue
+                        color = MaterialTheme.colorScheme.primary
                     )
                     Spacer(modifier = Modifier.height(10.dp))
                     GlossyPrimaryButton(
@@ -410,7 +410,7 @@ fun PaymentResultScreen(
                 Text(
                     text = "درگاه انتخابی: ${paymentState.provider.titleFa}",
                     style = MaterialTheme.typography.labelMedium,
-                    color = OceanBlue
+                    color = MaterialTheme.colorScheme.primary
                 )
                 Spacer(modifier = Modifier.height(8.dp))
                 Text(
@@ -492,7 +492,6 @@ fun ProfileScreen(
                     Triple("تنظیمات و تم (روشن / تیره)", Icons.Rounded.Settings, DanayarRoutes.SETTINGS),
                     Triple("اعلان‌ها و پیام‌های آموزشی", Icons.Rounded.Notifications, DanayarRoutes.NOTIFICATIONS),
                     Triple("مدیریت درس‌های آفلاین", Icons.Rounded.CloudDone, DanayarRoutes.OFFLINE_STATE),
-                    Triple("پنل والدین و قفل کنترل", Icons.Rounded.FamilyRestroom, DanayarRoutes.PARENT_DASHBOARD),
                     Triple("اشتراک VIP و بسته‌ها", Icons.Rounded.WorkspacePremium, DanayarRoutes.VIP_PLANS),
                     Triple("ممیزی منابع رسمی و وضعیت خطا", Icons.Rounded.Info, DanayarRoutes.EMPTY_ERROR_STATE)
                 )
@@ -558,9 +557,7 @@ fun SettingsScreen(
                 Text("حالت نمایش و رنگ‌بندی", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
                 Spacer(modifier = Modifier.height(6.dp))
                 listOf(
-                    ThemeMode.SYSTEM to "هماهنگ با سیستم",
-                    ThemeMode.LIGHT to "حالت روشن (سفید و آبی اقیانوسی)",
-                    ThemeMode.DARK to "حالت تیره (سرمه‌ای عمیق دانایار)"
+                    ThemeMode.DARK to "حالت تیره (Midnight AI)"
                 ).forEach { (mode, label) ->
                     Row(
                         modifier = Modifier
@@ -568,7 +565,7 @@ fun SettingsScreen(
                             .clickable { onSetThemeMode(mode) },
                         verticalAlignment = Alignment.CenterVertically
                     ) {
-                        RadioButton(selected = state.settings.themeMode == mode, onClick = { onSetThemeMode(mode) })
+                        RadioButton(selected = true, onClick = { onSetThemeMode(mode) })
                         Text(label)
                     }
                 }
@@ -633,11 +630,11 @@ fun NotificationsScreen(
         ) {
             items(state.notifications) { item ->
                 DanayarLayeredCard(
-                    containerColor = if (item.unread) IceBlue else MaterialTheme.colorScheme.surface,
+                    containerColor = if (item.unread) MaterialTheme.colorScheme.primaryContainer else MaterialTheme.colorScheme.surface,
                     borderColor = if (item.unread) OceanBlue else MaterialTheme.colorScheme.outline.copy(alpha = 0.4f)
                 ) {
                     Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
-                        Text(item.category, style = MaterialTheme.typography.labelSmall, color = OceanBlue, fontWeight = FontWeight.Bold)
+                        Text(item.category, style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.primary, fontWeight = FontWeight.Bold)
                         Text(item.timeLabelFa, style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                     }
                     Spacer(modifier = Modifier.height(4.dp))
@@ -788,7 +785,7 @@ fun EmptyAndErrorStateScreen(
                         Text(src.title, fontWeight = FontWeight.Bold)
                         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(4.dp)) {
                             Icon(Icons.Rounded.Verified, contentDescription = null, tint = OceanBlue, modifier = Modifier.size(16.dp))
-                            Text(PersianUtils.toPersianPercent(src.pageCoveragePercent), color = OceanBlue, fontWeight = FontWeight.Bold)
+                            Text(PersianUtils.toPersianPercent(src.pageCoveragePercent), color = MaterialTheme.colorScheme.primary, fontWeight = FontWeight.Bold)
                         }
                     }
                     Text(

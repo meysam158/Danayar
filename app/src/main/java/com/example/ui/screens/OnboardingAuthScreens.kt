@@ -76,7 +76,6 @@ fun SplashScreen(
     onNavigateWelcome: () -> Unit
 ) {
     val context = LocalContext.current
-    val credentialManager = remember(context) { runCatching { CredentialManager.create(context) }.getOrNull() }
     var hasNavigated by remember { mutableStateOf(false) }
 
     fun navigateHomeOnce() {
@@ -98,15 +97,8 @@ fun SplashScreen(
         delay(650)
         if (isAlreadySignedIn || isGuestMode) {
             navigateHomeOnce()
-        } else if (credentialManager == null) {
-            navigateWelcomeOnce()
         } else {
-            attemptAutoSignIn(
-                context = context,
-                credentialManager = credentialManager,
-                onAuthSuccess = ::navigateHomeOnce,
-                onUnauthenticated = ::navigateWelcomeOnce
-            )
+            navigateWelcomeOnce()
         }
     }
 
@@ -236,7 +228,7 @@ fun WelcomeScreen(
             }
 
             GlossyPrimaryButton(
-                text = "شروع و ثبت‌نام با حساب گوگل",
+                text = "شروع و ساخت حساب",
                 onClick = onGoRegister,
                 testTag = "welcome_register_button"
             )
@@ -283,11 +275,6 @@ fun GoogleAuthScreen(
     onAuthSuccess: () -> Unit,
     onSwitchToGuest: () -> Unit
 ) {
-    val context = LocalContext.current
-    val scope = rememberCoroutineScope()
-    val credentialManager = remember(context) { CredentialManager.create(context) }
-    var isLoading by remember { mutableStateOf(false) }
-    var errorMessage by remember { mutableStateOf<String?>(null) }
 
     Scaffold(
         topBar = {
@@ -301,6 +288,7 @@ fun GoogleAuthScreen(
             modifier = Modifier
                 .fillMaxSize()
                 .padding(innerPadding)
+                .verticalScroll(rememberScrollState())
                 .padding(20.dp),
             verticalArrangement = Arrangement.spacedBy(18.dp),
             horizontalAlignment = Alignment.CenterHorizontally
@@ -313,73 +301,14 @@ fun GoogleAuthScreen(
                 textAlign = TextAlign.Center
             )
             Text(
-                text = "برای همگام‌سازی پیشرفت تحصیلی، نتایج آزمون‌ها، اتصال به پنل والدین و کلاس معلم، با حساب گوگل وارد شوید.",
+                text = "برای همگام‌سازی پیشرفت تحصیلی، نتایج آزمون‌ها، اتصال به پنل والدین و کلاس معلم، با نام کاربری و رمز عبور وارد شوید.",
                 style = MaterialTheme.typography.bodyMedium,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                 textAlign = TextAlign.Center
             )
 
             DanayarLayeredCard {
-                Button(
-                    onClick = {
-                        errorMessage = null
-                        isLoading = true
-                        onGoogleSignInClicked(
-                            context = context,
-                            credentialManager = credentialManager,
-                            onAuthSuccess = {
-                                isLoading = false
-                                onAuthSuccess()
-                            },
-                            onAuthError = { msg ->
-                                isLoading = false
-                                errorMessage = msg
-                            },
-                            scope = scope,
-                            onAuthCancelled = {
-                                isLoading = false
-                            }
-                        )
-                    },
-                    enabled = !isLoading,
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .height(54.dp)
-                        .testTag("google_sign_in_button"),
-                    shape = RoundedCornerShape(16.dp),
-                    colors = ButtonDefaults.buttonColors(containerColor = OceanBlue)
-                ) {
-                    if (isLoading) {
-                        CircularProgressIndicator(
-                            color = Color.White,
-                            modifier = Modifier.size(22.dp),
-                            strokeWidth = 2.dp
-                        )
-                    } else {
-                        Icon(Icons.Rounded.AccountCircle, contentDescription = null)
-                        Spacer(modifier = Modifier.size(8.dp))
-                        Text(
-                            text = "ورود با حساب گوگل",
-                            style = MaterialTheme.typography.titleMedium,
-                            fontWeight = FontWeight.Bold
-                        )
-                    }
-                }
-
-                if (!errorMessage.isNullOrBlank()) {
-                    Spacer(modifier = Modifier.height(10.dp))
-                    Surface(
-                        color = MaterialTheme.colorScheme.error.copy(alpha = 0.12f),
-                        shape = RoundedCornerShape(12.dp)
-                    ) {
-                        Text(
-                            text = errorMessage!!,
-                            style = MaterialTheme.typography.bodySmall,
-                            color = MaterialTheme.colorScheme.error,
-                            modifier = Modifier.padding(12.dp)
-                        )
-                    }
-                }
+                PasswordAuthForm(isRegistration, onAuthSuccess)
             }
 
             TextButton(

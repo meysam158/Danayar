@@ -177,13 +177,13 @@ fun ChapterDetailScreen(
                             chapter.topicsList.forEach { topic ->
                                 Surface(
                                     shape = RoundedCornerShape(14.dp),
-                                    color = IceBlue,
+                                    color = MaterialTheme.colorScheme.primaryContainer,
                                     border = BorderStroke(1.dp, OceanBlue.copy(alpha = 0.3f))
                                 ) {
                                     PersianProseWithMath(
                                         text = topic,
                                         style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.Bold),
-                                        color = DeepNavy,
+                                        color = MaterialTheme.colorScheme.onPrimaryContainer,
                                         modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp)
                                     )
                                 }
@@ -221,7 +221,7 @@ fun ChapterDetailScreen(
                                         text = def.term,
                                         style = MaterialTheme.typography.titleSmall,
                                         fontWeight = FontWeight.ExtraBold,
-                                        color = OceanBlue
+                                        color = MaterialTheme.colorScheme.primary
                                     )
                                     Spacer(modifier = Modifier.height(2.dp))
                                     PersianProseWithMath(
@@ -285,12 +285,12 @@ fun ChapterDetailScreen(
 
             if (chapter.keyPoints.isNotEmpty()) {
                 item {
-                    DanayarLayeredCard(containerColor = IceBlue, borderColor = SkyBlue) {
+                    DanayarLayeredCard(containerColor = MaterialTheme.colorScheme.primaryContainer, borderColor = SkyBlue) {
                         Text(
                             text = "نکات طلایی جمع‌بندی فصل",
                             style = MaterialTheme.typography.titleSmall,
                             fontWeight = FontWeight.Bold,
-                            color = DeepNavy
+                            color = MaterialTheme.colorScheme.onPrimaryContainer
                         )
                         Spacer(modifier = Modifier.height(6.dp))
                         chapter.keyPoints.forEach { pt ->
@@ -300,7 +300,7 @@ fun ChapterDetailScreen(
                                 modifier = Modifier.padding(vertical = 3.dp)
                             ) {
                                 Icon(Icons.Rounded.CheckCircle, contentDescription = null, tint = SuccessGreen, modifier = Modifier.size(16.dp))
-                                PersianProseWithMath(text = pt, style = MaterialTheme.typography.bodySmall, color = RoyalNavy)
+                                PersianProseWithMath(text = pt, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onPrimaryContainer)
                             }
                         }
                     }
@@ -555,7 +555,7 @@ fun CoverageDashboardScreen(
                             Icon(Icons.Rounded.Verified, contentDescription = null, tint = OceanBlue, modifier = Modifier.size(16.dp))
                             Text(
                                 text = PersianUtils.toPersianPercent(src.pageCoveragePercent),
-                                color = OceanBlue,
+                                color = MaterialTheme.colorScheme.primary,
                                 fontWeight = FontWeight.ExtraBold
                             )
                         }
@@ -592,7 +592,7 @@ private fun CoverageMetricTile(
             text = value,
             style = MaterialTheme.typography.titleMedium,
             fontWeight = FontWeight.ExtraBold,
-            color = OceanBlue
+            color = MaterialTheme.colorScheme.primary
         )
         Spacer(modifier = Modifier.height(2.dp))
         Text(

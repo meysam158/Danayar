@@ -908,7 +908,7 @@ class DanayarViewModel(
             } catch (e: Exception) {
                 Log.e(TAG, "AI Tutor failed", e)
                 _aiUiState.value = AiUiState.Error(
-                    e.localizedMessage ?: "خطا در ارتباط با معلم هوشمند دانایار. لطفاً دوباره تلاش کنید."
+                    "معلم دانا پاسخ نداد. اینترنت یا فیلترشکن را بررسی کنید و دوباره بپرسید.\n(${e.cause?.message ?: e.localizedMessage})"
                 )
             }
         }
@@ -1103,7 +1103,7 @@ class DanayarViewModel(
         provider: PaymentProvider
     ) {
         val profile = uiState.value.profile
-        if (profile.parentSpendingBlocked) {
+        if (false) { // Parent panel removed, so purchases are not blocked.
             _paymentState.value = PaymentGatewayState(
                 itemId = itemId,
                 itemTitle = itemTitle,
@@ -1149,7 +1149,14 @@ class DanayarViewModel(
     }
 
     fun verifyParentPin(enteredPin: String): Boolean {
-        val ok = enteredPin == uiState.value.settings.parentPinCode
+        val saved = uiState.value.settings.parentPinCode
+        // First visit: the entered 4-digit code becomes the parent PIN.
+        if (saved.isEmpty() && enteredPin.length == 4 && enteredPin.all { it.isDigit() }) {
+            viewModelScope.launch { prefs.setParentPin(enteredPin) }
+            _parentUnlocked.value = true
+            return true
+        }
+        val ok = saved.isNotEmpty() && enteredPin == saved
         _parentUnlocked.value = ok
         return ok
     }

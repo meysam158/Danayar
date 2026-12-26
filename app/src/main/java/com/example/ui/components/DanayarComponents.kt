@@ -1,5 +1,7 @@
 package com.example.ui.components
 
+import com.example.core.MathText
+
 import androidx.compose.animation.core.RepeatMode
 import androidx.compose.animation.core.Spring
 import androidx.compose.animation.core.animateFloat
@@ -181,7 +183,7 @@ fun GlossyPrimaryButton(
     modifier: Modifier = Modifier,
     testTag: String = "",
     enabled: Boolean = true,
-    accentGradient: List<Color> = listOf(OceanBlue, RoyalNavy)
+    accentGradient: List<Color> = listOf(OceanBlue, OceanBlue)
 ) {
     val tagMod = if (testTag.isNotBlank()) modifier.testTag(testTag) else modifier
     Button(
@@ -189,8 +191,10 @@ fun GlossyPrimaryButton(
         enabled = enabled,
         modifier = tagMod
             .fillMaxWidth()
-            .height(54.dp)
-            .shadow(if (enabled) 8.dp else 0.dp, RoundedCornerShape(16.dp), spotColor = OceanBlue),
+            .height(58.dp)
+            // Solid ledge under the button, Duolingo style.
+            .background(if (enabled) RoyalNavy else Color.Transparent, RoundedCornerShape(16.dp))
+            .padding(bottom = 5.dp),
         shape = RoundedCornerShape(16.dp),
         colors = ButtonDefaults.buttonColors(
             containerColor = Color.Transparent,
@@ -274,7 +278,7 @@ fun PersianProseWithMath(
     style: androidx.compose.ui.text.TextStyle = MaterialTheme.typography.bodyLarge
 ) {
     Text(
-        text = PersianUtils.formatMixedPersianMath(text),
+        text = PersianUtils.formatMixedPersianMath(MathText.readable(text)),
         modifier = modifier,
         color = color,
         style = style

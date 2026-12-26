@@ -230,18 +230,18 @@ fun AiTutorScreen(
         ) {
             if (chatHistory.isEmpty() && aiUiState is AiUiState.Idle) {
                 item {
-                    DanayarLayeredCard(containerColor = IceBlue, borderColor = SkyBlue) {
+                    DanayarLayeredCard(containerColor = MaterialTheme.colorScheme.primaryContainer, borderColor = SkyBlue) {
                         Text(
                             text = "سلام! من دانا هستم؛ هر بخش از کتاب درسی را که متوجه نشدی بپرس تا گام‌به‌گام توضیح دهم.",
                             style = MaterialTheme.typography.titleSmall,
                             fontWeight = FontWeight.Bold,
-                            color = DeepNavy
+                            color = MaterialTheme.colorScheme.onPrimaryContainer
                         )
                         Spacer(modifier = Modifier.height(8.dp))
                         Text(
                             text = "پیشنهادهای سریع:",
                             style = MaterialTheme.typography.labelMedium,
-                            color = RoyalNavy,
+                            color = MaterialTheme.colorScheme.onPrimaryContainer,
                             fontWeight = FontWeight.Bold
                         )
                         Spacer(modifier = Modifier.height(6.dp))
@@ -266,7 +266,7 @@ fun AiTutorScreen(
                                     text = prompt,
                                     style = MaterialTheme.typography.bodySmall,
                                     fontWeight = FontWeight.Bold,
-                                    color = OceanBlue,
+                                    color = MaterialTheme.colorScheme.primary,
                                     modifier = Modifier.padding(10.dp)
                                 )
                             }
@@ -318,13 +318,10 @@ fun AiTutorScreen(
                             Row {
                                 IconButton(
                                     onClick = {
-                                        ttsEngine?.speak(msg.text, TextToSpeech.QUEUE_FLUSH, null, "ai_msg")
+                                        speakPersian(context, ttsEngine, msg.text)
                                     }
                                 ) {
                                     Icon(Icons.Rounded.VolumeUp, contentDescription = "خواندن صوتی پاسخ", tint = OceanBlue)
-                                }
-                                TextButton(onClick = onOpenExplanation) {
-                                    Text("تحلیل تفکیکی", style = MaterialTheme.typography.labelSmall)
                                 }
                             }
                         }
@@ -352,7 +349,7 @@ fun AiTutorScreen(
 
             if (aiUiState is AiUiState.Loading) {
                 item {
-                    DanayarLayeredCard(containerColor = IceBlue) {
+                    DanayarLayeredCard(containerColor = MaterialTheme.colorScheme.primaryContainer) {
                         Row(
                             verticalAlignment = Alignment.CenterVertically,
                             horizontalArrangement = Arrangement.spacedBy(10.dp)
@@ -364,11 +361,11 @@ fun AiTutorScreen(
                 }
             } else if (aiUiState is AiUiState.Streaming) {
                 item {
-                    DanayarLayeredCard(containerColor = IceBlue) {
+                    DanayarLayeredCard(containerColor = MaterialTheme.colorScheme.primaryContainer) {
                         Text(
                             text = "در حال نگارش پاسخ...",
                             style = MaterialTheme.typography.labelSmall,
-                            color = OceanBlue,
+                            color = MaterialTheme.colorScheme.primary,
                             fontWeight = FontWeight.Bold
                         )
                         Spacer(modifier = Modifier.height(4.dp))
@@ -576,7 +573,7 @@ fun CameraSolverScreen(
                 .padding(16.dp),
             verticalArrangement = Arrangement.spacedBy(14.dp)
         ) {
-            DanayarLayeredCard(containerColor = IceBlue, borderColor = SkyBlue) {
+            DanayarLayeredCard(containerColor = MaterialTheme.colorScheme.primaryContainer, borderColor = SkyBlue) {
                 Row(
                     verticalAlignment = Alignment.CenterVertically,
                     horizontalArrangement = Arrangement.spacedBy(10.dp)
@@ -587,12 +584,12 @@ fun CameraSolverScreen(
                             text = "عکس سؤال را بفرست، گام‌به‌گام یاد بگیر!",
                             style = MaterialTheme.typography.titleMedium,
                             fontWeight = FontWeight.Bold,
-                            color = DeepNavy
+                            color = MaterialTheme.colorScheme.onPrimaryContainer
                         )
                         Text(
                             text = "انتخاب تصویر از گالری بدون نیاز به مجوز انجام می‌شود یا می‌توانید مستقیماً عکس بگیرید.",
                             style = MaterialTheme.typography.bodySmall,
-                            color = RoyalNavy
+                            color = MaterialTheme.colorScheme.onPrimaryContainer
                         )
                     }
                 }
@@ -779,7 +776,7 @@ fun AiAnswerExplanationScreen(
                         text = OfficialSourcesPolicy.AI_SIMPLIFIED_LABEL,
                         style = MaterialTheme.typography.titleSmall,
                         fontWeight = FontWeight.Bold,
-                        color = OceanBlue
+                        color = MaterialTheme.colorScheme.primary
                     )
                 }
                 Spacer(modifier = Modifier.height(8.dp))
@@ -842,13 +839,13 @@ fun ExamCenterScreen(
                     text = "مرکز آزمون تعیین سطح هوشمند و تحلیل پیشرفت",
                     style = MaterialTheme.typography.titleMedium,
                     fontWeight = FontWeight.ExtraBold,
-                    color = DeepNavy
+                    color = MaterialTheme.colorScheme.onPrimaryContainer
                 )
                 Spacer(modifier = Modifier.height(4.dp))
                 Text(
                     text = "ارزیابی تطبیقی پایه ۷ تا ۱۲ متناسب با رشته تحصیلی، شناسایی دقیق نقاط ضعف و مسیر مطالعه شخصی‌سازی‌شده (کاملاً اختیاری).",
                     style = MaterialTheme.typography.bodySmall,
-                    color = RoyalNavy
+                    color = MaterialTheme.colorScheme.onPrimaryContainer
                 )
                 Spacer(modifier = Modifier.height(10.dp))
                 GlossyPrimaryButton(
@@ -860,18 +857,18 @@ fun ExamCenterScreen(
         }
 
         item {
-            DanayarLayeredCard(containerColor = IceBlue, borderColor = OceanBlue) {
+            DanayarLayeredCard(containerColor = MaterialTheme.colorScheme.primaryContainer, borderColor = OceanBlue) {
                 Text(
                     text = "ساخت آزمون تمرینی تصادفی هوشمند",
                     style = MaterialTheme.typography.titleMedium,
                     fontWeight = FontWeight.Bold,
-                    color = DeepNavy
+                    color = MaterialTheme.colorScheme.onPrimaryContainer
                 )
                 Spacer(modifier = Modifier.height(4.dp))
                 Text(
                     text = "سؤالات متنوع از فصل‌های پایه ${PersianUtils.toPersianInt(selectedGrade ?: state.profile.grade)} به صورت تصادفی و زمان‌دار چیده می‌شوند.",
                     style = MaterialTheme.typography.bodySmall,
-                    color = RoyalNavy
+                    color = MaterialTheme.colorScheme.onPrimaryContainer
                 )
                 Spacer(modifier = Modifier.height(10.dp))
                 GlossyPrimaryButton(
@@ -952,13 +949,13 @@ fun ExamCenterScreen(
                     ) {
                         Surface(
                             shape = RoundedCornerShape(50),
-                            color = IceBlue
+                            color = MaterialTheme.colorScheme.primaryContainer
                         ) {
                             Text(
                                 text = exam.examType.titleFa,
                                 style = MaterialTheme.typography.labelSmall,
                                 fontWeight = FontWeight.Bold,
-                                color = OceanBlue,
+                                color = MaterialTheme.colorScheme.primary,
                                 modifier = Modifier.padding(horizontal = 10.dp, vertical = 4.dp)
                             )
                         }
@@ -983,7 +980,7 @@ fun ExamCenterScreen(
                     Text(
                         text = "پایه ${PersianUtils.toPersianInt(exam.grade)} • ${PersianUtils.toPersianInt(exam.questions.size)} سؤال • ${exam.sourceNote}",
                         style = MaterialTheme.typography.labelSmall,
-                        color = OceanBlue
+                        color = MaterialTheme.colorScheme.primary
                     )
                     Spacer(modifier = Modifier.height(10.dp))
                     GlossyPrimaryButton(
@@ -1112,7 +1109,7 @@ fun ExamInterfaceScreen(
                 actions = {
                     Surface(
                         shape = RoundedCornerShape(50),
-                        color = if (remainingSeconds < 60) MaterialTheme.colorScheme.error.copy(alpha = 0.16f) else IceBlue,
+                        color = if (remainingSeconds < 60) MaterialTheme.colorScheme.error.copy(alpha = 0.16f) else MaterialTheme.colorScheme.primaryContainer,
                         modifier = Modifier.padding(end = 8.dp)
                     ) {
                         Text(
@@ -1205,7 +1202,7 @@ fun ExamInterfaceScreen(
                             .fillMaxWidth()
                             .clickable { answers[currentIndex] = opt },
                         shape = RoundedCornerShape(16.dp),
-                        color = if (selected) IceBlue else MaterialTheme.colorScheme.surface,
+                        color = if (selected) MaterialTheme.colorScheme.primaryContainer else MaterialTheme.colorScheme.surface,
                         border = BorderStroke(
                             if (selected) 2.dp else 1.dp,
                             if (selected) OceanBlue else MaterialTheme.colorScheme.outline
@@ -1315,7 +1312,7 @@ fun ExamResultsScreen(
                             text = "${PersianUtils.toPersianInt(outcome.correctCount)} از ${PersianUtils.toPersianInt(outcome.totalQuestions)}",
                             style = MaterialTheme.typography.headlineSmall,
                             fontWeight = FontWeight.Bold,
-                            color = OceanBlue
+                            color = MaterialTheme.colorScheme.primary
                         )
                         Text("پاسخ صحیح", style = MaterialTheme.typography.labelMedium)
                     }

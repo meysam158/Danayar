@@ -3,6 +3,7 @@ package com.example
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
+import androidx.activity.SystemBarStyle
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.layout.WindowInsets
@@ -32,6 +33,9 @@ import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
+import com.example.core.BazaarBilling
+import com.example.domain.model.ExamType
+import com.example.core.PaymentProvider
 import com.example.core.configureAppCheck
 import com.example.data.local.DanayarDatabase
 import com.example.data.local.DiagnosticRepository
@@ -78,6 +82,7 @@ import com.example.ui.screens.OfflineStateScreen
 import com.example.ui.screens.PackageStoreScreen
 import com.example.ui.screens.ParentDashboardScreen
 import com.example.ui.screens.PaymentResultScreen
+import com.example.ui.screens.VipLockedScreen
 import com.example.ui.screens.PersonalizedPlanScreen
 import com.example.ui.screens.ProfileScreen
 import com.example.ui.screens.ProgressAnalyticsScreen
@@ -103,7 +108,12 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         // Must initialize App Check before any Firebase AI Logic / Firestore calls
         configureAppCheck(this, intent)
-        enableEdgeToEdge()
+        // Light status and navigation icons on the dark theme, whatever the system setting is.
+        enableEdgeToEdge(
+            statusBarStyle = SystemBarStyle.dark(android.graphics.Color.TRANSPARENT),
+            navigationBarStyle = SystemBarStyle.dark(android.graphics.Color.TRANSPARENT)
+        )
+        BazaarBilling.refresh(this)
         setContent {
             DanayarAppRoot()
         }
@@ -173,13 +183,7 @@ fun DanayarAppRoot() {
     val paymentState by vm.paymentState.collectAsStateWithLifecycle()
     val parentUnlocked by vm.parentUnlocked.collectAsStateWithLifecycle()
 
-    val isDark = when (settings.themeMode) {
-        ThemeMode.SYSTEM -> isSystemInDarkTheme()
-        ThemeMode.LIGHT -> false
-        ThemeMode.DARK -> true
-    }
-
-    DanayarTheme(darkTheme = isDark) {
+    DanayarTheme(darkTheme = true) {
         val navController = rememberNavController()
         val snackbarHostState = remember { SnackbarHostState() }
         val backStackEntry by navController.currentBackStackEntryAsState()
@@ -651,6 +655,13 @@ fun DanayarAppRoot() {
                     val lesson = curriculumRepo.getLessonById(lessonId)
                     val subject = lesson?.let { curriculumRepo.getSubjectById(it.subjectId) }
                     val chapter = lesson?.let { curriculumRepo.getChapterById(it.chapterId)?.second }
+                    if (chapter != null && chapter.number > 1 && !uiState.isVip) {
+                        VipLockedScreen(
+                            onBack = { navController.popBackStack() },
+                            onSeePlans = { navController.navigate(DanayarRoutes.VIP_PLANS) }
+                        )
+                        return@composable
+                    }
                     LessonDetailScreen(
                         lesson = lesson,
                         subject = subject,
@@ -668,6 +679,15 @@ fun DanayarAppRoot() {
                     arguments = listOf(navArgument("lessonId") { type = NavType.StringType })
                 ) { entry ->
                     val lessonId = entry.arguments?.getString("lessonId").orEmpty()
+                    val chapterNumber = curriculumRepo.getLessonById(lessonId)
+                        ?.let { curriculumRepo.getChapterById(it.chapterId)?.second?.number }
+                    if (chapterNumber != null && chapterNumber > 1 && !uiState.isVip) {
+                        VipLockedScreen(
+                            onBack = { navController.popBackStack() },
+                            onSeePlans = { navController.navigate(DanayarRoutes.VIP_PLANS) }
+                        )
+                        return@composable
+                    }
                     InteractiveExerciseScreen(
                         lesson = curriculumRepo.getLessonById(lessonId),
                         onBack = { navController.popBackStack() },
@@ -776,8 +796,24 @@ fun DanayarAppRoot() {
                     arguments = listOf(navArgument("examId") { type = NavType.StringType })
                 ) { entry ->
                     val examId = entry.arguments?.getString("examId").orEmpty()
+                    val exam = curriculumRepo.getExamById(examId)
+                    // Free: placement tests and chapter-1 exams. Everything else is VIP.
+                    val firstQuestionId = exam?.questions?.firstOrNull()?.id
+                    val chapterNumber = curriculumRepo.getAllSubjects()
+                        .flatMap { it.chapters }
+                        .firstOrNull { c -> c.lessons.any { l -> l.exercises.any { it.id == firstQuestionId } } }
+                        ?.number
+                    val isFree = exam == null || exam.examType == ExamType.DIAGNOSTIC ||
+                        (exam.examType == ExamType.CHAPTER && chapterNumber == 1)
+                    if (!isFree && !uiState.isVip) {
+                        VipLockedScreen(
+                            onBack = { navController.popBackStack() },
+                            onSeePlans = { navController.navigate(DanayarRoutes.VIP_PLANS) }
+                        )
+                        return@composable
+                    }
                     ExamInterfaceScreen(
-                        exam = curriculumRepo.getExamById(examId),
+                        exam = exam,
                         onBack = { navController.popBackStack() },
                         onSubmitExam = { exam, ans, duration ->
                             vm.submitExamAttempt(exam, ans, duration)
@@ -884,6 +920,10 @@ fun DanayarAppRoot() {
                         onBack = { navController.popBackStack() },
                         onStartPayment = { itemId, itemTitle, itemType, provider ->
                             vm.startPaymentFlow(itemId, itemTitle, itemType, provider)
+                            if (itemType != "PACKAGE" && provider == PaymentProvider.CAFE_BAZAAR
+                            ) {
+                                BazaarBilling.subscribe(itemId)
+                            }
                             navController.navigate(DanayarRoutes.PAYMENT_RESULT)
                         },
                         onOpenFamilyPlan = { navController.navigate(DanayarRoutes.FAMILY_PLAN) },
@@ -896,6 +936,10 @@ fun DanayarAppRoot() {
                         onBack = { navController.popBackStack() },
                         onStartPayment = { itemId, itemTitle, itemType, provider ->
                             vm.startPaymentFlow(itemId, itemTitle, itemType, provider)
+                            if (itemType != "PACKAGE" && provider == PaymentProvider.CAFE_BAZAAR
+                            ) {
+                                BazaarBilling.subscribe(itemId)
+                            }
                             navController.navigate(DanayarRoutes.PAYMENT_RESULT)
                         }
                     )
@@ -907,6 +951,10 @@ fun DanayarAppRoot() {
                         onBack = { navController.popBackStack() },
                         onStartPayment = { itemId, itemTitle, itemType, provider ->
                             vm.startPaymentFlow(itemId, itemTitle, itemType, provider)
+                            if (itemType != "PACKAGE" && provider == PaymentProvider.CAFE_BAZAAR
+                            ) {
+                                BazaarBilling.subscribe(itemId)
+                            }
                             navController.navigate(DanayarRoutes.PAYMENT_RESULT)
                         }
                     )
