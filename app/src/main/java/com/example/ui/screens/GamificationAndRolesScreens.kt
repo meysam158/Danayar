@@ -684,7 +684,9 @@ fun ParentDashboardScreen(
     onOpenDiagnosticReport: (String) -> Unit = {}
 ) {
     var pinInput by remember { mutableStateOf("") }
+    var pinConfirmation by remember { mutableStateOf("") }
     var pinError by remember { mutableStateOf<String?>(null) }
+    val isPinSetup = state.settings.parentPinCode.isBlank()
 
     Scaffold(
         topBar = {
@@ -717,7 +719,11 @@ fun ParentDashboardScreen(
                 Text("ورود به بخش والدین", style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.ExtraBold)
                 Spacer(modifier = Modifier.height(6.dp))
                 Text(
-                    text = "برای مشاهده گزارش تحصیلی و مدیریت محدودیت خرید، رمز ۴ رقمی والدین را وارد کنید (رمز پیش‌فرض اولیه: ۱۲۳۴).",
+                    text = if (isPinSetup) {
+                        "برای فعال‌سازی پنل والدین، یک رمز ۴ رقمی انتخاب و دوباره وارد کنید."
+                    } else {
+                        "برای مشاهده گزارش تحصیلی و مدیریت محدودیت خرید، رمز ۴ رقمی والدین را وارد کنید."
+                    },
                     style = MaterialTheme.typography.bodySmall,
                     textAlign = TextAlign.Center,
                     color = MaterialTheme.colorScheme.onSurfaceVariant
@@ -726,11 +732,22 @@ fun ParentDashboardScreen(
                 OutlinedTextField(
                     value = pinInput,
                     onValueChange = { pinInput = it.take(6) },
-                    label = { Text("رمز ۴ رقمی والدین") },
+                    label = { Text(if (isPinSetup) "رمز جدید ۴ رقمی" else "رمز ۴ رقمی والدین") },
                     visualTransformation = PasswordVisualTransformation(),
                     singleLine = true,
                     modifier = Modifier.fillMaxWidth().testTag("parent_pin_input")
                 )
+                if (isPinSetup) {
+                    Spacer(modifier = Modifier.height(10.dp))
+                    OutlinedTextField(
+                        value = pinConfirmation,
+                        onValueChange = { pinConfirmation = it.take(4) },
+                        label = { Text("تکرار رمز جدید") },
+                        visualTransformation = PasswordVisualTransformation(),
+                        singleLine = true,
+                        modifier = Modifier.fillMaxWidth().testTag("parent_pin_confirm_input")
+                    )
+                }
                 if (!pinError.isNullOrBlank()) {
                     Spacer(modifier = Modifier.height(6.dp))
                     Text(pinError!!, color = MaterialTheme.colorScheme.error, style = MaterialTheme.typography.labelMedium)
@@ -740,10 +757,20 @@ fun ParentDashboardScreen(
                     text = "بازگشایی پنل والدین",
                     onClick = {
                         val normalized = PersianUtils.toLatinDigits(pinInput.trim())
-                        if (!onVerifyPin(normalized)) {
-                            pinError = "رمز واردشده نادرست است."
-                        } else {
-                            pinError = null
+                        val normalizedConfirmation = PersianUtils.toLatinDigits(pinConfirmation.trim())
+                        when {
+                            !com.example.core.ParentPinPolicy.isValid(normalized) -> {
+                                pinError = "رمز باید دقیقاً ۴ رقم باشد."
+                            }
+                            isPinSetup && normalized != normalizedConfirmation -> {
+                                pinError = "تکرار رمز با رمز انتخاب‌شده یکسان نیست."
+                            }
+                            !onVerifyPin(normalized) -> {
+                                pinError = "رمز واردشده نادرست است."
+                            }
+                            else -> {
+                                pinError = null
+                            }
                         }
                     },
                     testTag = "parent_unlock_btn"
