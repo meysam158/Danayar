@@ -9,6 +9,7 @@ import android.util.Log
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.example.core.AdPlacement
+import com.example.core.ParentPinPolicy
 import com.example.core.PaymentProvider
 import com.example.core.PaymentVerificationState
 import com.example.core.RewardedUnlockType
@@ -1149,7 +1150,18 @@ class DanayarViewModel(
     }
 
     fun verifyParentPin(enteredPin: String): Boolean {
-        val ok = enteredPin == uiState.value.settings.parentPinCode
+        val savedPin = uiState.value.settings.parentPinCode
+        if (savedPin.isBlank()) {
+            if (!ParentPinPolicy.isValid(enteredPin)) {
+                _parentUnlocked.value = false
+                return false
+            }
+            viewModelScope.launch { prefs.setParentPin(enteredPin) }
+            _parentUnlocked.value = true
+            return true
+        }
+
+        val ok = ParentPinPolicy.matches(savedPin, enteredPin)
         _parentUnlocked.value = ok
         return ok
     }
